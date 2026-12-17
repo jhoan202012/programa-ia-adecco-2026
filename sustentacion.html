@@ -1375,13 +1375,13 @@ Por favor, estructúrame el contenido exacto para 4 a 5 diapositivas ejecutivas 
               </tr>
 
               <tr>
-                <td><span class="time-pill" style="border-color:#38BDF8; color:#7DD3FC;">Bloque I · 35 min</span></td>
+                <td><span class="time-pill" style="border-color:#38BDF8; color:#7DD3FC;">Bloque I · 45 min</span></td>
                 <td><span class="phase-tag" style="background:rgba(56,189,248,0.22); color:#7DD3FC;">Exposiciones I</span></td>
                 <td>
                   <strong style="color:#fff; font-size:15px;">🚀 Inicio de las Exposiciones — Primer Bloque</strong><br>
                   <span style="color:var(--text-secondary); font-size:13px;">Sustentación ejecutiva de 4 a 5 láminas (5 min de exposición + hasta 3 min de preguntas del jurado) con cuantificación de ROI en Tiempo, Dinero/Facturación e Impacto en América Móvil.</span>
                 </td>
-                <td><strong>Participantes Bloque 1</strong><br><span style="font-size:12px; color:#7DD3FC;">35 minutos</span></td>
+                <td><strong>Participantes Bloque 1</strong><br><span style="font-size:12px; color:#7DD3FC;">6 expositores · 45 min</span></td>
               </tr>
 
               <tr class="row-highlight-coffee">
@@ -1395,13 +1395,13 @@ Por favor, estructúrame el contenido exacto para 4 a 5 diapositivas ejecutivas 
               </tr>
 
               <tr>
-                <td><span class="time-pill" style="border-color:#38BDF8; color:#7DD3FC;">Bloque II · 40 min</span></td>
+                <td><span class="time-pill" style="border-color:#38BDF8; color:#7DD3FC;">Bloque II · 45 min</span></td>
                 <td><span class="phase-tag" style="background:rgba(56,189,248,0.22); color:#7DD3FC;">Exposiciones II</span></td>
                 <td>
                   <strong style="color:#fff; font-size:15px;">⚡ Continuación y Final de las Exposiciones</strong><br>
                   <span style="color:var(--text-secondary); font-size:13px;">Sustentación del segundo bloque de participantes hasta culminar todas las presentaciones ejecutivas.</span>
                 </td>
-                <td><strong>Participantes Bloque 2</strong><br><span style="font-size:12px; color:#7DD3FC;">40 minutos</span></td>
+                <td><strong>Participantes Bloque 2</strong><br><span style="font-size:12px; color:#7DD3FC;">6 expositores · 45 min</span></td>
               </tr>
 
               <tr>
@@ -1451,6 +1451,7 @@ Por favor, estructúrame el contenido exacto para 4 a 5 diapositivas ejecutivas 
             📄 Descargar Ficha Jurado (.docx)
           </a>
           <button class="btn-ui primary-amber" onclick="randomizeOrder()">🎲 Sortear / Actualizar Orden</button>
+          <button class="btn-ui primary-cyan" onclick="copyCurrentOrderList()">📋 Copiar Orden</button>
           <button class="btn-ui" onclick="resetDefaultOrder()">🔄 Restaurar Lista Base</button>
         </div>
       </div>
@@ -1500,14 +1501,14 @@ Por favor, estructúrame el contenido exacto para 4 a 5 diapositivas ejecutivas 
           <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
             <div>
               <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:20px; font-weight:800; color:#fff;">
-                📋 Orden Referencial — 10 Expositores (Viernes 18 de Diciembre)
+                📋 Sorteo y Orden de Exposiciones — 12 Expositores (Viernes 18 de Diciembre)
               </h3>
               <p style="font-size:13px; color:var(--text-secondary);">
-                Lista referencial de los <strong>10 participantes</strong> (5 en Bloque I + Coffee Break + 5 en Bloque II · viernes 18 de diciembre desde las 10:30 AM en Sala Estocolmo). Puedes lanzar cada turno en el cronómetro o volver a sortear en vivo.
+                Lista oficial de los <strong>12 participantes</strong> (6 en Bloque I + Coffee Break + 6 en Bloque II · viernes 18 de diciembre desde las 10:30 AM en Sala Estocolmo). Puedes sortear los turnos en vivo, copiar el resultado o lanzar cada expositor en el cronómetro.
               </p>
             </div>
             <span id="orderStatusBadge" style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; background:rgba(245,158,11,0.22); border:1px solid #F59E0B; color:#FDE68A; padding:5px 12px; border-radius:8px;">
-              🎲 ORDEN REFERENCIAL · 10 EXPOSITORES
+              🎲 LISTO PARA SORTEO · 12 EXPOSITORES
             </span>
           </div>
 
@@ -1544,26 +1545,29 @@ Por favor, estructúrame el contenido exacto para 4 a 5 diapositivas ejecutivas 
     }
 
     // =====================================================================
-    // 2. SISTEMA DE ORDEN DE EXPOSICIONES (10 EXPOSITORES · VIERNES 18 DIC)
+    // 2. SISTEMA DE ORDEN DE EXPOSICIONES (12 EXPOSITORES · VIERNES 18 DIC)
     // =====================================================================
     const DEFAULT_SPEAKERS = [
-      { name: "TORRES AVENDAÑO, DIANA VIRGINIA", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque I · Turno 01", done: false },
-      { name: "ROJAS OTURI VICTOR MANUEL", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque I · Turno 02", done: false },
-      { name: "ZEA SALVATIERRA, ANDREA CELESTE", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque I · Turno 03", done: false },
-      { name: "FLORES LIMAYMANTA JEAN PAUL", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque I · Turno 04", done: false },
-      { name: "VILCHEZ CENTURION SALY CARINA", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque I · Turno 05", done: false },
+      { name: "FLORES LIMAYMANTA JEAN PAUL", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque I · Turno 01", done: false },
+      { name: "ZEA SALVATIERRA, ANDREA CELESTE", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque I · Turno 02", done: false },
+      { name: "VILCHEZ CENTURION SALY CARINA", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque I · Turno 03", done: false },
+      { name: "SANCHEZ BARRETO AMERICO MODESTO", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque I · Turno 04", done: false },
+      { name: "FLORES VILCHEZ ALEXIS FRANCO", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque I · Turno 05", done: false },
+      { name: "FARFAN NARBASTA MARIO ALEJANDRO", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque I · Turno 06", done: false },
       { name: "☕ COFFEE BREAK OFICIAL (10 MINUTOS)", role: "Pausa programada en Sala Estocolmo", format: "REFRIGERIO", block: "PAUSA · 10 MIN", isBreak: true },
-      { name: "MILIAN GONZA DAYANA NICOL", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque II · Turno 06", done: false },
-      { name: "FLORES VILCHEZ ALEXIS FRANCO", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque II · Turno 07", done: false },
-      { name: "FARFAN NARBASTA MARIO ALEJANDRO", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque II · Turno 08", done: false },
-      { name: "ANDRADE DE LA CRUZ ALEXANDER CESAR", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque II · Turno 09", done: false },
-      { name: "JULIAN FERNANDEZ", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque II · Turno 10", done: false }
+      { name: "MILIAN GONZA DAYANA NICOL", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque II · Turno 07", done: false },
+      { name: "ROJAS OTURI VICTOR MANUEL", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque II · Turno 08", done: false },
+      { name: "CRUZ AGUILAR MARIELL JAZMIN", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque II · Turno 09", done: false },
+      { name: "ANDRADE DE LA CRUZ ALEXANDER CESAR", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque II · Turno 10", done: false },
+      { name: "TORRES AVENDAÑO, DIANA VIRGINIA", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque II · Turno 11", done: false },
+      { name: "JULIAN FERNANDEZ", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", format: "PPT/PDF (4–5 láminas)", block: "Bloque II · Turno 12", done: false }
     ];
 
     localStorage.removeItem('adecco_final_order_amx_12');
     localStorage.removeItem('adecco_final_order_amx_10_v2');
     localStorage.removeItem('adecco_final_order_amx_10_v3_18dic');
-    const STORAGE_KEY_ORDER = 'adecco_final_order_amx_10_v4_18dic_estocolmo';
+    localStorage.removeItem('adecco_final_order_amx_10_v4_18dic_estocolmo');
+    const STORAGE_KEY_ORDER = 'adecco_final_order_amx_12_v5_18dic_estocolmo';
     let speakersList = JSON.parse(localStorage.getItem(STORAGE_KEY_ORDER) || 'null') || JSON.parse(JSON.stringify(DEFAULT_SPEAKERS));
     let currentActiveIdx = 0;
 
@@ -1572,17 +1576,17 @@ Por favor, estructúrame el contenido exacto para 4 a 5 diapositivas ejecutivas 
     }
 
     function recalculateSlots() {
-      const slotsBeforeBreak = ["Turno 01", "Turno 02", "Turno 03", "Turno 04", "Turno 05"];
-      const slotsAfterBreak = ["Turno 06", "Turno 07", "Turno 08", "Turno 09", "Turno 10"];
+      const slotsBeforeBreak = ["Turno 01", "Turno 02", "Turno 03", "Turno 04", "Turno 05", "Turno 06"];
+      const slotsAfterBreak = ["Turno 07", "Turno 08", "Turno 09", "Turno 10", "Turno 11", "Turno 12"];
       let speakerCounter = 0;
       speakersList.forEach(item => {
         if (item.isBreak) {
           item.block = "PAUSA · 10 MIN";
         } else {
-          if (speakerCounter < 5) {
-            item.block = `Bloque I · ${slotsBeforeBreak[speakerCounter] || 'Turno 05'}`;
+          if (speakerCounter < 6) {
+            item.block = `Bloque I · ${slotsBeforeBreak[speakerCounter] || `Turno ${String(speakerCounter + 1).padStart(2, '0')}`}`;
           } else {
-            item.block = `Bloque II · ${slotsAfterBreak[speakerCounter - 5] || 'Turno 10'}`;
+            item.block = `Bloque II · ${slotsAfterBreak[speakerCounter - 6] || `Turno ${String(speakerCounter + 1).padStart(2, '0')}`}`;
           }
           speakerCounter++;
         }
@@ -1677,8 +1681,9 @@ Por favor, estructúrame el contenido exacto para 4 a 5 diapositivas ejecutivas 
           const j = Math.floor(Math.random() * (i + 1));
           [participants[i], participants[j]] = [participants[j], participants[i]];
         }
-        const firstBlock = participants.slice(0, 5);
-        const secondBlock = participants.slice(5);
+        const splitIdx = Math.ceil(participants.length / 2);
+        const firstBlock = participants.slice(0, splitIdx);
+        const secondBlock = participants.slice(splitIdx);
         speakersList = [...firstBlock, breakItem, ...secondBlock];
         recalculateSlots();
         renderSpeakersOrder();
@@ -1688,7 +1693,7 @@ Por favor, estructúrame el contenido exacto para 4 a 5 diapositivas ejecutivas 
           clearInterval(anim);
           saveSpeakers();
           selectSpeakerForTimer(0);
-          if (badge) badge.textContent = "● ORDEN OFICIAL SORTEADO Y PUBLICADO (10 EXPOSITORES)";
+          if (badge) badge.textContent = `● ORDEN OFICIAL SORTEADO Y PUBLICADO (${participants.length} EXPOSITORES)`;
         }
       }, 110);
     }
@@ -1697,6 +1702,24 @@ Por favor, estructúrame el contenido exacto para 4 a 5 diapositivas ejecutivas 
       speakersList = JSON.parse(JSON.stringify(DEFAULT_SPEAKERS));
       saveSpeakers();
       renderSpeakersOrder();
+      const badge = document.getElementById('orderStatusBadge');
+      if (badge) badge.textContent = "🎲 LISTO PARA SORTEO · 12 EXPOSITORES";
+    }
+
+    function copyCurrentOrderList() {
+      let turn = 0;
+      const lines = ["📋 ORDEN OFICIAL DE EXPOSICIONES — ADECCO AI CO-PILOT LAB (VIERNES 18 DIC · DESDE 10:30 AM · SALA ESTOCOLMO)", ""];
+      speakersList.forEach(item => {
+        if (item.isBreak) {
+          lines.push("", "☕ COFFEE BREAK OFICIAL (10 MINUTOS · SALA ESTOCOLMO)", "");
+        } else {
+          turn++;
+          lines.push(`${String(turn).padStart(2, '0')}. [${item.block}] ${item.name}`);
+        }
+      });
+      navigator.clipboard.writeText(lines.join('\n')).then(() => {
+        alert('✅ Orden de los ' + turn + ' expositores copiado al portapapeles.');
+      });
     }
 
     function selectSpeakerForTimer(idx) {
