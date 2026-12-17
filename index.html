@@ -2073,7 +2073,7 @@
           <div style="background:rgba(3,6,12,0.82); border:1px solid var(--border-hairline); border-radius:16px; padding:18px;">
             <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; margin-bottom:12px;">
               <h4 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:16.5px; font-weight:800; color:#FDE68A;">
-                📋 Estructura Referencial de la Jornada
+                📋 Estructura Oficial de la Jornada
               </h4>
               <span style="font-family:'JetBrains Mono',monospace; font-size:10.5px; color:var(--cyan-glow);">VIE 18 DIC · DESDE 10:30 AM · SALA ESTOCOLMO</span>
             </div>
@@ -2130,9 +2130,12 @@
             <div>
               <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
                 <h4 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:16.5px; font-weight:800; color:#7DD3FC;">
-                  🎲 Sorteo y Orden de Exposiciones — 12 Expositores (Vie 18 Dic)
+                  ✅ Orden Oficial Confirmado — 12 Expositores (Vie 18 Dic)
                 </h4>
                 <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                  <a href="Orden_Oficial_Exposiciones_18Dic_Adecco_IA.docx" download style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:700; color:#6EE7B7; text-decoration:none; background:rgba(16,185,129,0.18); border:1px solid rgba(16,185,129,0.5); padding:5px 10px; border-radius:6px; display:inline-flex; align-items:center; gap:5px;">
+                    📋 Orden (.docx)
+                  </a>
                   <a href="Formulario_Calificacion_Jurado_Adecco_IA.docx" download style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:700; color:#FCA5A5; text-decoration:none; background:rgba(218,41,28,0.22); border:1px solid rgba(218,41,28,0.5); padding:5px 10px; border-radius:6px; display:inline-flex; align-items:center; gap:5px;">
                     📄 Ficha Word (.docx)
                   </a>
@@ -2148,7 +2151,7 @@
                 </div>
               </div>
               <p id="portalOrderSubtitle" style="font-size:12.5px; color:var(--text-secondary); margin-bottom:12px;">
-                Lista oficial de los <strong>12 participantes</strong> (6 en Bloque I + Coffee Break + 6 en Bloque II) para el viernes 18 de diciembre a partir de las 10:30 AM en <strong>Sala Estocolmo</strong>:
+                ✅ <strong style="color:#6EE7B7;">Orden oficial definitivo</strong> de los <strong>12 participantes</strong> (6 en Bloque I + Coffee Break + 6 en Bloque II · viernes 18 de diciembre desde las 10:30 AM en <strong>Sala Estocolmo</strong>):
               </p>
               <div id="portalOrderPreview" style="max-height:295px; overflow-y:auto; padding-right:4px;"></div>
             </div>
@@ -2825,28 +2828,29 @@
     let currentTargetIdx = 3;
     let prevDigits = { d: '', h: '', m: '', s: '' };
 
-    // Renderizar el Sorteo y Orden de Exposiciones (12 Participantes · Viernes 18 de Diciembre · Sala Estocolmo) en el Portal Principal
+    // Renderizar el Orden Oficial Confirmado de Exposiciones (12 Participantes · Viernes 18 de Diciembre · Sala Estocolmo) en el Portal Principal
     const PORTAL_DEFAULT_ORDER_12 = [
-      { name: "FLORES LIMAYMANTA JEAN PAUL", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque I · Turno 01", format: "PPT/PDF (4–5 láminas)" },
-      { name: "ZEA SALVATIERRA, ANDREA CELESTE", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque I · Turno 02", format: "PPT/PDF (4–5 láminas)" },
-      { name: "VILCHEZ CENTURION SALY CARINA", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque I · Turno 03", format: "PPT/PDF (4–5 láminas)" },
-      { name: "SANCHEZ BARRETO AMERICO MODESTO", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque I · Turno 04", format: "PPT/PDF (4–5 láminas)" },
-      { name: "FLORES VILCHEZ ALEXIS FRANCO", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque I · Turno 05", format: "PPT/PDF (4–5 láminas)" },
-      { name: "FARFAN NARBASTA MARIO ALEJANDRO", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque I · Turno 06", format: "PPT/PDF (4–5 láminas)" },
+      { name: "JULIAN FERNANDEZ", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque I · Turno 01", format: "PPT/PDF (4–5 láminas)" },
+      { name: "ANDRADE DE LA CRUZ ALEXANDER CESAR", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque I · Turno 02", format: "PPT/PDF (4–5 láminas)" },
+      { name: "FARFAN NARBASTA MARIO ALEJANDRO", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque I · Turno 03", format: "PPT/PDF (4–5 láminas)" },
+      { name: "VILCHEZ CENTURION SALY CARINA", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque I · Turno 04", format: "PPT/PDF (4–5 láminas)" },
+      { name: "CRUZ AGUILAR MARIELL JAZMIN", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque I · Turno 05", format: "PPT/PDF (4–5 láminas)" },
+      { name: "TORRES AVENDAÑO, DIANA VIRGINIA", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque I · Turno 06", format: "PPT/PDF (4–5 láminas)" },
       { name: "☕ COFFEE BREAK OFICIAL (10 MINUTOS)", role: "Pausa programada en Sala Estocolmo", block: "PAUSA · 10 MIN", format: "REFRIGERIO", isBreak: true },
-      { name: "MILIAN GONZA DAYANA NICOL", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque II · Turno 07", format: "PPT/PDF (4–5 láminas)" },
-      { name: "ROJAS OTURI VICTOR MANUEL", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque II · Turno 08", format: "PPT/PDF (4–5 láminas)" },
-      { name: "CRUZ AGUILAR MARIELL JAZMIN", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque II · Turno 09", format: "PPT/PDF (4–5 láminas)" },
-      { name: "ANDRADE DE LA CRUZ ALEXANDER CESAR", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque II · Turno 10", format: "PPT/PDF (4–5 láminas)" },
-      { name: "TORRES AVENDAÑO, DIANA VIRGINIA", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque II · Turno 11", format: "PPT/PDF (4–5 láminas)" },
-      { name: "JULIAN FERNANDEZ", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque II · Turno 12", format: "PPT/PDF (4–5 láminas)" }
+      { name: "SANCHEZ BARRETO AMERICO MODESTO", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque II · Turno 07", format: "PPT/PDF (4–5 láminas)" },
+      { name: "ZEA SALVATIERRA, ANDREA CELESTE", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque II · Turno 08", format: "PPT/PDF (4–5 láminas)" },
+      { name: "FLORES LIMAYMANTA JEAN PAUL", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque II · Turno 09", format: "PPT/PDF (4–5 láminas)" },
+      { name: "MILIAN GONZA DAYANA NICOL", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque II · Turno 10", format: "PPT/PDF (4–5 láminas)" },
+      { name: "FLORES VILCHEZ ALEXIS FRANCO", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque II · Turno 11", format: "PPT/PDF (4–5 láminas)" },
+      { name: "ROJAS OTURI VICTOR MANUEL", role: "Proyecto de Mejora Operativa — Cuenta América Móvil", block: "Bloque II · Turno 12", format: "PPT/PDF (4–5 láminas)" }
     ];
 
     localStorage.removeItem('adecco_final_order_amx_12');
     localStorage.removeItem('adecco_final_order_amx_10_v2');
     localStorage.removeItem('adecco_final_order_amx_10_v3_18dic');
     localStorage.removeItem('adecco_final_order_amx_10_v4_18dic_estocolmo');
-    const PORTAL_STORAGE_KEY_12 = 'adecco_final_order_amx_12_v5_18dic_estocolmo';
+    localStorage.removeItem('adecco_final_order_amx_12_v5_18dic_estocolmo');
+    const PORTAL_STORAGE_KEY_12 = 'adecco_final_order_amx_12_v6_oficial_18dic';
 
     function renderPortalOrderBoard() {
       const box = document.getElementById('portalOrderPreview');

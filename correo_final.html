@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Correo Oficial — Fecha Definitiva Viernes 18 de Diciembre y Lineamientos Obligatorios | Adecco AI Co-Pilot Lab</title>
+  <title>Correo Oficial — Orden de Exposiciones, Agenda y Lineamientos para Mañana (18 Dic) | Adecco AI Co-Pilot Lab</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -16,7 +16,7 @@
       padding: 24px 16px 60px;
     }
     .toolbar {
-      max-width: 860px;
+      max-width: 880px;
       margin: 0 auto 18px;
       background: #111C30;
       border: 1px solid rgba(245, 158, 11, 0.45);
@@ -44,13 +44,13 @@
       color: #FFFFFF;
       border: 1px solid #FCA5A5;
       border-radius: 10px;
-      padding: 10px 18px;
-      font-size: 13px;
+      padding: 10px 16px;
+      font-size: 12.5px;
       font-weight: 800;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       transition: all 0.2s ease;
       text-decoration: none;
     }
@@ -59,7 +59,7 @@
       transform: translateY(-1px);
     }
     .subject-bar {
-      max-width: 860px;
+      max-width: 880px;
       margin: 0 auto 16px;
       background: #060D1A;
       border: 1px dashed rgba(245, 158, 11, 0.55);
@@ -87,25 +87,26 @@
 
   <div class="toolbar">
     <div class="toolbar-left">
-      <h1>📧 Correo Tentativo Oficial — Fecha Definitiva Viernes 18 de Diciembre (Listo para Outlook)</h1>
-      <p>Haz clic en <strong>"Copiar Todo para Outlook"</strong> y pégalo directamente en un correo nuevo para el equipo.</p>
+      <h1>📧 Correo Oficial para Mañana — Viernes 18 de Diciembre (Listo para Outlook)</h1>
+      <p>Haz clic en <strong>"Copiar Todo para Outlook"</strong> y pégalo directamente (<code>Ctrl + V</code>) en un correo nuevo con toda la agenda y el orden oficial.</p>
     </div>
     <div style="display:flex; gap:8px; flex-wrap:wrap;">
       <button class="btn-action" onclick="copyEmail()">📋 Copiar Todo para Outlook</button>
+      <a class="btn-action" href="Orden_Oficial_Exposiciones_18Dic_Adecco_IA.docx" download style="background:#0F172A; border-color:#10B981; color:#6EE7B7;">📋 Descargar Orden Word (.docx)</a>
       <button class="btn-action" onclick="downloadRawHtml()" style="background:#0F172A; border-color:#38BDF8; color:#7DD3FC;">💾 Descargar HTML Puro</button>
-      <a class="btn-action" href="sustentacion.html" style="background:#0F172A; border-color:#F59E0B; color:#FDE68A;">🏆 Entrega Final (18 Dic)</a>
+      <a class="btn-action" href="sustentacion.html" style="background:#0F172A; border-color:#F59E0B; color:#FDE68A;">🏆 Panel Sustentación</a>
       <a class="btn-action" href="index.html" style="background:#0F172A; border-color:#94A3B8; color:#E2E8F0;">🏠 Portal</a>
     </div>
   </div>
 
   <div class="subject-bar">
-    <div><strong>ASUNTO:</strong> <span id="emailSubject">📌 [FECHA DEFINITIVA — VIERNES 18 DIC · 10:30 AM · SALA ESTOCOLMO] Entrega y Sustentación de Proyectos + Lineamientos Obligatorios — Programa de Capacitación de IA (Adecco AI Co-Pilot Lab)</span></div>
+    <div><strong>ASUNTO:</strong> <span id="emailSubject">🏆 [MAÑANA VIERNES 18 DIC · 10:30 AM · SALA ESTOCOLMO] Orden Oficial de Exposiciones, Agenda y Lineamientos Finales — Adecco AI Co-Pilot Lab</span></div>
     <button onclick="navigator.clipboard.writeText(document.getElementById('emailSubject').innerText); alert('✅ Asunto copiado al portapapeles')" style="background:none; border:none; color:#FDE68A; font-weight:800; cursor:pointer; white-space:nowrap;">📋 Copiar Asunto</button>
   </div>
 
   <!-- ================= CONTENIDO DEL CORREO 100% COMPATIBLE CON OUTLOOK ================= -->
   <div class="email-container" id="emailBody">
-    <table width="100%" cellpadding="0" cellspacing="0" border="0" style="font-family:'Segoe UI', Arial, sans-serif; background-color:#FFFFFF; color:#1E293B;">
+    <table width="700" cellpadding="0" cellspacing="0" border="0" style="max-width:700px; width:100%; font-family:'Segoe UI', Arial, sans-serif; background-color:#FFFFFF; color:#1E293B;">
       <!-- FRANJA SUPERIOR ROJA CORPORATIVA -->
       <tr>
         <td style="background-color:#DA291C; height:7px;"></td>
@@ -121,13 +122,13 @@
               </td>
               <td valign="middle">
                 <div style="display:inline-block; background-color:#F59E0B; color:#0B1528; font-size:10.5px; font-weight:900; letter-spacing:1px; padding:4px 12px; border-radius:4px; text-transform:uppercase; margin-bottom:8px;">
-                  FECHA DEFINITIVA CONFIRMADA · VIERNES 18 DE DICIEMBRE DE 2026
+                  GRAN JORNADA FINAL DE SUSTENTACIÓN · VIERNES 18 DE DICIEMBRE DE 2026
                 </div>
                 <h1 style="color:#FFFFFF; font-size:23px; font-weight:900; margin:0 0 5px; line-height:1.2;">
-                  Adecco <span style="color:#38BDF8;">AI Co-Pilot</span> <span style="color:#EF3326;">Lab</span> — <span style="color:#FDE68A;">Entrega de Proyectos &amp; Lineamientos</span>
+                  Adecco <span style="color:#38BDF8;">AI Co-Pilot</span> <span style="color:#EF3326;">Lab</span> — <span style="color:#FDE68A;">Orden Oficial &amp; Guía para Mañana</span>
                 </h1>
                 <p style="color:#CBD5E1; font-size:13px; margin:0;">
-                  Programa de Capacitación de IA · Cuenta América Móvil — Sales &amp; Marketing | Desde las 10:30 AM · Sala Estocolmo
+                  Cuenta América Móvil — Sales &amp; Marketing | Desde las 10:30 AM · Sala Estocolmo
                 </p>
               </td>
             </tr>
@@ -137,132 +138,253 @@
 
       <!-- CUERPO DEL CORREO -->
       <tr>
-        <td style="padding:28px 34px; color:#1E293B; font-size:14px; line-height:1.65;">
-          <p style="margin:0 0 14px; font-size:15px;"><strong>Estimado equipo,</strong></p>
+        <td style="padding:28px 34px; color:#1E293B; font-size:14px; line-height:1.62;">
+          <p style="margin:0 0 14px; font-size:15px;"><strong>Estimado equipo de la Cuenta América Móvil — Sales &amp; Marketing,</strong></p>
 
           <p style="margin:0 0 14px;">
-            Les comunicamos la actualización oficial del cronograma del <strong>Programa de Capacitación de Inteligencia Artificial (Adecco AI Co-Pilot Lab)</strong>: se establece el <strong style="color:#DA291C;">viernes 18 de diciembre de 2026</strong> como la <strong>fecha definitiva</strong> para la entrega y sustentación de sus proyectos.
+            ¡Llegó el momento del gran cierre! Mañana <strong style="color:#DA291C;">viernes 18 de diciembre de 2026</strong>, <strong>a partir de las 10:30 AM</strong> en la <strong>Sala Estocolmo</strong>, celebraremos la <strong>Jornada Final de Sustentación de Proyectos</strong> del programa <strong>Adecco AI Co-Pilot Lab</strong>.
           </p>
 
           <p style="margin:0 0 18px;">
-            La jornada se llevará a cabo de manera presencial <strong>a partir de las 10:30 AM</strong> en la <strong>Sala Estocolmo</strong>. Les pedimos prever su agenda con anticipación para asegurar su puntual asistencia y la entrega oportuna de sus presentaciones ejecutivas.
+            A continuación les compartimos toda la información oficial para mañana: el <strong>Orden Oficial Confirmado de los 12 Expositores</strong>, la <strong>Secuencia de la Jornada</strong> y los <strong>Lineamientos y Criterios de Evaluación</strong> para que lleguen completamente preparados.
           </p>
 
-          <!-- CAJA DE FECHA DEFINITIVA, HORA Y SALA CONFIRMADA -->
+          <!-- CAJA DE DATOS OFICIALES CONFIRMADOS -->
           <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FEF2F2; border:1px solid #FECACA; border-left:5px solid #DA291C; border-radius:8px; margin:0 0 24px 0;">
             <tr>
               <td style="padding:16px 20px;">
                 <p style="margin:0 0 10px 0; font-size:13.5px; font-weight:800; color:#991B1B; text-transform:uppercase;">
-                  📅 DATOS OFICIALES CONFIRMADOS DE LA ENTREGA Y SUSTENTACIÓN FINAL:
+                  📅 DATOS OFICIALES CONFIRMADOS PARA MAÑANA:
                 </p>
                 <table width="100%" cellpadding="5" cellspacing="0" border="0" style="font-size:13.5px; color:#1E293B;">
                   <tr>
                     <td width="34%" valign="top"><strong>📆 Fecha Definitiva:</strong></td>
-                    <td><strong style="color:#DA291C;">Viernes 18 de diciembre de 2026</strong> (fecha definitiva de entrega y sustentación de proyectos).</td>
+                    <td><strong style="color:#DA291C;">Viernes 18 de diciembre de 2026</strong> (mañana).</td>
                   </tr>
                   <tr>
                     <td valign="top"><strong>⏰ Hora de Inicio:</strong></td>
-                    <td><strong>A partir de las 10:30 AM</strong>.</td>
+                    <td><strong>A partir de las 10:30 AM</strong> (se agradece puntual asistencia).</td>
                   </tr>
                   <tr>
                     <td valign="top"><strong>📍 Sala Confirmada:</strong></td>
-                    <td><strong>Sala Estocolmo</strong>.</td>
+                    <td><strong>Sala Estocolmo</strong> (modalidad presencial).</td>
                   </tr>
                   <tr>
                     <td valign="top"><strong>📂 Formato y Extensión:</strong></td>
-                    <td>Presentación ejecutiva en <strong>PowerPoint (<code>.ppt / .pptx</code>)</strong> o <strong>PDF (<code>.pdf</code>)</strong> · <strong>Extensión estricta: entre 4 y 5 láminas</strong>.</td>
+                    <td>Presentación ejecutiva en <strong>PowerPoint (<code>.ppt / .pptx</code>)</strong> o <strong>PDF (<code>.pdf</code>)</strong> · <strong>Extensión estricta: 4 a 5 láminas</strong>.</td>
+                  </tr>
+                  <tr>
+                    <td valign="top"><strong>⏱️ Tiempo por Turno:</strong></td>
+                    <td><strong>5 minutos de exposición</strong> + <strong>hasta 3 minutos de preguntas del jurado</strong>.</td>
                   </tr>
                 </table>
               </td>
             </tr>
           </table>
 
-          <!-- LINEAMIENTOS OBLIGATORIOS (CRITERIOS PREVIAMENTE ENVIADOS) -->
-          <h3 style="color:#0B1528; font-size:16px; font-weight:800; margin:20px 0 10px; border-bottom:2px solid #E2E8F0; padding-bottom:6px;">
-            🎯 Lineamientos Obligatorios para la Preparación y Presentación de Proyectos
+          <!-- SECCIÓN 1: ORDEN OFICIAL CONFIRMADO DE EXPOSICIONES -->
+          <h3 style="color:#0B1528; font-size:16px; font-weight:800; margin:22px 0 10px; border-bottom:2px solid #E2E8F0; padding-bottom:6px;">
+            📋 1. Orden Oficial Confirmado de Exposiciones (12 Participantes)
           </h3>
-
-          <p style="margin:0 0 16px; font-size:13.8px; color:#334155;">
-            Con el objetivo de asegurar el éxito en las próximas sustentaciones y alinearnos plenamente a las expectativas de la <strong>Dirección y Gerencia</strong>, reiteramos los <strong>lineamientos obligatorios</strong> (previamente comunicados) que regirán la preparación y presentación de cada proyecto:
+          <p style="margin:0 0 12px; font-size:13.5px; color:#334155;">
+            Este es el <strong>orden definitivo</strong> para las sustentaciones de mañana en <strong>Sala Estocolmo</strong> (6 expositores en el Bloque I, pausa de 10 minutos para Coffee Break y 6 expositores en el Bloque II):
           </p>
 
-          <!-- CRITERIO 1 -->
-          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F0F9FF; border:1px solid #BAE6FD; border-left:5px solid #0284C7; border-radius:8px; margin-bottom:14px;">
+          <table width="100%" cellpadding="7" cellspacing="0" border="0" style="border-collapse:collapse; border:1px solid #CBD5E1; font-size:13px; margin-bottom:24px;">
+            <thead>
+              <tr style="background-color:#0B1528; color:#FFFFFF;">
+                <th width="10%" align="center" style="padding:9px 8px; border-bottom:2px solid #DA291C;">N°</th>
+                <th width="25%" align="center" style="padding:9px 8px; border-bottom:2px solid #DA291C;">Bloque y Turno</th>
+                <th width="47%" align="left" style="padding:9px 10px; border-bottom:2px solid #DA291C;">Participante / Expositor</th>
+                <th width="18%" align="center" style="padding:9px 8px; border-bottom:2px solid #DA291C;">Duración</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="background-color:#FFFFFF;">
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#DA291C;">#01</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:700; color:#0369A1;">Bloque I · Turno 01</td>
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#0F172A;">JULIAN FERNANDEZ</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; color:#475569;">5m + 3m preg.</td>
+              </tr>
+              <tr style="background-color:#F8FAFC;">
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#DA291C;">#02</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:700; color:#0369A1;">Bloque I · Turno 02</td>
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#0F172A;">ANDRADE DE LA CRUZ ALEXANDER CESAR</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; color:#475569;">5m + 3m preg.</td>
+              </tr>
+              <tr style="background-color:#FFFFFF;">
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#DA291C;">#03</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:700; color:#0369A1;">Bloque I · Turno 03</td>
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#0F172A;">FARFAN NARBASTA MARIO ALEJANDRO</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; color:#475569;">5m + 3m preg.</td>
+              </tr>
+              <tr style="background-color:#F8FAFC;">
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#DA291C;">#04</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:700; color:#0369A1;">Bloque I · Turno 04</td>
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#0F172A;">VILCHEZ CENTURION SALY CARINA</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; color:#475569;">5m + 3m preg.</td>
+              </tr>
+              <tr style="background-color:#FFFFFF;">
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#DA291C;">#05</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:700; color:#0369A1;">Bloque I · Turno 05</td>
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#0F172A;">CRUZ AGUILAR MARIELL JAZMIN</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; color:#475569;">5m + 3m preg.</td>
+              </tr>
+              <tr style="background-color:#F8FAFC;">
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#DA291C;">#06</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:700; color:#0369A1;">Bloque I · Turno 06</td>
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#0F172A;">TORRES AVENDAÑO, DIANA VIRGINIA</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; color:#475569;">5m + 3m preg.</td>
+              </tr>
+              <tr style="background-color:#ECFDF5;">
+                <td align="center" style="border-bottom:1px solid #A7F3D0; font-weight:800; color:#047857;">☕</td>
+                <td align="center" style="border-bottom:1px solid #A7F3D0; font-weight:800; color:#047857;">PAUSA ACTIVA</td>
+                <td colspan="2" style="border-bottom:1px solid #A7F3D0; font-weight:800; color:#047857;">COFFEE BREAK OFICIAL (10 MINUTOS · SALA ESTOCOLMO)</td>
+              </tr>
+              <tr style="background-color:#FFFFFF;">
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#DA291C;">#07</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:700; color:#0369A1;">Bloque II · Turno 07</td>
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#0F172A;">SANCHEZ BARRETO AMERICO MODESTO</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; color:#475569;">5m + 3m preg.</td>
+              </tr>
+              <tr style="background-color:#F8FAFC;">
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#DA291C;">#08</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:700; color:#0369A1;">Bloque II · Turno 08</td>
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#0F172A;">ZEA SALVATIERRA, ANDREA CELESTE</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; color:#475569;">5m + 3m preg.</td>
+              </tr>
+              <tr style="background-color:#FFFFFF;">
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#DA291C;">#09</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:700; color:#0369A1;">Bloque II · Turno 09</td>
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#0F172A;">FLORES LIMAYMANTA JEAN PAUL</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; color:#475569;">5m + 3m preg.</td>
+              </tr>
+              <tr style="background-color:#F8FAFC;">
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#DA291C;">#10</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:700; color:#0369A1;">Bloque II · Turno 10</td>
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#0F172A;">MILIAN GONZA DAYANA NICOL</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; color:#475569;">5m + 3m preg.</td>
+              </tr>
+              <tr style="background-color:#FFFFFF;">
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#DA291C;">#11</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; font-weight:700; color:#0369A1;">Bloque II · Turno 11</td>
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#0F172A;">FLORES VILCHEZ ALEXIS FRANCO</td>
+                <td align="center" style="border-bottom:1px solid #E2E8F0; color:#475569;">5m + 3m preg.</td>
+              </tr>
+              <tr style="background-color:#F8FAFC;">
+                <td align="center" style="font-weight:800; color:#DA291C;">#12</td>
+                <td align="center" style="font-weight:700; color:#0369A1;">Bloque II · Turno 12</td>
+                <td style="font-weight:800; color:#0F172A;">ROJAS OTURI VICTOR MANUEL</td>
+                <td align="center" style="color:#475569;">5m + 3m preg.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- SECCIÓN 2: SECUENCIA OFICIAL DE LA JORNADA -->
+          <h3 style="color:#0B1528; font-size:16px; font-weight:800; margin:22px 0 10px; border-bottom:2px solid #E2E8F0; padding-bottom:6px;">
+            🗓️ 2. Secuencia Oficial de la Jornada (Desde las 10:30 AM · Sala Estocolmo)
+          </h3>
+
+          <table width="100%" cellpadding="8" cellspacing="0" border="0" style="border-collapse:collapse; border:1px solid #CBD5E1; font-size:13px; margin-bottom:24px;">
+            <thead>
+              <tr style="background-color:#0B1528; color:#FFFFFF;">
+                <th width="26%" align="left" style="padding:9px 12px; border-bottom:2px solid #F59E0B;">Bloque / Fase</th>
+                <th width="74%" align="left" style="padding:9px 12px; border-bottom:2px solid #F59E0B;">Actividad Programada</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="background-color:#F0F9FF;">
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#0369A1;">Desde 10:30 AM</td>
+                <td style="border-bottom:1px solid #E2E8F0;">🪪 <strong>Recepción en Sala Estocolmo</strong>, entrega de credenciales (fotochecks) pendientes y validación técnica de presentaciones (PPT o PDF).</td>
+              </tr>
+              <tr style="background-color:#FFFBEB;">
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#B45309;">Apertura Oficial</td>
+                <td style="border-bottom:1px solid #E2E8F0;">🎙️ <strong>Ronda breve de consultas previas</strong>, explicación de la dinámica de evaluación y <strong>Palabras de Apertura</strong> de Dirección / Gerencia junto al video inaugural.</td>
+              </tr>
+              <tr style="background-color:#FFFFFF;">
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#0B1528;">Bloque I</td>
+                <td style="border-bottom:1px solid #E2E8F0;">🚀 <strong>Exposiciones Turnos 01 al 06</strong> (5 minutos de exposición + hasta 3 minutos de preguntas del jurado).</td>
+              </tr>
+              <tr style="background-color:#ECFDF5;">
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#047857;">Pausa · 10 min</td>
+                <td style="border-bottom:1px solid #E2E8F0;">☕ <strong>Coffee Break Oficial</strong> en Sala Estocolmo (10 minutos exactos).</td>
+              </tr>
+              <tr style="background-color:#FFFFFF;">
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#0B1528;">Bloque II</td>
+                <td style="border-bottom:1px solid #E2E8F0;">⚡ <strong>Exposiciones Turnos 07 al 12</strong> hasta culminar todas las sustentaciones ejecutivas.</td>
+              </tr>
+              <tr style="background-color:#F8FAFC;">
+                <td style="border-bottom:1px solid #E2E8F0; font-weight:800; color:#6D28D9;">Evaluación · 10 min</td>
+                <td style="border-bottom:1px solid #E2E8F0;">⚖️ <strong>Deliberación del Jurado Calificador</strong> y consolidación oficial de puntajes sobre 100 puntos.</td>
+              </tr>
+              <tr style="background-color:#FEF2F2;">
+                <td style="font-weight:800; color:#DA291C;">Premiación y Clausura</td>
+                <td>🏆 <strong>Anuncio del 1.er y 2.° Puesto</strong>, entrega oficial de diplomas y certificados, foto grupal y cierre del programa.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- SECCIÓN 3: LINEAMIENTOS OBLIGATORIOS, 5 MINUTOS Y RÚBRICA -->
+          <h3 style="color:#0B1528; font-size:16px; font-weight:800; margin:22px 0 12px; border-bottom:2px solid #E2E8F0; padding-bottom:6px;">
+            🎯 3. Lineamientos Obligatorios, Estructura de 5 Minutos y Rúbrica del Jurado
+          </h3>
+
+          <!-- BLOQUE A: FORMATO Y 5 MINUTOS -->
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F0F9FF; border:1px solid #BAE6FD; border-left:5px solid #0284C7; border-radius:8px; margin-bottom:12px;">
             <tr>
-              <td style="padding:15px 18px;">
-                <div style="font-size:13px; font-weight:800; color:#0369A1; text-transform:uppercase; margin-bottom:6px;">
-                  1. Formato Ejecutivo de Alto Impacto
+              <td style="padding:14px 18px;">
+                <div style="font-size:12.5px; font-weight:800; color:#0369A1; text-transform:uppercase; margin-bottom:6px;">
+                  ⏱️ Formato Ejecutivo (4 a 5 Láminas) y Distribución de tus 5 Minutos
                 </div>
-                <ul style="margin:0 0 0 18px; padding:0; font-size:13.5px; color:#1E293B;">
-                  <li style="margin-bottom:5px;"><strong>Extensión estricta:</strong> Entre <strong>4 y 5 láminas</strong>.</li>
-                  <li>La presentación debe ser <strong>directa, visual y enfocada en resultados</strong>, eliminando detalles operativos innecesarios.</li>
+                <ul style="margin:0 0 0 18px; padding:0; font-size:13.3px; color:#1E293B;">
+                  <li style="margin-bottom:4px;"><strong>Bloque 1 (0:00 – 1:00):</strong> Presentación breve y tu rol dentro de la operación de <strong>América Móvil</strong>.</li>
+                  <li style="margin-bottom:4px;"><strong>Bloque 2 (1:00 – 3:00):</strong> El problema cuantificado en horas/días al mes + una muestra puntual de tu flujo o solución funcionando.</li>
+                  <li><strong>Bloque 3 (3:00 – 5:00):</strong> Impacto y ahorro logrado (ROI) + tus prompts clave utilizados en <strong>Microsoft Copilot</strong>.</li>
                 </ul>
               </td>
             </tr>
           </table>
 
-          <!-- CRITERIO 2 -->
-          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#ECFDF5; border:1px solid #A7F3D0; border-left:5px solid #059669; border-radius:8px; margin-bottom:14px;">
+          <!-- BLOQUE B: ROI OBLIGATORIO -->
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#ECFDF5; border:1px solid #A7F3D0; border-left:5px solid #059669; border-radius:8px; margin-bottom:12px;">
             <tr>
-              <td style="padding:15px 18px;">
-                <div style="font-size:13px; font-weight:800; color:#047857; text-transform:uppercase; margin-bottom:6px;">
-                  2. Cuantificación Obligatoria del Valor (ROI)
+              <td style="padding:14px 18px;">
+                <div style="font-size:12.5px; font-weight:800; color:#047857; text-transform:uppercase; margin-bottom:6px;">
+                  📊 Cuantificación Obligatoria del ROI (3 Indicadores Medibles)
                 </div>
-                <p style="margin:0 0 8px 0; font-size:13.5px; color:#1E293B;">
-                  Cada proyecto debe traducir su alcance en <strong>tres indicadores concretos y medibles</strong>:
-                </p>
-                <ul style="margin:0 0 0 18px; padding:0; font-size:13.5px; color:#1E293B;">
-                  <li style="margin-bottom:6px;"><strong>⏱️ Tiempo:</strong> Reducción cuantificable en horas-hombre, agilización de tiempos de respuesta o eliminación de reprocesos.</li>
-                  <li style="margin-bottom:6px;"><strong>💰 Dinero / Facturación:</strong> Ahorro directo de costos, optimización en los ciclos de facturación o prevención de penalidades y riesgos operativos.</li>
-                  <li><strong>🏢 Impacto en la Cuenta:</strong> Beneficio tangible para la operación de <strong>América Móvil</strong> (calidad del servicio, confiabilidad y satisfacción del cliente).</li>
+                <ul style="margin:0 0 0 18px; padding:0; font-size:13.3px; color:#1E293B;">
+                  <li style="margin-bottom:4px;"><strong>⏱️ Tiempo (HH):</strong> Reducción cuantificable en horas-hombre o eliminación de reprocesos.</li>
+                  <li style="margin-bottom:4px;"><strong>💰 Dinero / Facturación:</strong> Ahorro directo de costos, agilidad en facturación o mitigación de riesgos/penalidades.</li>
+                  <li><strong>🏢 Impacto en América Móvil:</strong> Beneficio tangible en confiabilidad, oportunidad de entrega y satisfacción de la cuenta.</li>
                 </ul>
               </td>
             </tr>
           </table>
 
-          <!-- CRITERIO 3 -->
-          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFFBEB; border:1px solid #FDE68A; border-left:5px solid #D97706; border-radius:8px; margin-bottom:18px;">
+          <!-- BLOQUE C: RÚBRICA Y SEGURIDAD DE DATOS -->
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFFBEB; border:1px solid #FDE68A; border-left:5px solid #D97706; border-radius:8px; margin-bottom:20px;">
             <tr>
-              <td style="padding:15px 18px;">
-                <div style="font-size:13px; font-weight:800; color:#B45309; text-transform:uppercase; margin-bottom:6px;">
-                  3. Criterio y Compromiso Profesional
+              <td style="padding:14px 18px;">
+                <div style="font-size:12.5px; font-weight:800; color:#B45309; text-transform:uppercase; margin-bottom:6px;">
+                  ⚖️ Criterios del Jurado Calificador (100 Puntos) y Seguridad de Datos
                 </div>
-                <p style="margin:0; font-size:13.5px; color:#1E293B;">
-                  Una presentación ejecutiva es el reflejo directo de cómo cada profesional percibe y valora su propio trabajo. En esta etapa, <strong>el nivel de rigor técnico y la solidez de los resultados presentados no son negociables</strong>.
-                </p>
+                <ul style="margin:0 0 8px 18px; padding:0; font-size:13.3px; color:#1E293B;">
+                  <li style="margin-bottom:4px;"><strong>Demostración / Funcionamiento (35%)</strong> · <strong>Impacto y ROI (25%)</strong> · <strong>Dominio de Prompts Copilot (20%)</strong> · <strong>Calidad Ejecutiva, Seguridad y Adopción (20%)</strong>.</li>
+                  <li><strong>Protección de Información:</strong> Utiliza únicamente cifras y capturas <strong>100% anonimizadas o simuladas</strong> en tus láminas y pruebas (cero datos sensibles reales de la operación).</li>
+                </ul>
               </td>
             </tr>
           </table>
 
-          <!-- ACOMPAÑAMIENTO Y METODOLOGÍA -->
-          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F8FAFC; border:1px solid #CBD5E1; border-left:5px solid #0B1528; border-radius:8px; margin-bottom:22px;">
+          <!-- CHECKLIST FINAL PARA MAÑANA EN LA MAÑANA -->
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F8FAFC; border:1px solid #CBD5E1; border-radius:8px; margin-bottom:22px;">
             <tr>
-              <td style="padding:16px 20px;">
-                <div style="font-size:13px; font-weight:800; color:#0B1528; text-transform:uppercase; margin-bottom:8px;">
-                  🤝 Acompañamiento y Metodología
-                </div>
-                <p style="margin:0 0 8px 0; font-size:13.5px; color:#334155;">
-                  Pongo a disposición mi <strong>apoyo técnico</strong> para validar sus propuestas, afinar los cálculos de impacto (ROI) y estructurar las láminas de manera estratégica.
-                </p>
-                <p style="margin:0 0 8px 0; font-size:13.5px; color:#334155;">
-                  Sin embargo, <strong>la iniciativa y la responsabilidad de acercarse a coordinar estos espacios de revisión recae directamente en cada uno de los colaboradores</strong>. Con la fecha definitiva, horario y sala ya confirmados (<strong>viernes 18 de diciembre desde las 10:30 AM en Sala Estocolmo</strong>), no esperen a último momento para estructurar y validar sus entregables.
-                </p>
-                <p style="margin:0; font-size:13.5px; color:#0B1528; font-weight:700;">
-                  Quedo atento a quienes tomen contacto para iniciar o continuar la revisión de sus avances.
-                </p>
-              </td>
-            </tr>
-          </table>
-
-          <!-- CHECKLIST RÁPIDO RUMBO AL 18 DE DICIEMBRE -->
-          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F8FAFC; border:1px solid #E2E8F0; border-radius:8px; margin-bottom:22px;">
-            <tr>
-              <td style="padding:14px 18px; font-size:13px; color:#334155;">
-                <strong style="color:#0B1528; font-size:13.5px; display:block; margin-bottom:6px;">✅ Checklist Obligatorio rumbo al Viernes 18 de Diciembre (10:30 AM · Sala Estocolmo):</strong>
-                ☐ Presentación en formato <strong>PPT o PDF</strong> con extensión estricta de <strong>4 a 5 láminas</strong>.<br>
-                ☐ Indicadores de <strong>ROI cuantificados</strong> en los 3 frentes: <strong>Tiempo (HH)</strong>, <strong>Dinero / Facturación</strong> e <strong>Impacto en América Móvil</strong>.<br>
-                ☐ Solución operativa y prompts de <strong>Microsoft Copilot</strong> validados (resguardando la confidencialidad de los datos).<br>
-                ☐ Espacio de revisión técnica coordinado con anticipación y asistencia puntual el <strong>viernes 18 de diciembre a partir de las 10:30 AM en Sala Estocolmo</strong>.
+              <td style="padding:15px 18px; font-size:13.2px; color:#334155;">
+                <strong style="color:#0B1528; font-size:13.8px; display:block; margin-bottom:7px;">✅ Checklist Rápido para Mañana Viernes 18 de Diciembre:</strong>
+                ☐ Llegar puntual a las <strong>10:30 AM</strong> a la <strong>Sala Estocolmo</strong> (traer fotocheck si ya lo tienes).<br>
+                ☐ Presentación en formato <strong>PPT o PDF</strong> con extensión estricta de <strong>4 a 5 láminas</strong> lista para proyectar.<br>
+                ☐ Los <strong>3 indicadores de ROI</strong> (Tiempo, Dinero/Facturación, Impacto en América Móvil) y <strong>prompts de Copilot</strong> visibles.<br>
+                ☐ Discurso ensayado en <strong>5 minutos cronometrados</strong> (verificando anonimización de datos).
               </td>
             </tr>
           </table>
@@ -270,12 +392,16 @@
           <!-- BOTONES DE ACCESO DIRECTO A LA PLATAFORMA WEB -->
           <div style="text-align:center; margin:24px 0 22px;">
             <a href="https://jhoan202012.github.io/programa-ia-adecco-2026/sustentacion.html" style="display:inline-block; background-color:#DA291C; color:#FFFFFF; text-decoration:none; font-weight:800; font-size:13.5px; padding:12px 22px; border-radius:8px; margin:4px;">
-              🏆 Ver Lineamientos Obligatorios y Guía Final (18 Dic)
+              🏆 Ver Orden Oficial, Lineamientos y Cronómetro (18 Dic)
             </a>
             <a href="https://jhoan202012.github.io/programa-ia-adecco-2026/index.html" style="display:inline-block; background-color:#0B1528; color:#38BDF8; text-decoration:none; font-weight:800; font-size:13.5px; padding:12px 22px; border-radius:8px; margin:4px; border:1px solid #38BDF8;">
               🌐 Abrir Portal Web Oficial del Programa
             </a>
           </div>
+
+          <p style="margin:0 0 14px; font-size:13.8px; color:#334155;">
+            Les deseamos el mayor de los éxitos en su sustentación. ¡Nos vemos mañana <strong>viernes 18 de diciembre desde las 10:30 AM en Sala Estocolmo</strong>!
+          </p>
 
           <p style="margin:0; font-size:13.8px; color:#0B1528;">
             Cordialmente,<br><br>
@@ -303,15 +429,15 @@
       window.getSelection().addRange(range);
       document.execCommand('copy');
       window.getSelection().removeAllRanges();
-      alert('✅ ¡Correo Oficial (Viernes 18 de Diciembre) copiado! Ahora abre un correo nuevo en Microsoft Outlook y presiona Ctrl + V.');
+      alert('✅ ¡Correo Oficial para Mañana (18 Dic · 10:30 AM) copiado! Abre Microsoft Outlook, pega con Ctrl + V y adjunta Orden_Oficial_Exposiciones_18Dic_Adecco_IA.docx si deseas enviarlo adjunto.');
     }
 
     function downloadRawHtml() {
-      const raw = '<!DOCTYPE html>\n<html lang="es">\n<head><meta charset="UTF-8"><title>Correo Fecha Definitiva 18 Dic - Adecco AI Co-Pilot Lab</title></head>\n<body style="margin:0;padding:16px;background:#F1F5F9;">\n<div style="max-width:720px;margin:0 auto;">\n' + document.getElementById('emailBody').innerHTML + '\n</div>\n</body>\n</html>';
+      const raw = '<!DOCTYPE html>\n<html lang="es">\n<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Correo Oficial Viernes 18 Dic - Orden y Lineamientos | Adecco AI Co-Pilot Lab</title></head>\n<body style="margin:0; padding:20px 10px; background-color:#F1F5F9; font-family:\'Segoe UI\', Arial, sans-serif; color:#1E293B;">\n<table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F1F5F9;"><tr><td align="center">\n' + document.getElementById('emailBody').innerHTML + '\n</td></tr></table>\n</body>\n</html>';
       const blob = new Blob([raw], { type: 'text/html;charset=utf-8' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
-      a.download = 'Correo_Definitivo_18Dic_Outlook_Adecco.html';
+      a.download = 'Correo_Orden_Oficial_18Dic_Puro_Outlook.html';
       a.click();
     }
   </script>
