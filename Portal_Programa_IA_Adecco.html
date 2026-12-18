@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Adecco AI Co-Pilot Lab — PROGRAMA BACK | Adecco Sales & Marketing</title>
+  <title>Adecco Perú · Programa de Innovación e Inteligencia Artificial — Sales &amp; Marketing</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -1570,86 +1570,70 @@
       font-size: 13px;
     }
   </style>
+  <link rel="stylesheet" href="adecco_brand_override.css" />
 </head>
 <body>
 
-  <!-- Interactive Background Layers -->
-  <div class="ambient-aurora"></div>
-  <canvas id="neural-canvas"></canvas>
-  <div class="noise-overlay"></div>
-
-  <!-- ================= FLOATING GLASS NAVBAR ================= -->
-  <div class="navbar-wrapper">
-    <nav class="navbar">
-      <a href="#" class="nav-brand">
-        <div class="nav-avatar">
-          <svg viewBox="0 0 400 400" width="32" height="32">
-            <circle cx="200" cy="200" r="180" fill="#0B1528"/>
-            <path d="M110,120 C110,60 150,45 200,45 L200,230 C150,230 114,200 110,150 Z" fill="#F5C29E"/>
-            <path d="M104,120 C100,60 140,30 200,32 L200,78 C155,78 128,90 114,120 Z" fill="#1C304B"/>
-            <circle cx="158" cy="132" r="10" fill="#1C304B"/>
-            <path d="M200,45 C255,45 290,60 290,120 L290,150 C286,200 250,230 200,230 Z" fill="#CBD5E1"/>
-            <rect x="206" y="106" width="64" height="44" rx="12" fill="#1C304B"/>
-            <circle cx="238" cy="128" r="14" fill="#DA291C"/>
-            <circle cx="238" cy="128" r="6" fill="#FFFFFF"/>
-            <rect x="70" y="265" width="260" height="72" rx="14" fill="#DA291C"/>
-            <text x="200" y="314" text-anchor="middle" fill="#FFFFFF" font-size="50" font-weight="900">Adecco</text>
-          </svg>
-        </div>
-        <div class="brand-meta">
-          <div class="brand-badges">
-            <span class="tag-adecco">Adecco</span>
-            <span class="tag-back">AI CO-PILOT LAB · BACK</span>
-          </div>
-          <span class="brand-sub">Sales &amp; Marketing · Copilot Ecosystem</span>
-        </div>
-      </a>
-
-      <div class="nav-links">
-        <a href="#proyecto-final-videos" class="nav-item" style="color:#6EE7B7; background:linear-gradient(135deg, rgba(16,185,129,0.25), rgba(56,189,248,0.22)); border:1px solid #10B981; border-radius:8px; padding:6px 13px; font-weight:800; display:inline-flex; align-items:center; gap:6px;">🎬 Proyecto Final: Videos &amp; Confidencialidad</a>
-        <a href="sustentacion.html" class="nav-item" style="color:#FDE68A; background:linear-gradient(135deg, rgba(245,158,11,0.28), rgba(218,41,28,0.28)); border:1px solid #F59E0B; border-radius:8px; padding:6px 14px; font-weight:800; display:inline-flex; align-items:center; gap:6px;">🏆 Entrega Final (Vie 18 Dic)</a>
-        <a href="clase3.html" class="nav-item" style="color:#7DD3FC;">⚡ Clase 03</a>
-        <a href="clase2.html" class="nav-item" style="color:#93C5FD;">📊 Clase 02</a>
-        <a href="clase1.html" class="nav-item" style="color:#6EE7B7;">📁 Clase 01</a>
-        <a href="correo_final.html" class="nav-item" style="color:#FCA5A5;">📧 Guía &amp; Correo Final</a>
-        <a href="presentacion.html" class="nav-item" style="color:var(--cyan-glow);">📊 Presentación</a>
+  <!-- ================= BARRA UTILITARIA Y HEADER OFICIAL ADECCO PERÚ ================= -->
+  <div class="adecco-utility-bar">
+    <div class="adecco-utility-inner">
+      <div>ADECCO PERÚ &nbsp;·&nbsp; SALES &amp; MARKETING &nbsp;·&nbsp; CUENTA AMÉRICA MÓVIL</div>
+      <div style="display:flex; gap:18px; align-items:center; flex-wrap:wrap;">
+        <span>PROGRAMA DE INNOVACIÓN E IA 2026</span>
+        <a href="index_v1_dark.html" style="color:#52525B; text-decoration:underline; font-weight:700;">Ver diseño anterior (Tema Oscuro)</a>
       </div>
-
-      <a href="kahoot.html" class="btn-kinetic">
-        <span>⚡ Arena Kahoot Live</span>
-      </a>
-    </nav>
+    </div>
   </div>
+  <header class="adecco-official-header">
+    <div class="adecco-header-inner">
+      <a href="index.html" class="adecco-logo-link">
+        <img src="logo_adecco_blanco.png" alt="Adecco" />
+        <span class="adecco-logo-divider"></span>
+        <span class="adecco-logo-sub">SALES &amp; MARKETING<br>INNOVACIÓN E IA · AMÉRICA MÓVIL</span>
+      </a>
+
+      <nav class="adecco-nav-menu">
+        <a href="#proyecto-final-videos" class="adecco-nav-item active">Videos</a>
+        <a href="sustentacion.html" class="adecco-nav-item">Entrega Final</a>
+        <a href="proyeccion.html" class="adecco-nav-item">Proyección</a>
+        <a href="clase1.html" class="adecco-nav-item">Sesión 01</a>
+        <a href="clase2.html" class="adecco-nav-item">Sesión 02</a>
+        <a href="clase3.html" class="adecco-nav-item">Sesión 03</a>
+        <a href="correo_final.html" class="adecco-nav-item">Correo</a>
+        <a href="kahoot.html" class="adecco-nav-cta">⚡ Kahoot</a>
+      </nav>
+    </div>
+  </header>
 
   <div class="container">
 
-    <!-- ================= HERO BENTO SECTION ================= -->
+    <!-- ================= HERO BENTO SECTION (IDENTIDAD OFICIAL ADECCO PERÚ) ================= -->
     <section class="hero">
       <div class="hero-left">
         <div>
           <div class="status-bar">
-            <span class="status-pill-tag">FECHA DEFINITIVA · VIERNES 18 DIC</span>
-            <span class="status-text">CUENTA AMÉRICA MÓVIL · Entrega y Sustentación de Proyectos (Vie 18 Dic · Desde 10:30 AM · Sala Estocolmo)</span>
+            <span class="status-pill-tag">ADECCO PERÚ · VIERNES 18 DIC</span>
+            <span class="status-text">CUENTA AMÉRICA MÓVIL · Entrega y Sustentación de Proyectos (10:30 AM · Sala Estocolmo)</span>
           </div>
 
           <h1 class="hero-title">
-            <span class="gradient-cyber">Adecco AI Co-Pilot Lab:</span> <span class="gradient-red">Entrega Final Definitiva</span> — 18 Dic
+            <span class="gradient-red">Adecco Perú:</span> Programa de Innovación e <span class="gradient-cyber">Inteligencia Artificial</span>
           </h1>
 
           <p class="hero-lead">
-            Plataforma oficial de <strong>Adecco Sales &amp; Marketing — Cuenta América Móvil</strong>. Se confirma el <strong>viernes 18 de diciembre de 2026 a partir de las 10:30 AM en la Sala Estocolmo</strong> como fecha definitiva para la entrega y sustentación de proyectos. Cada proyecto debe cumplir los <strong>lineamientos obligatorios: 4 a 5 láminas ejecutivas y cuantificación de ROI (Tiempo, Dinero/Facturación e Impacto en la Cuenta)</strong>.
+            Plataforma oficial de <strong>Adecco Sales &amp; Marketing — Cuenta América Móvil</strong>. Se confirma el <strong>viernes 18 de diciembre de 2026 a partir de las 10:30 AM en la Sala Estocolmo</strong> como fecha definitiva para la entrega y sustentación de los 12 proyectos reales de mejora operativa. Cada equipo presenta bajo los <strong>lineamientos obligatorios: 4 a 5 láminas ejecutivas y cuantificación de ROI (Tiempo, Dinero/Facturación e Impacto en la Cuenta)</strong>.
           </p>
         </div>
 
         <!-- TELEMETRY COUNTDOWN MODULE -->
-        <div class="spotlight-card telemetry-box" id="telemetry-panel" style="border-left-color:#F59E0B;">
+        <div class="spotlight-card telemetry-box" id="telemetry-panel">
           <div class="scanline-sweep" id="scanline-sweep"></div>
           <div class="telemetry-top">
-            <div class="telemetry-indicator" style="color:#FDE68A;">
-              <span class="live-beacon" style="background:#F59E0B; box-shadow:0 0 12px #F59E0B;"></span>
+            <div class="telemetry-indicator">
+              <span class="live-beacon"></span>
               <span id="cd-session-label">FECHA DEFINITIVA · ENTREGA DE PROYECTOS (SESIÓN 04)</span>
             </div>
-            <div class="telemetry-badge" id="cd-room-label" style="color:#FDE68A; border-color:rgba(245,158,11,0.4); background:rgba(245,158,11,0.12);">
+            <div class="telemetry-badge" id="cd-room-label">
               Viernes 18 Dic 2026 · Desde las 10:30 AM · SALA ESTOCOLMO
             </div>
           </div>
@@ -1674,170 +1658,120 @@
           </div>
 
           <!-- BOTONES DE ACCESO DIRECTO A LA FUNCIÓN FINAL PRINCIPAL -->
-          <div style="margin-top:14px; display:grid; grid-template-columns:1fr 1fr; gap:8px;">
-            <a href="#proyecto-final-videos" style="grid-column:span 2; display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%; padding:11px 16px; border-radius:10px; background:linear-gradient(135deg, #059669, #0284C7); color:#FFF; font-weight:800; font-size:13px; text-decoration:none; box-shadow:0 8px 22px rgba(16,185,129,0.4); border:1px solid #6EE7B7; transition:all 0.2s ease;">
-              🎬 PROYECTAR VIDEOS OFICIALES: RECORRIDO DEL PROGRAMA, APERTURA Y CIERRE ➔
+          <div style="margin-top:16px; display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+            <a href="#proyecto-final-videos" class="btn-adecco-red" style="grid-column:span 2; width:100%;">
+              ★ VER VIDEO OFICIAL DEL RECORRIDO (BRANDING ADECCO) Y SALA DE VIDEOS ➔
             </a>
-            <a href="sustentacion.html" style="grid-column:span 2; display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%; padding:12px 18px; border-radius:10px; background:linear-gradient(135deg, #DA291C, #B45309); color:#FFF; font-weight:800; font-size:13.5px; text-decoration:none; box-shadow:0 8px 24px rgba(218,41,28,0.45); border:1px solid #FDE68A; transition:all 0.2s ease;">
-              🏆 VER LINEAMIENTOS OBLIGATORIOS (4–5 LÁMINAS &amp; ROI) Y GUÍA FINAL (18 DIC) ➔
+            <a href="sustentacion.html" class="btn-adecco-black" style="grid-column:span 2; width:100%;">
+              🏆 LINEAMIENTOS OBLIGATORIOS (4–5 LÁMINAS &amp; ROI) Y GUÍA FINAL (18 DIC) ➔
             </a>
-            <a href="proyeccion.html" style="display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:9px 14px; border-radius:9px; background:rgba(16,185,129,0.16); color:#6EE7B7; font-weight:800; font-size:12.5px; text-decoration:none; border:1px solid rgba(16,185,129,0.45);">
-              🎬 Sala Proyección (Apertura &amp; Cierre)
+            <a href="proyeccion.html" class="btn-adecco-outline" style="width:100%;">
+              🎬 Sala Proyección (1080p)
             </a>
-            <a href="correo_final.html" style="display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:9px 14px; border-radius:9px; background:rgba(56,189,248,0.14); color:#7DD3FC; font-weight:800; font-size:12.5px; text-decoration:none; border:1px solid rgba(56,189,248,0.4);">
-              📧 Correo Tentativo (Vie 18 Dic · Outlook)
+            <a href="correo_final.html" class="btn-adecco-outline" style="width:100%;">
+              📧 Correo Oficial (Outlook)
             </a>
           </div>
         </div>
 
         <div class="hero-cta-row">
-          <a href="sustentacion.html" class="btn-kinetic" style="background:linear-gradient(135deg, #D97706, #DA291C); border-color:#FDE68A; box-shadow:0 0 25px rgba(245,158,11,0.45); font-weight:800;">
-            <span>🏆 Entrega Final 18 Dic (Lineamientos &amp; ROI)</span>
+          <a href="sustentacion.html" class="btn-adecco-red">
+            <span>🏆 Entrega Final 18 Dic</span>
           </a>
-          <a href="clase3.html" class="btn-kinetic secondary">
-            <span>⚡ Materiales Clase 03</span>
+          <a href="clase1.html" class="btn-adecco-black">
+            <span>📁 Sesión 01</span>
           </a>
-          <a href="clase2.html" class="btn-kinetic secondary">
-            <span>📊 Materiales Clase 02</span>
+          <a href="clase2.html" class="btn-adecco-black">
+            <span>📊 Sesión 02</span>
           </a>
-          <a href="clase1.html" class="btn-kinetic secondary">
-            <span>📁 Materiales Clase 01</span>
+          <a href="clase3.html" class="btn-adecco-black">
+            <span>⚡ Sesión 03</span>
           </a>
-          <a href="kahoot.html" class="btn-kinetic secondary">
-            <span>🎮 Arena Kahoot Live</span>
+          <a href="kahoot.html" class="btn-adecco-outline">
+            <span>🎮 Arena Kahoot</span>
           </a>
         </div>
       </div>
 
-      <!-- RIGHT HOLOGRAM MASCOT CARD -->
-      <div class="spotlight-card hologram-stage" id="hologram-card">
-        <div class="hologram-header">
-          <span>ID: ADECCO-CYBORG-V4</span>
-          <span class="online">● SYSTEM ONLINE</span>
+      <!-- RIGHT OFFICIAL ADECCO BRAND HERO CARD (LOGO FUERTE ADECCO PERÚ) -->
+      <div class="adecco-brand-hero-card" id="hologram-card">
+        <div class="adecco-brand-hero-top">
+          <span>ADECCO PERÚ · OFICIAL</span>
+          <span style="color:#EA003F;">● SALA ESTOCOLMO · 18 DIC</span>
         </div>
 
-        <div class="hologram-ring">
-          <svg viewBox="0 0 400 440" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="skinG" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#FFE0C8"/>
-                <stop offset="100%" stop-color="#F5C29E"/>
-              </linearGradient>
-              <linearGradient id="chromeG" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#FFFFFF"/>
-                <stop offset="55%" stop-color="#E2E8F0"/>
-                <stop offset="100%" stop-color="#94A3B8"/>
-              </linearGradient>
-              <linearGradient id="redG" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#ED2E20"/>
-                <stop offset="100%" stop-color="#B81B10"/>
-              </linearGradient>
-              <linearGradient id="navyG" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#274060"/>
-                <stop offset="100%" stop-color="#132235"/>
-              </linearGradient>
-              <clipPath id="leftH"><rect x="0" y="0" width="200" height="400"/></clipPath>
-              <clipPath id="rightH"><rect x="200" y="0" width="200" height="400"/></clipPath>
-            </defs>
-
-            <circle cx="200" cy="180" r="154" fill="#070D19" stroke="rgba(56,189,248,0.35)" stroke-width="2.5"/>
-            <path d="M200,16 A164,164 0 0,1 364,180" fill="none" stroke="#DA291C" stroke-width="4.5" stroke-dasharray="10 6"/>
-            <path d="M200,344 A164,164 0 0,1 36,180" fill="none" stroke="#38BDF8" stroke-width="3.5" stroke-dasharray="8 6"/>
-
-            <!-- HUMAN LEFT -->
-            <g clip-path="url(#leftH)">
-              <rect x="165" y="195" width="70" height="60" fill="url(#skinG)" stroke="#1C304B" stroke-width="4"/>
-              <path d="M65,320 C65,255 115,236 200,236 L200,340 L65,340 Z" fill="url(#navyG)" stroke="#1C304B" stroke-width="4.5"/>
-              <polygon points="168,236 200,236 200,320 155,268" fill="#FFFFFF" stroke="#1C304B" stroke-width="3.5"/>
-              <polygon points="186,246 200,246 200,315 180,292" fill="#DA291C"/>
-              <ellipse cx="108" cy="140" rx="15" ry="24" fill="url(#skinG)" stroke="#1C304B" stroke-width="4"/>
-              <path d="M110,112 C110,58 145,42 200,42 L200,218 C150,218 114,194 110,148 Z" fill="url(#skinG)" stroke="#1C304B" stroke-width="4.5"/>
-              <path d="M104,118 C100,58 140,26 200,28 L200,72 C155,72 128,86 114,118 Z" fill="#1C304B" stroke="#1C304B" stroke-width="3.5"/>
-              <path d="M136,104 Q158,94 180,102" fill="none" stroke="#1C304B" stroke-width="5" stroke-linecap="round"/>
-              <ellipse cx="158" cy="126" rx="14" ry="15" fill="#FFFFFF" stroke="#1C304B" stroke-width="3.5"/>
-              <circle cx="160" cy="126" r="8" fill="#1C304B"/>
-              <circle cx="157" cy="122" r="3.5" fill="#FFFFFF"/>
-              <ellipse cx="136" cy="154" rx="12" ry="7" fill="#F07167" opacity="0.45"/>
-              <path d="M148,168 Q174,200 200,200 L200,172 Q174,172 148,168 Z" fill="#FFFFFF" stroke="#1C304B" stroke-width="4"/>
-            </g>
-
-            <!-- CYBORG RIGHT -->
-            <g clip-path="url(#rightH)">
-              <rect x="200" y="200" width="28" height="55" fill="url(#navyG)" stroke="#1C304B" stroke-width="3.5"/>
-              <rect x="230" y="196" width="14" height="58" rx="4" fill="url(#chromeG)" stroke="#1C304B" stroke-width="3.5"/>
-              <line x1="205" y1="218" x2="225" y2="218" stroke="#DA291C" stroke-width="3.5"/>
-              <line x1="205" y1="232" x2="225" y2="232" stroke="#94A3B8" stroke-width="3.5"/>
-              <path d="M200,236 C285,236 335,255 335,320 L335,340 L200,340 Z" fill="url(#chromeG)" stroke="#1C304B" stroke-width="4.5"/>
-              <path d="M272,240 C315,248 335,274 335,315 L288,315 L260,260 Z" fill="url(#redG)" stroke="#1C304B" stroke-width="4"/>
-              <rect x="280" y="116" width="20" height="50" rx="7" fill="url(#redG)" stroke="#1C304B" stroke-width="4"/>
-              <circle cx="290" cy="141" r="6" fill="#FFFFFF"/>
-              <path d="M200,42 C255,42 290,58 290,112 L290,148 C286,194 250,218 200,218 Z" fill="url(#chromeG)" stroke="#1C304B" stroke-width="4.5"/>
-              <path d="M200,35 L236,42 L224,80 L200,80 Z" fill="url(#redG)" stroke="#1C304B" stroke-width="3.5"/>
-              <polyline points="228,80 254,95 286,91" fill="none" stroke="#64748B" stroke-width="3"/>
-              <polyline points="284,160 254,170 248,204" fill="none" stroke="#1C304B" stroke-width="3.5"/>
-              <circle cx="268" cy="182" r="4.5" fill="#DA291C"/>
-              <rect x="206" y="102" width="66" height="46" rx="14" fill="url(#navyG)" stroke="#1C304B" stroke-width="4"/>
-              <circle cx="239" cy="125" r="15" fill="#DA291C" class="optic-core"/>
-              <circle cx="239" cy="125" r="7" fill="#FFFFFF"/>
-              <circle cx="243" cy="121" r="3.5" fill="#FFFFFF"/>
-              <path d="M218,96 Q240,86 264,98" fill="none" stroke="#DA291C" stroke-width="4.5" stroke-linecap="round"/>
-              <path d="M200,200 Q228,200 252,168 L200,172 Z" fill="#FFFFFF" stroke="#1C304B" stroke-width="4"/>
-              <line x1="218" y1="172" x2="218" y2="197" stroke="#1C304B" stroke-width="3"/>
-              <line x1="236" y1="170" x2="236" y2="190" stroke="#1C304B" stroke-width="3"/>
-            </g>
-
-            <line x1="200" y1="28" x2="200" y2="265" stroke="#DA291C" stroke-width="3.5" stroke-dasharray="7 5"/>
-            <rect x="85" y="278" width="230" height="60" rx="14" fill="url(#redG)" stroke="#FFFFFF" stroke-width="4.5"/>
-            <text x="200" y="319" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="38" font-weight="800" letter-spacing="1">Adecco</text>
-
-            <rect x="40" y="360" width="320" height="34" rx="8" fill="#0B1528" stroke="rgba(56,189,248,0.4)" stroke-width="1.5"/>
-            <text x="200" y="382" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="800" letter-spacing="1.5">SALES &amp; MARKETING</text>
-            <text x="200" y="414" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="1">HUMAN + AI CO-PILOT</text>
-          </svg>
+        <div class="adecco-brand-tile-wrap">
+          <img src="logo_adecco_cuadrado_oficial.png" alt="Logo Oficial Adecco" />
         </div>
 
-        <div class="hologram-footer">
-          <h3>CYBORG SPLIT EJECUTIVO</h3>
-          <p>SINERGIA HUMANO-MÁQUINA · ADECCO S&amp;M</p>
+        <div>
+          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:#EA003F; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:6px;">
+            SALES &amp; MARKETING · CUENTA AMÉRICA MÓVIL
+          </div>
+          <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:21px; font-weight:900; color:#0A0A0C; line-height:1.2; margin-bottom:8px;">
+            Talento Adecco que Transforma la Operación con IA
+          </h3>
+          <p style="font-size:13.5px; color:#52525B; line-height:1.5;">
+            <em>"Hacemos que el futuro del trabajo funcione para todos"</em>
+          </p>
         </div>
+
+        <div class="adecco-brand-stats">
+          <div class="adecco-stat-pill">
+            <strong>12</strong>
+            <span>Proyectos</span>
+          </div>
+          <div class="adecco-stat-pill">
+            <strong>3</strong>
+            <span>Sesiones</span>
+          </div>
+          <div class="adecco-stat-pill">
+            <strong>100%</strong>
+            <span>Práctico</span>
+          </div>
+        </div>
+
+        <a href="#proyecto-final-videos" class="btn-adecco-red" style="width:100%;">
+          ▶ Proyectar Video Oficial Adecco
+        </a>
       </div>
     </section>
 
-    <!-- ================= APARTADO GENERAL: PROYECTO FINAL, PROTECCIÓN DE INFORMACIÓN Y PROYECCIÓN DE VIDEOS (APERTURA Y CIERRE) ================= -->
+    <!-- ================= APARTADO GENERAL: PROYECTO FINAL, PROTECCIÓN DE INFORMACIÓN Y PROYECCIÓN DE VIDEOS ================= -->
     <section id="proyecto-final-videos" class="section" style="padding-top:24px; padding-bottom:12px;">
-      <div class="spotlight-card" style="padding:32px; border:2px solid rgba(16,185,129,0.55); background:radial-gradient(900px circle at 50% 0%, rgba(16,185,129,0.16), rgba(56,189,248,0.12) 45%, rgba(8,14,28,0.96) 85%); box-shadow:0 25px 70px -15px rgba(0,0,0,0.88);">
+      <div class="spotlight-card" style="padding:32px; border-top:6px solid #EA003F !important;">
 
         <!-- AVISO IMPORTANTE DE PROTECCIÓN DE LA INFORMACIÓN Y NO CONFIDENCIALIDAD -->
-        <div style="background:linear-gradient(135deg, rgba(6,32,26,0.95), rgba(9,18,36,0.96)); border:2px solid #10B981; border-radius:18px; padding:22px 24px; margin-bottom:28px; box-shadow:0 12px 35px -10px rgba(16,185,129,0.35);">
+        <div class="adecco-pearl-surface" style="border-left:5px solid #EA003F !important; border-radius:18px; padding:22px 24px; margin-bottom:28px;">
           <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:10px;">
-            <span style="display:inline-flex; align-items:center; gap:8px; background:rgba(16,185,129,0.22); border:1px solid #10B981; color:#6EE7B7; font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; padding:5px 14px; border-radius:999px; letter-spacing:0.05em;">
+            <span class="security-pill">
               🔒 AVISO IMPORTANTE · CRITERIO PERMANENTE DE PROTECCIÓN DE LA INFORMACIÓN CORPORATIVA
             </span>
-            <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#A7F3D0; font-weight:700;">
-              CUMPLIMIENTO DE SEGURIDAD Y PRIVACIDAD · ADECCO &amp; AMÉRICA MÓVIL
+            <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#18181B; font-weight:800;">
+              CUMPLIMIENTO DE SEGURIDAD Y PRIVACIDAD · ADECCO PERÚ &amp; AMÉRICA MÓVIL
             </span>
           </div>
 
-          <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:clamp(18px, 2.2vw, 23px); font-weight:900; color:#FFFFFF; margin-bottom:8px; line-height:1.25;">
+          <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:clamp(18px, 2.2vw, 23px); font-weight:900; color:#0A0A0C; margin-bottom:8px; line-height:1.25;">
             Declaración Expresa: Aquí NO se muestra ningún apartado de información confidencial ni datos sensibles de la compañía
           </h3>
 
-          <p style="font-size:14px; line-height:1.62; color:#E2E8F0; margin-bottom:16px;">
-            <strong>AVISO IMPORTANTE DE SEGURIDAD:</strong> En cumplimiento estricto de las políticas corporativas de <strong>Protección de la Información, Confidencialidad y Gobernanza de Datos</strong>, se deja constancia expresa de que <strong>en esta página web, en el apartado del Proyecto Final, en los materiales de práctica y en los videos de apertura y cierre NO se muestra, almacena, procesa ni expone ningún apartado de información confidencial</strong>, bases de datos reales, registros de clientes, indicadores financieros reservados, credenciales ni información sensible de <strong>Adecco</strong> ni de la cuenta <strong>América Móvil</strong>. Todo lo exhibido posee carácter estrictamente académico, metodológico y demostrativo.
+          <p style="font-size:14px; line-height:1.62; color:#3F3F46; margin-bottom:16px;">
+            <strong>AVISO IMPORTANTE DE SEGURIDAD:</strong> En cumplimiento estricto de las políticas corporativas de <strong>Protección de la Información, Confidencialidad y Gobernanza de Datos</strong>, se deja constancia expresa de que <strong>en esta página web, en el apartado del Proyecto Final, en los materiales de práctica y en los videos institucionales NO se muestra, almacena, procesa ni expone ningún apartado de información confidencial</strong>, bases de datos reales, registros de clientes, indicadores financieros reservados, credenciales ni información sensible de <strong>Adecco</strong> ni de la cuenta <strong>América Móvil</strong>. Todo lo exhibido posee carácter estrictamente académico, metodológico y demostrativo.
           </p>
 
           <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:12px;">
-            <div style="background:rgba(3,8,18,0.82); border:1px solid rgba(16,185,129,0.35); border-left:4px solid #10B981; border-radius:12px; padding:13px 15px;">
-              <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:14px; font-weight:800; color:#6EE7B7; margin-bottom:4px;">🛡️ 1. Cero Datos Confidenciales Expuestos</div>
-              <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.48;">Ningún apartado del portal ni de las piezas audiovisuales exhibe datos reales o reservados. Los ejemplos utilizan estructuras 100% simuladas y anonimizadas.</p>
+            <div class="adecco-light-surface" style="border-left:4px solid #EA003F !important; border-radius:12px; padding:13px 15px;">
+              <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:14px; font-weight:800; color:#0A0A0C; margin-bottom:4px;">🛡️ 1. Cero Datos Confidenciales Expuestos</div>
+              <p style="font-size:12.5px; color:#3F3F46; line-height:1.48;">Ningún apartado del portal ni de las piezas audiovisuales exhibe datos reales o reservados. Los ejemplos utilizan estructuras 100% simuladas y anonimizadas.</p>
             </div>
-            <div style="background:rgba(3,8,18,0.82); border:1px solid rgba(56,189,248,0.35); border-left:4px solid #38BDF8; border-radius:12px; padding:13px 15px;">
-              <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:14px; font-weight:800; color:#7DD3FC; margin-bottom:4px;">📽️ 2. Criterio en Sustentación del Proyecto Final</div>
-              <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.48;">En las exposiciones de 5 minutos se evalúa únicamente la <strong>arquitectura del flujo, lógica de automatización (Macros/Power Automate/DAX), tiempos ahorrados y estructura de prompts</strong>, resguardando siempre la privacidad operativa.</p>
+            <div class="adecco-light-surface" style="border-left:4px solid #0A0A0C !important; border-radius:12px; padding:13px 15px;">
+              <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:14px; font-weight:800; color:#0A0A0C; margin-bottom:4px;">📽️ 2. Criterio en Sustentación del Proyecto Final</div>
+              <p style="font-size:12.5px; color:#3F3F46; line-height:1.48;">En las exposiciones de 5 minutos se evalúa únicamente la <strong>arquitectura del flujo, lógica de automatización (Macros/Power Automate/DAX), tiempos ahorrados y estructura de prompts</strong>, resguardando siempre la privacidad operativa.</p>
             </div>
-            <div style="background:rgba(3,8,18,0.82); border:1px solid rgba(245,158,11,0.35); border-left:4px solid #F59E0B; border-radius:12px; padding:13px 15px;">
-              <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:14px; font-weight:800; color:#FDE68A; margin-bottom:4px;">🤖 3. Regla de Oro de IA Responsable</div>
-              <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.48;">Queda prohibido ingresar bases de datos sensibles o documentos confidenciales en herramientas públicas externas; los prompts se formulan únicamente con encabezados y reglas lógicas.</p>
+            <div class="adecco-light-surface" style="border-left:4px solid #EA003F !important; border-radius:12px; padding:13px 15px;">
+              <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:14px; font-weight:800; color:#0A0A0C; margin-bottom:4px;">🤖 3. Regla de Oro de IA Responsable</div>
+              <p style="font-size:12.5px; color:#3F3F46; line-height:1.48;">Queda prohibido ingresar bases de datos sensibles o documentos confidenciales en herramientas públicas externas; los prompts se formulan únicamente con encabezados y reglas lógicas.</p>
             </div>
           </div>
         </div>
@@ -1845,35 +1779,78 @@
         <!-- CABECERA DE LA CONSOLA DE PROYECCIÓN DEL PROYECTO FINAL -->
         <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; margin-bottom:22px;">
           <div>
-            <span class="eyebrow" style="background:rgba(56,189,248,0.18); border-color:#38BDF8; color:#7DD3FC; margin-bottom:6px; display:inline-block;">
-              🎬 APARTADO GENERAL DEL PROYECTO FINAL · CONSOLA DE PROYECCIÓN EN SALA (FULL HD 1080p)
+            <span class="eyebrow" style="margin-bottom:6px; display:inline-block;">
+              🎬 ADECCO PERÚ · CONSOLA DE PROYECCIÓN EN SALA (FULL HD 1080p)
             </span>
             <h2 class="section-title" style="text-align:left; font-size:clamp(23px, 2.7vw, 33px);">
-              Proyección Oficial en Sala: Recorrido del Programa, Apertura y Cierre
+              Proyección Oficial en Sala: Recorrido Oficial Adecco, Apertura y Cierre
             </h2>
-            <p style="font-size:14px; color:var(--text-secondary); margin-top:4px;">
-              Proyecta directamente desde aquí en pantalla completa con audio normalizado el <strong>Video del Recorrido Completo del Programa</strong>, el <strong>Video de Apertura ("¡Ahora te toca a ti!")</strong> y el <strong>Video Oficial de Cierre ("Misión Cumplida")</strong>.
+            <p style="font-size:14px; color:#3F3F46; margin-top:4px;">
+              Proyecta directamente en pantalla completa la <strong>nueva versión con Branding Oficial Adecco</strong> o cualquiera de las piezas anteriores (todas conservadas) con audio normalizado.
             </p>
           </div>
           <div style="display:flex; gap:10px; flex-wrap:wrap;">
-            <button type="button" class="btn-kinetic" style="background:linear-gradient(135deg,#059669,#047857); border-color:#6EE7B7;" onclick="projectPortalVideoFull('portalVidRecorrido')">
-              <span>🌟 Proyectar Recorrido del Programa (02:02)</span>
+            <button type="button" class="btn-adecco-red" onclick="projectPortalVideoFull('portalVidRecorridoOficial')">
+              <span>★ Proyectar Recorrido Oficial Adecco (02:04)</span>
             </button>
-            <button type="button" class="btn-kinetic" style="background:linear-gradient(135deg,#0284C7,#1D4ED8); border-color:#7DD3FC;" onclick="projectPortalVideoFull('portalVidApertura')">
-              <span>🚀 Proyectar Apertura</span>
+            <button type="button" class="btn-adecco-black" onclick="projectPortalVideoFull('portalVidApertura')">
+              <span>🚀 Apertura</span>
             </button>
-            <button type="button" class="btn-kinetic" style="background:linear-gradient(135deg,#EE2E24,#991B1B); border-color:#FCA5A5;" onclick="projectPortalVideoFull('portalVidCierre')">
-              <span>🏆 Proyectar Cierre</span>
+            <button type="button" class="btn-adecco-black" onclick="projectPortalVideoFull('portalVidCierre')">
+              <span>🏆 Cierre</span>
             </button>
-            <a href="proyeccion.html" class="btn-kinetic secondary" style="border-color:#F59E0B; color:#FDE68A;">
+            <a href="proyeccion.html" class="btn-adecco-outline">
               <span>🖥️ Abrir Sala de Cine Dedicada</span>
             </a>
           </div>
         </div>
 
-        <!-- TARJETA PRINCIPAL DESTACADA: RECORRIDO COMPLETO DEL PROGRAMA -->
-        <div style="background:rgba(4,9,20,0.94); border:1px solid rgba(16,185,129,0.5); border-top:5px solid #10B981; border-radius:18px; padding:22px; margin-bottom:22px; display:grid; grid-template-columns:repeat(auto-fit, minmax(380px, 1fr)); gap:22px; align-items:center; box-shadow:0 20px 50px -12px rgba(0,0,0,0.85);">
-          <div style="position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:13px; overflow:hidden; border:1px solid rgba(255,255,255,0.16);">
+        <!-- TARJETA PRINCIPAL DESTACADA #1: NUEVA VERSIÓN CON BRANDING OFICIAL ADECCO -->
+        <div class="video-card recorrido-oficial" style="border-radius:18px; padding:22px; margin-bottom:22px; display:grid; grid-template-columns:repeat(auto-fit, minmax(360px, 1fr)); gap:22px; align-items:center;">
+          <div style="position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:13px; overflow:hidden; border:1px solid #E4E4E7;">
+            <video id="portalVidRecorridoOficial" controls preload="metadata" poster="Poster_Recorrido_Adecco_Oficial.jpg" style="width:100%; height:100%; object-fit:contain; display:block; background:#000;">
+              <source src="Video_Recorrido_Adecco_Oficial_Branding_1080p.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div style="display:flex; flex-direction:column; justify-content:space-between; gap:12px;">
+            <div>
+              <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; background:#EA003F; color:#FFFFFF; padding:4px 12px; border-radius:999px;">
+                  ★ NUEVA VERSIÓN · BRANDING OFICIAL ADECCO
+                </span>
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#52525B; font-weight:800;">
+                  1080p · 02:04 · Audio 48 kHz
+                </span>
+              </div>
+              <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:22px; font-weight:900; color:#0A0A0C; margin-bottom:8px;">
+                Recorrido del Programa de Innovación e IA — Adecco Perú · Cuenta América Móvil
+              </h3>
+              <p style="font-size:13.5px; color:#3F3F46; line-height:1.55; margin-bottom:10px;">
+                Edición oficial con la <strong>identidad corporativa de Adecco</strong> (Rojo Carmesí <code>#EA003F</code>, Blanco, Gris Perla y Negro, con el logo oficial de Adecco al frente). Recorre cada herramienta dominada en las sesiones prácticas (IA aplicada con R-C-T-F, Excel + VBA, Word + PDF, Power BI DAX y Power Automate + Outlook + Teams), la guía de referencia de sustentación y los <strong>12 proyectos reales en Sala Estocolmo</strong>.
+              </p>
+            </div>
+            <div>
+              <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+                <button type="button" class="btn-adecco-red" style="flex:1;" onclick="projectPortalVideoFull('portalVidRecorridoOficial')">
+                  🖥️ Pantalla Completa (00:00)
+                </button>
+                <button type="button" class="btn-adecco-black" onclick="togglePortalVideoPlay('portalVidRecorridoOficial')">
+                  ⏯️ Play / Pausa
+                </button>
+                <a class="btn-adecco-outline" href="Video_Recorrido_Adecco_Oficial_Branding_1080p.mp4" download>
+                  📥 Descargar
+                </a>
+              </div>
+              <div class="script-accordion" style="border-radius:10px; padding:10px 13px; font-size:12.2px; line-height:1.5;">
+                <strong>🧭 Etapas del Recorrido Oficial Adecco (02:04):</strong> <em>Visión Adecco Perú → Marco Seguro de IA (R-C-T-F) → Sesión 01 (Excel + VBA) → Sesión 02 (Word/PDF + Power BI DAX) → Sesión 03 (Power Automate + Outlook + Teams) → Guía de Referencia ROI → Cierre Institucional Adecco (12 Proyectos · Sala Estocolmo).</em>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TARJETA CONSERVADA: VERSIÓN ANTERIOR DEL RECORRIDO (TEMA OSCURO) -->
+        <div class="video-card recorrido" style="border-radius:18px; padding:20px; margin-bottom:22px; display:grid; grid-template-columns:repeat(auto-fit, minmax(360px, 1fr)); gap:22px; align-items:center;">
+          <div style="position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:13px; overflow:hidden; border:1px solid #E4E4E7;">
             <video id="portalVidRecorrido" controls preload="metadata" poster="Poster_Recorrido_Adecco.jpg" style="width:100%; height:100%; object-fit:contain; display:block; background:#000;">
               <source src="Video_Recorrido_Programa_Adecco_1080p.mp4" type="video/mp4" />
             </video>
@@ -1881,61 +1858,56 @@
           <div style="display:flex; flex-direction:column; justify-content:space-between; gap:12px;">
             <div>
               <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
-                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; background:rgba(16,185,129,0.22); border:1px solid #10B981; color:#6EE7B7; padding:4px 11px; border-radius:999px;">
-                  🌟 VIDEO PRINCIPAL · RECORRIDO COMPLETO DEL PROGRAMA
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; background:#F0EEEF; border:1px solid #D4D4D8; color:#18181B; padding:4px 11px; border-radius:999px;">
+                  📦 VERSIÓN ANTERIOR CONSERVADA · TEMA OSCURO
                 </span>
-                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#FDE68A; font-weight:700;">
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#52525B; font-weight:700;">
                   1080p · 02:02 · Audio 48 kHz
                 </span>
               </div>
-              <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:21px; font-weight:800; color:#fff; margin-bottom:8px;">
-                El Recorrido de Nuestra Transformación: Ecosistema Microsoft Copilot &amp; 12 Proyectos Reales
+              <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:19.5px; font-weight:800; color:#0A0A0C; margin-bottom:6px;">
+                Recorrido del Programa (Edición Anterior · Estilo Dark Tech)
               </h3>
-              <p style="font-size:13.3px; color:var(--text-secondary); line-height:1.55; margin-bottom:10px;">
-                Presentación integral paso a paso de cada herramienta dominada en el programa (<strong>Microsoft Copilot R-C-T-F, Excel + VBA, Word + PDF, Power BI DAX y Power Automate + Outlook + Teams</strong>), la guía de referencia de sustentación (ROI) y la llegada a los <strong>12 proyectos reales en Sala Estocolmo</strong>.
+              <p style="font-size:13.2px; color:#3F3F46; line-height:1.5; margin-bottom:10px;">
+                Se mantiene íntegra como versión de respaldo y referencia comparativa, disponible para proyección y descarga sin eliminar ningún material previo.
               </p>
             </div>
-            <div>
-              <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
-                <button type="button" class="btn-ghost accent" style="flex:1; justify-content:center; background:linear-gradient(135deg,#059669,#047857); border-color:#6EE7B7; color:#fff; font-weight:800;" onclick="projectPortalVideoFull('portalVidRecorrido')">
-                  🖥️ Proyectar en Pantalla Completa (Con Audio)
-                </button>
-                <button type="button" class="btn-ghost" onclick="togglePortalVideoPlay('portalVidRecorrido')">
-                  ⏯️ Play / Pausa
-                </button>
-                <a class="btn-ghost" href="Video_Recorrido_Programa_Adecco_1080p.mp4" download style="text-decoration:none;">
-                  📥 Descargar
-                </a>
-              </div>
-              <div style="background:rgba(12,21,40,0.78); border:1px solid rgba(255,255,255,0.08); border-radius:10px; padding:10px 13px; font-size:12.2px; color:var(--text-secondary); line-height:1.5;">
-                <strong style="color:#6EE7B7;">🧭 Etapas del Video:</strong> <em>Visión del Programa → Motor Central Copilot (R-C-T-F) → Sesión 01 (Excel + VBA) → Sesión 02 (Word/PDF + Power BI DAX) → Sesión 03 (Power Automate + Outlook + Teams) → Guía de Referencia ROI → Gran Conclusión 3D (Sala Estocolmo).</em>
-              </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn-adecco-black" style="flex:1;" onclick="projectPortalVideoFull('portalVidRecorrido')">
+                🖥️ Proyectar Versión Anterior
+              </button>
+              <button type="button" class="btn-adecco-outline" onclick="togglePortalVideoPlay('portalVidRecorrido')">
+                ⏯️ Play / Pausa
+              </button>
+              <a class="btn-adecco-outline" href="Video_Recorrido_Programa_Adecco_1080p.mp4" download>
+                📥 Descargar
+              </a>
             </div>
           </div>
         </div>
 
         <!-- REPRODUCTORES DUALES: VIDEO DE APERTURA Y VIDEO DE CIERRE -->
-        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(420px, 1fr)); gap:22px;">
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(400px, 1fr)); gap:22px;">
 
           <!-- TARJETA VIDEO 01: APERTURA DE LAS EXPOSICIONES -->
-          <div style="background:rgba(4,9,20,0.92); border:1px solid rgba(56,189,248,0.4); border-top:5px solid #38BDF8; border-radius:18px; padding:20px; display:flex; flex-direction:column; justify-content:space-between; box-shadow:0 18px 45px -12px rgba(0,0,0,0.8);">
+          <div class="video-card apertura" style="border-radius:18px; padding:20px; display:flex; flex-direction:column; justify-content:space-between;">
             <div>
               <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
-                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; background:rgba(56,189,248,0.18); border:1px solid #38BDF8; color:#7DD3FC; padding:4px 11px; border-radius:999px;">
-                  ▶️ VIDEO 01 · APERTURA DE EXPOSICIONES
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; background:#0A0A0C; color:#FFFFFF; padding:4px 11px; border-radius:999px;">
+                  ▶️ VIDEO APERTURA · EXPOSICIONES
                 </span>
-                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#6EE7B7; font-weight:700;">
-                  1080p · 31.1s · Sin Subtítulos
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#52525B; font-weight:700;">
+                  1080p · 31.1s
                 </span>
               </div>
-              <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:20px; font-weight:800; color:#fff; margin-bottom:6px;">
-                Video de Apertura: "¡Ahora te toca a ti!" (Inmersión IA)
+              <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:20px; font-weight:800; color:#0A0A0C; margin-bottom:6px;">
+                Video de Apertura: "¡Ahora te toca a ti!"
               </h3>
-              <p style="font-size:13px; color:var(--text-secondary); line-height:1.5; margin-bottom:14px;">
+              <p style="font-size:13px; color:#3F3F46; line-height:1.5; margin-bottom:14px;">
                 Da inicio a las sustentaciones del Proyecto Final invitando a cada participante a tomar el escenario y demostrar cómo transformó datos e ideas en soluciones reales.
               </p>
 
-              <div style="position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:13px; overflow:hidden; border:1px solid rgba(255,255,255,0.16); margin-bottom:14px;">
+              <div style="position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:13px; overflow:hidden; border:1px solid #E4E4E7; margin-bottom:14px;">
                 <video id="portalVidApertura" controls preload="metadata" poster="Poster_Apertura_Adecco.jpg" style="width:100%; height:100%; object-fit:contain; display:block; background:#000;">
                   <source src="Video_Apertura_Exposiciones_Adecco_1080p.mp4" type="video/mp4" />
                 </video>
@@ -1944,41 +1916,41 @@
 
             <div>
               <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
-                <button type="button" class="btn-ghost accent" style="flex:1; justify-content:center; background:linear-gradient(135deg,#0284C7,#1D4ED8); border-color:#7DD3FC; color:#fff; font-weight:800;" onclick="projectPortalVideoFull('portalVidApertura')">
-                  🖥️ Proyectar en Pantalla Completa (Con Audio)
+                <button type="button" class="btn-adecco-black" style="flex:1;" onclick="projectPortalVideoFull('portalVidApertura')">
+                  🖥️ Proyectar en Pantalla Completa
                 </button>
-                <button type="button" class="btn-ghost" onclick="togglePortalVideoPlay('portalVidApertura')">
+                <button type="button" class="btn-adecco-outline" onclick="togglePortalVideoPlay('portalVidApertura')">
                   ⏯️ Play / Pausa
                 </button>
-                <a class="btn-ghost" href="Video_Apertura_Exposiciones_Adecco_1080p.mp4" download style="text-decoration:none;">
+                <a class="btn-adecco-outline" href="Video_Apertura_Exposiciones_Adecco_1080p.mp4" download>
                   📥 Descargar
                 </a>
               </div>
-              <div style="background:rgba(12,21,40,0.78); border:1px solid rgba(255,255,255,0.08); border-radius:10px; padding:10px 13px; font-size:12.2px; color:var(--text-secondary); line-height:1.5;">
-                <strong style="color:#7DD3FC;">🎙️ Guion Hablado:</strong> <em>"Todo gran cambio comienza cuando cruzamos la puerta y entramos al corazón de la inteligencia artificial. Aquí transformamos miles de datos e ideas en soluciones reales que impulsan nuestro trabajo diario. Hoy te paso toda esta energía para que sorprendas al equipo. ¡Ahora te toca a ti! El escenario es tuyo: inspira con tu proyecto. Adecco: hacemos que el futuro del trabajo funcione para todos."</em>
+              <div class="script-accordion" style="border-radius:10px; padding:10px 13px; font-size:12.2px; line-height:1.5;">
+                <strong>🎙️ Guion Hablado:</strong> <em>"Todo gran cambio comienza cuando cruzamos la puerta y entramos al corazón de la inteligencia artificial. Aquí transformamos miles de datos e ideas en soluciones reales que impulsan nuestro trabajo diario. Hoy te paso toda esta energía para que sorprendas al equipo. ¡Ahora te toca a ti! El escenario es tuyo: inspira con tu proyecto. Adecco: hacemos que el futuro del trabajo funcione para todos."</em>
               </div>
             </div>
           </div>
 
           <!-- TARJETA VIDEO 02: CIERRE OFICIAL DEL PROGRAMA -->
-          <div style="background:rgba(4,9,20,0.92); border:1px solid rgba(238,46,36,0.45); border-top:5px solid #EE2E24; border-radius:18px; padding:20px; display:flex; flex-direction:column; justify-content:space-between; box-shadow:0 18px 45px -12px rgba(0,0,0,0.8);">
+          <div class="video-card cierre" style="border-radius:18px; padding:20px; display:flex; flex-direction:column; justify-content:space-between;">
             <div>
               <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
-                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; background:rgba(238,46,36,0.22); border:1px solid #EE2E24; color:#FCA5A5; padding:4px 11px; border-radius:999px;">
-                  🏆 VIDEO 02 · CIERRE Y CLAUSURA DEL PROGRAMA
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; background:#FFF1F4; border:1px solid #FDA4AF; color:#EA003F; padding:4px 11px; border-radius:999px;">
+                  🏆 VIDEO CLAUSURA · CIERRE DEL PROGRAMA
                 </span>
-                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#6EE7B7; font-weight:700;">
-                  1080p · 29.8s · Sin Subtítulos
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#52525B; font-weight:700;">
+                  1080p · 29.8s
                 </span>
               </div>
-              <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:20px; font-weight:800; color:#fff; margin-bottom:6px;">
+              <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:20px; font-weight:800; color:#0A0A0C; margin-bottom:6px;">
                 Video de Cierre: "Misión Cumplida — Equipo América Móvil"
               </h3>
-              <p style="font-size:13px; color:var(--text-secondary); line-height:1.5; margin-bottom:14px;">
+              <p style="font-size:13px; color:#3F3F46; line-height:1.5; margin-bottom:14px;">
                 Broche de oro para la clausura del programa tras la premiación y entrega de certificados, agradeciendo a todo el equipo de América Móvil por liderar el cambio.
               </p>
 
-              <div style="position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:13px; overflow:hidden; border:1px solid rgba(255,255,255,0.16); margin-bottom:14px;">
+              <div style="position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:13px; overflow:hidden; border:1px solid #E4E4E7; margin-bottom:14px;">
                 <video id="portalVidCierre" controls preload="metadata" poster="Poster_Cierre_Adecco.jpg" style="width:100%; height:100%; object-fit:contain; display:block; background:#000;">
                   <source src="Video_Cierre_Final_Adecco_1080p.mp4" type="video/mp4" />
                 </video>
@@ -1987,18 +1959,18 @@
 
             <div>
               <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
-                <button type="button" class="btn-ghost accent" style="flex:1; justify-content:center; background:linear-gradient(135deg,#EE2E24,#991B1B); border-color:#FCA5A5; color:#fff; font-weight:800;" onclick="projectPortalVideoFull('portalVidCierre')">
-                  🖥️ Proyectar en Pantalla Completa (Con Audio)
+                <button type="button" class="btn-adecco-red" style="flex:1;" onclick="projectPortalVideoFull('portalVidCierre')">
+                  🖥️ Proyectar en Pantalla Completa
                 </button>
-                <button type="button" class="btn-ghost" onclick="togglePortalVideoPlay('portalVidCierre')">
+                <button type="button" class="btn-adecco-outline" onclick="togglePortalVideoPlay('portalVidCierre')">
                   ⏯️ Play / Pausa
                 </button>
-                <a class="btn-ghost" href="Video_Cierre_Final_Adecco_1080p.mp4" download style="text-decoration:none;">
+                <a class="btn-adecco-outline" href="Video_Cierre_Final_Adecco_1080p.mp4" download>
                   📥 Descargar
                 </a>
               </div>
-              <div style="background:rgba(12,21,40,0.78); border:1px solid rgba(255,255,255,0.08); border-radius:10px; padding:10px 13px; font-size:12.2px; color:var(--text-secondary); line-height:1.5;">
-                <strong style="color:#FCA5A5;">🎙️ Guion Hablado:</strong> <em>"Hola equipo. Hoy dimos un gran paso juntos: la inteligencia artificial ya trabaja a nuestro lado. Automatizamos reportes, creamos tableros claros y conectamos procesos para ganar horas de valor cada día. Gracias a todo el equipo de América Móvil por asumir el reto y liderar el cambio. Misión cumplida. Nuestra mayor fuerza siempre eres tú. Adecco: hacemos que el futuro del trabajo funcione para todos."</em>
+              <div class="script-accordion" style="border-radius:10px; padding:10px 13px; font-size:12.2px; line-height:1.5;">
+                <strong>🎙️ Guion Hablado:</strong> <em>"Hola equipo. Hoy dimos un gran paso juntos: la inteligencia artificial ya trabaja a nuestro lado. Automatizamos reportes, creamos tableros claros y conectamos procesos para ganar horas de valor cada día. Gracias a todo el equipo de América Móvil por asumir el reto y liderar el cambio. Misión cumplida. Nuestra mayor fuerza siempre eres tú. Adecco: hacemos que el futuro del trabajo funcione para todos."</em>
               </div>
             </div>
           </div>
@@ -2009,10 +1981,10 @@
 
     <!-- ================= FECHA DEFINITIVA Y LINEAMIENTOS OBLIGATORIOS (VIERNES 18 DIC · DESDE 10:30 AM · SALA ESTOCOLMO) ================= -->
     <section id="funcion-final" class="section" style="padding-top:24px; padding-bottom:24px;">
-      <div class="spotlight-card" style="padding:32px; border:1px solid rgba(245,158,11,0.55); background:radial-gradient(800px circle at 50% 0%, rgba(245,158,11,0.18), rgba(218,41,28,0.1) 45%, rgba(8,14,28,0.94) 85%); box-shadow:0 25px 70px -15px rgba(0,0,0,0.85);">
+      <div class="spotlight-card" style="padding:32px; border-top:6px solid #0A0A0C !important;">
         <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; margin-bottom:18px;">
           <div>
-            <span class="eyebrow" style="background:rgba(245,158,11,0.2); border-color:#F59E0B; color:#FDE68A; margin-bottom:8px; display:inline-block;">
+            <span class="eyebrow" style="margin-bottom:8px; display:inline-block;">
               🏆 FECHA DEFINITIVA CONFIRMADA · VIERNES 18 DE DICIEMBRE DE 2026 · DESDE LAS 10:30 AM · SALA ESTOCOLMO
             </span>
             <h2 class="section-title" style="text-align:left; font-size:clamp(24px, 2.8vw, 34px);">
@@ -2020,94 +1992,94 @@
             </h2>
           </div>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <a href="sustentacion.html" class="btn-kinetic" style="background:linear-gradient(135deg,#DA291C,#B45309); border-color:#FDE68A;">
+            <a href="sustentacion.html" class="btn-adecco-red">
               <span>⏱️ Abrir Guía Completa + Cronómetro</span>
             </a>
-            <a href="proyeccion.html" class="btn-kinetic secondary" style="border-color:#10B981; color:#6EE7B7;">
+            <a href="proyeccion.html" class="btn-adecco-black">
               <span>🎬 Sala de Proyección (Videos)</span>
             </a>
-            <a href="correo_final.html" class="btn-kinetic secondary">
-              <span>📧 Correo Tentativo 18 Dic (Outlook)</span>
+            <a href="correo_final.html" class="btn-adecco-outline">
+              <span>📧 Correo Oficial 18 Dic</span>
             </a>
           </div>
         </div>
 
         <!-- AVISO OFICIAL DE FECHA, HORA Y SALA CONFIRMADA -->
-        <div style="background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.45); border-left:4px solid #10B981; border-radius:12px; padding:14px 18px; margin-bottom:20px; font-size:13.5px; color:#D1FAE5; line-height:1.55;">
+        <div style="background:#FFF1F4; border:1px solid #FDA4AF; border-left:5px solid #EA003F; border-radius:12px; padding:14px 18px; margin-bottom:20px; font-size:13.5px; color:#18181B; line-height:1.55;">
           <strong>📅 Programación Oficial Confirmada:</strong> El <strong>viernes 18 de diciembre de 2026</strong>, <strong>a partir de las 10:30 AM en la Sala Estocolmo</strong>, queda establecido como la <strong>fecha definitiva</strong> para la entrega y sustentación de proyectos del programa de capacitación de IA.
         </div>
 
         <!-- 4 LINEAMIENTOS OBLIGATORIOS (ALINEADOS A DIRECCIÓN Y GERENCIA) -->
         <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:12px; margin-bottom:24px;">
-          <div style="background:rgba(3,6,12,0.82); border:1px solid rgba(255,255,255,0.1); border-left:4px solid #DA291C; border-radius:14px; padding:16px;">
-            <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; color:#FCA5A5; margin-bottom:4px;">1. FORMATO EJECUTIVO DE ALTO IMPACTO</div>
-            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:15.5px; font-weight:800; color:#fff; margin-bottom:4px;">Extensión Estricta: 4 a 5 Láminas</div>
-            <p style="font-size:12.8px; color:var(--text-secondary); line-height:1.48;">La presentación debe ser <strong>directa, visual y enfocada en resultados</strong>, eliminando detalles operativos innecesarios. Formato aceptado: <strong>PowerPoint (<code>.ppt/.pptx</code>) o PDF (<code>.pdf</code>)</strong>.</p>
+          <div class="adecco-pearl-surface" style="border-left:4px solid #EA003F !important; border-radius:14px; padding:16px;">
+            <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; color:#EA003F; margin-bottom:4px;">1. FORMATO EJECUTIVO DE ALTO IMPACTO</div>
+            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:15.5px; font-weight:800; color:#0A0A0C; margin-bottom:4px;">Extensión Estricta: 4 a 5 Láminas</div>
+            <p style="font-size:12.8px; color:#3F3F46; line-height:1.48;">La presentación debe ser <strong>directa, visual y enfocada en resultados</strong>, eliminando detalles operativos innecesarios. Formato aceptado: <strong>PowerPoint (<code>.ppt/.pptx</code>) o PDF (<code>.pdf</code>)</strong>.</p>
           </div>
-          <div style="background:rgba(3,6,12,0.82); border:1px solid rgba(255,255,255,0.1); border-left:4px solid #10B981; border-radius:14px; padding:16px;">
-            <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; color:#6EE7B7; margin-bottom:4px;">2. CUANTIFICACIÓN OBLIGATORIA (ROI)</div>
-            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:15.5px; font-weight:800; color:#fff; margin-bottom:4px;">3 Indicadores Concretos y Medibles</div>
-            <p style="font-size:12.8px; color:var(--text-secondary); line-height:1.48;"><strong>Tiempo:</strong> ahorro en horas-hombre y menos reprocesos · <strong>Dinero / Facturación:</strong> ahorro directo, ciclos de facturación y prevención de penalidades · <strong>Impacto en la Cuenta:</strong> beneficio tangible para <strong>América Móvil</strong>.</p>
+          <div class="adecco-pearl-surface" style="border-left:4px solid #0A0A0C !important; border-radius:14px; padding:16px;">
+            <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; color:#EA003F; margin-bottom:4px;">2. CUANTIFICACIÓN OBLIGATORIA (ROI)</div>
+            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:15.5px; font-weight:800; color:#0A0A0C; margin-bottom:4px;">3 Indicadores Concretos y Medibles</div>
+            <p style="font-size:12.8px; color:#3F3F46; line-height:1.48;"><strong>Tiempo:</strong> ahorro en horas-hombre y menos reprocesos · <strong>Dinero / Facturación:</strong> ahorro directo, ciclos de facturación y prevención de penalidades · <strong>Impacto en la Cuenta:</strong> beneficio tangible para <strong>América Móvil</strong>.</p>
           </div>
-          <div style="background:rgba(3,6,12,0.82); border:1px solid rgba(255,255,255,0.1); border-left:4px solid #F59E0B; border-radius:14px; padding:16px;">
-            <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; color:#FDE68A; margin-bottom:4px;">3. CRITERIO Y COMPROMISO PROFESIONAL</div>
-            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:15.5px; font-weight:800; color:#fff; margin-bottom:4px;">Rigor Técnico No Negociable</div>
-            <p style="font-size:12.8px; color:var(--text-secondary); line-height:1.48;">Una presentación ejecutiva es el reflejo directo de cómo cada profesional percibe y valora su propio trabajo. El nivel de <strong>rigor técnico y solidez de los resultados</strong> no es negociable.</p>
+          <div class="adecco-pearl-surface" style="border-left:4px solid #EA003F !important; border-radius:14px; padding:16px;">
+            <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; color:#EA003F; margin-bottom:4px;">3. CRITERIO Y COMPROMISO PROFESIONAL</div>
+            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:15.5px; font-weight:800; color:#0A0A0C; margin-bottom:4px;">Rigor Técnico No Negociable</div>
+            <p style="font-size:12.8px; color:#3F3F46; line-height:1.48;">Una presentación ejecutiva es el reflejo directo de cómo cada profesional percibe y valora su propio trabajo. El nivel de <strong>rigor técnico y solidez de los resultados</strong> no es negociable.</p>
           </div>
-          <div style="background:rgba(3,6,12,0.82); border:1px solid rgba(255,255,255,0.1); border-left:4px solid #38BDF8; border-radius:14px; padding:16px;">
-            <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; color:#7DD3FC; margin-bottom:4px;">🤝 ACOMPAÑAMIENTO Y METODOLOGÍA</div>
-            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:15.5px; font-weight:800; color:#fff; margin-bottom:4px;">Coordinación de Revisiones Previas</div>
-            <p style="font-size:12.8px; color:var(--text-secondary); line-height:1.48;">Apoyo técnico disponible para validar propuestas, afinar cálculos de ROI y estructurar láminas. <strong>La iniciativa y responsabilidad de coordinar revisiones recae en cada colaborador</strong> antes del 18 de diciembre.</p>
+          <div class="adecco-pearl-surface" style="border-left:4px solid #0A0A0C !important; border-radius:14px; padding:16px;">
+            <div style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; color:#EA003F; margin-bottom:4px;">🤝 ACOMPAÑAMIENTO Y METODOLOGÍA</div>
+            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:15.5px; font-weight:800; color:#0A0A0C; margin-bottom:4px;">Coordinación de Revisiones Previas</div>
+            <p style="font-size:12.8px; color:#3F3F46; line-height:1.48;">Apoyo técnico disponible para validar propuestas, afinar cálculos de ROI y estructurar láminas. <strong>La iniciativa y responsabilidad de coordinar revisiones recae en cada colaborador</strong> antes del 18 de diciembre.</p>
           </div>
         </div>
 
         <!-- ESTRUCTURA GANADORA DE 5 MINUTOS EN 3 BLOQUES (CASO AMÉRICA MÓVIL) -->
-        <div style="background:rgba(4,9,20,0.88); border:1px solid rgba(56,189,248,0.3); border-radius:18px; padding:22px; margin-bottom:24px;">
+        <div class="adecco-pearl-surface" style="border-radius:18px; padding:22px; margin-bottom:24px;">
           <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
-            <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:19px; font-weight:800; color:#fff;">
+            <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:19px; font-weight:800; color:#0A0A0C;">
               🎯 Guía Ejecutiva de Sustentación: 4 a 5 Láminas en 3 Bloques de Alto Impacto (5 Min + Preguntas)
             </h3>
-            <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; color:#FDE68A; background:rgba(245,158,11,0.15); border:1px solid rgba(245,158,11,0.4); padding:4px 12px; border-radius:999px;">
+            <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; color:#EA003F; background:#FFF1F4; border:1px solid #FDA4AF; padding:4px 12px; border-radius:999px; font-weight:800;">
               Alineado a las expectativas de Dirección y Gerencia
             </span>
           </div>
 
           <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:14px;">
             <!-- BLOQUE 1 -->
-            <div style="background:rgba(12,21,40,0.85); border:1px solid rgba(56,189,248,0.35); border-top:4px solid #38BDF8; border-radius:14px; padding:16px;">
-              <div style="display:flex; justify-content:space-between; font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:#7DD3FC; margin-bottom:6px;">
+            <div class="adecco-light-surface" style="border-top:4px solid #0A0A0C !important; border-radius:14px; padding:16px;">
+              <div style="display:flex; justify-content:space-between; font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:#EA003F; margin-bottom:6px;">
                 <span>BLOQUE 01 · LÁMINA 1</span>
                 <span>0:00 A 1:00 (1 MINUTO)</span>
               </div>
-              <h4 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:16px; font-weight:800; color:#fff; margin-bottom:8px;">Rol y Contexto en América Móvil</h4>
-              <p style="font-size:13px; color:var(--text-secondary); line-height:1.5;">
+              <h4 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:16px; font-weight:800; color:#0A0A0C; margin-bottom:8px;">Rol y Contexto en América Móvil</h4>
+              <p style="font-size:13px; color:#3F3F46; line-height:1.5;">
                 • <strong>0:00 – 0:30:</strong> Quién eres, tu cargo y frente operativo.<br>
                 • <strong>0:30 – 1:00:</strong> Qué proceso crítico gestionas en <strong>América Móvil</strong> y por qué es estratégico para la cuenta (directo y sin rodeos operativos).
               </p>
             </div>
 
             <!-- BLOQUE 2 -->
-            <div style="background:rgba(12,21,40,0.85); border:1px solid rgba(218,41,28,0.4); border-top:4px solid #DA291C; border-radius:14px; padding:16px;">
-              <div style="display:flex; justify-content:space-between; font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:#FCA5A5; margin-bottom:6px;">
+            <div class="adecco-light-surface" style="border-top:4px solid #EA003F !important; border-radius:14px; padding:16px;">
+              <div style="display:flex; justify-content:space-between; font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:#EA003F; margin-bottom:6px;">
                 <span>BLOQUE 02 · LÁMINAS 2 Y 3</span>
                 <span>1:00 A 3:00 (1:30–2 MIN)</span>
               </div>
-              <h4 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:16px; font-weight:800; color:#fff; margin-bottom:8px;">Dolor Cuantificado + Solución Visual en Acción</h4>
-              <p style="font-size:12.8px; color:var(--text-secondary); line-height:1.5;">
-                Presenta el problema con cifras reales (horas-hombre, reprocesos, riesgo de penalidad o retraso en facturación) y <strong>muestra visualmente tu solución ejecutándose</strong> (Power Automate, Excel VBA, Power BI o Word + Copilot), eliminando detalles operativos innecesarios.
+              <h4 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:16px; font-weight:800; color:#0A0A0C; margin-bottom:8px;">Dolor Cuantificado + Solución Visual en Acción</h4>
+              <p style="font-size:12.8px; color:#3F3F46; line-height:1.5;">
+                Presenta el problema con cifras reales (horas-hombre, reprocesos, riesgo de penalidad o retraso en facturación) y <strong>muestra visualmente tu solución ejecutándose</strong> (Power Automate, Excel VBA, Power BI o Word + IA), eliminando detalles operativos innecesarios.
               </p>
             </div>
 
             <!-- BLOQUE 3 -->
-            <div style="background:rgba(12,21,40,0.85); border:1px solid rgba(16,185,129,0.4); border-top:4px solid #10B981; border-radius:14px; padding:16px;">
-              <div style="display:flex; justify-content:space-between; font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:#6EE7B7; margin-bottom:6px;">
+            <div class="adecco-light-surface" style="border-top:4px solid #0A0A0C !important; border-radius:14px; padding:16px;">
+              <div style="display:flex; justify-content:space-between; font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:#EA003F; margin-bottom:6px;">
                 <span>BLOQUE 03 · LÁMINAS 4 Y 5</span>
                 <span>3:00 A 5:00 (2 MINUTOS)</span>
               </div>
-              <h4 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:16px; font-weight:800; color:#fff; margin-bottom:8px;">ROI Medible (3 Pilares) + Prompts Copilot</h4>
-              <p style="font-size:13px; color:var(--text-secondary); line-height:1.5;">
+              <h4 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:16px; font-weight:800; color:#0A0A0C; margin-bottom:8px;">ROI Medible (3 Pilares) + Prompts IA</h4>
+              <p style="font-size:13px; color:#3F3F46; line-height:1.5;">
                 • <strong>ROI obligatorio en 3 frentes:</strong> <strong>Tiempo</strong> (horas-hombre ahorradas), <strong>Dinero / Facturación</strong> (ahorro de costos o prevención de penalidades) e <strong>Impacto en América Móvil</strong> (calidad, confiabilidad y satisfacción).<br>
-                • Muestra los <strong>prompts clave en Copilot</strong> y cómo tu criterio del negocio construyó resultados sólidos.
+                • Muestra los <strong>prompts clave en IA</strong> y cómo tu criterio del negocio construyó resultados sólidos.
               </p>
             </div>
           </div>
@@ -2116,94 +2088,94 @@
         <!-- ESTRUCTURA REFERENCIAL DE JORNADA Y ORDEN DE PARTICIPANTES EN 2 COLUMNAS -->
         <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(360px, 1fr)); gap:18px;">
           <!-- COLUMNA 1: ESTRUCTURA REFERENCIAL -->
-          <div style="background:rgba(3,6,12,0.82); border:1px solid var(--border-hairline); border-radius:16px; padding:18px;">
+          <div class="adecco-pearl-surface" style="border-radius:16px; padding:18px;">
             <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; margin-bottom:12px;">
-              <h4 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:16.5px; font-weight:800; color:#FDE68A;">
+              <h4 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:16.5px; font-weight:800; color:#0A0A0C;">
                 📋 Estructura Oficial de la Jornada
               </h4>
-              <span style="font-family:'JetBrains Mono',monospace; font-size:10.5px; color:var(--cyan-glow);">VIE 18 DIC · DESDE 10:30 AM · SALA ESTOCOLMO</span>
+              <span style="font-family:'JetBrains Mono',monospace; font-size:10.5px; color:#EA003F; font-weight:800;">VIE 18 DIC · DESDE 10:30 AM · SALA ESTOCOLMO</span>
             </div>
-            <div style="font-size:12.8px; line-height:1.65; color:var(--text-secondary);">
-              <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid rgba(255,255,255,0.06);">
-                <strong style="color:#FCA5A5; font-family:'JetBrains Mono',monospace;">Pre-Evento</strong>
+            <div style="font-size:12.8px; line-height:1.65; color:#3F3F46;">
+              <div style="display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid #E4E4E7;">
+                <strong style="color:#EA003F; font-family:'JetBrains Mono',monospace;">Pre-Evento</strong>
                 <span>Recepción de presentaciones (<strong>Solo PPT o PDF · 4 a 5 láminas</strong>)</span>
               </div>
-              <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid rgba(255,255,255,0.06);">
-                <strong style="color:#7DD3FC; font-family:'JetBrains Mono',monospace;">Previo Inicio</strong>
+              <div style="display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid #E4E4E7;">
+                <strong style="color:#0A0A0C; font-family:'JetBrains Mono',monospace;">Previo Inicio</strong>
                 <span>Publicación del <strong>Orden Oficial de Exposiciones</strong> en esta web</span>
               </div>
-              <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid rgba(255,255,255,0.06);">
-                <strong style="color:#fff; font-family:'JetBrains Mono',monospace;">Desde 10:30 AM</strong>
+              <div style="display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid #E4E4E7;">
+                <strong style="color:#0A0A0C; font-family:'JetBrains Mono',monospace;">Desde 10:30 AM</strong>
                 <span>Recepción en <strong>Sala Estocolmo</strong> y credenciales pendientes</span>
               </div>
-              <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid rgba(255,255,255,0.06);">
-                <strong style="color:#fff; font-family:'JetBrains Mono',monospace;">Fase 02 (15m)</strong>
+              <div style="display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid #E4E4E7;">
+                <strong style="color:#0A0A0C; font-family:'JetBrains Mono',monospace;">Fase 02 (15m)</strong>
                 <span>Verificación técnica y explicación de la agenda final</span>
               </div>
-              <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(245,158,11,0.1); padding-left:6px; padding-right:6px; border-radius:6px;">
-                <strong style="color:#FDE68A; font-family:'JetBrains Mono',monospace;">Apertura (5m)</strong>
-                <span style="color:#FDE68A; font-weight:700;">🎙️ Inicio Oficial y Palabras de Apertura</span>
+              <div style="display:flex; justify-content:space-between; padding:6px 8px; border-bottom:1px solid #E4E4E7; background:#FFF1F4; border-radius:6px;">
+                <strong style="color:#EA003F; font-family:'JetBrains Mono',monospace;">Apertura (5m)</strong>
+                <span style="color:#0A0A0C; font-weight:800;">🎙️ Inicio Oficial y Palabras de Apertura</span>
               </div>
-              <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid rgba(255,255,255,0.06);">
-                <strong style="color:#7DD3FC; font-family:'JetBrains Mono',monospace;">Bloque I</strong>
+              <div style="display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid #E4E4E7;">
+                <strong style="color:#0A0A0C; font-family:'JetBrains Mono',monospace;">Bloque I</strong>
                 <span><strong>Sustentaciones Ejecutivas — Primer Bloque</strong> (5m + 3m preg.)</span>
               </div>
-              <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(16,185,129,0.1); padding-left:6px; padding-right:6px; border-radius:6px;">
-                <strong style="color:#6EE7B7; font-family:'JetBrains Mono',monospace;">Pausa (10m)</strong>
-                <span style="color:#6EE7B7; font-weight:700;">☕ Coffee Break Oficial (10 minutos)</span>
+              <div style="display:flex; justify-content:space-between; padding:6px 8px; border-bottom:1px solid #E4E4E7; background:#FFFFFF; border-radius:6px;">
+                <strong style="color:#EA003F; font-family:'JetBrains Mono',monospace;">Pausa (10m)</strong>
+                <span style="color:#0A0A0C; font-weight:800;">☕ Coffee Break Oficial (10 minutos)</span>
               </div>
-              <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid rgba(255,255,255,0.06);">
-                <strong style="color:#7DD3FC; font-family:'JetBrains Mono',monospace;">Bloque II</strong>
+              <div style="display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid #E4E4E7;">
+                <strong style="color:#0A0A0C; font-family:'JetBrains Mono',monospace;">Bloque II</strong>
                 <span><strong>Sustentaciones Ejecutivas — Segundo Bloque</strong></span>
               </div>
-              <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid rgba(255,255,255,0.06);">
-                <strong style="color:#E9D5FF; font-family:'JetBrains Mono',monospace;">Evaluación</strong>
+              <div style="display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid #E4E4E7;">
+                <strong style="color:#0A0A0C; font-family:'JetBrains Mono',monospace;">Evaluación</strong>
                 <span>⚖️ Deliberación del Jurado Calificador</span>
               </div>
-              <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(245,158,11,0.1); padding-left:6px; padding-right:6px; border-radius:6px;">
-                <strong style="color:#FDE68A; font-family:'JetBrains Mono',monospace;">Premiación</strong>
-                <span style="color:#FDE68A; font-weight:700;">🏆 Premiación y Entrega de Certificados</span>
+              <div style="display:flex; justify-content:space-between; padding:6px 8px; border-bottom:1px solid #E4E4E7; background:#FFF1F4; border-radius:6px;">
+                <strong style="color:#EA003F; font-family:'JetBrains Mono',monospace;">Premiación</strong>
+                <span style="color:#0A0A0C; font-weight:800;">🏆 Premiación y Entrega de Certificados</span>
               </div>
-              <div style="display:flex; justify-content:space-between; padding:5px 0;">
-                <strong style="color:#FCA5A5; font-family:'JetBrains Mono',monospace;">Clausura</strong>
+              <div style="display:flex; justify-content:space-between; padding:6px 0;">
+                <strong style="color:#EA003F; font-family:'JetBrains Mono',monospace;">Clausura</strong>
                 <span>🎬 <strong>Palabras Finales y Cierre Oficial del Programa</strong></span>
               </div>
             </div>
           </div>
 
           <!-- COLUMNA 2: TABLERO DEL ORDEN DE EXPOSICIONES -->
-          <div style="background:rgba(3,6,12,0.82); border:1px solid var(--border-hairline); border-radius:16px; padding:18px; display:flex; flex-direction:column; justify-content:space-between;">
+          <div class="adecco-pearl-surface" style="border-radius:16px; padding:18px; display:flex; flex-direction:column; justify-content:space-between;">
             <div>
               <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
-                <h4 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:16.5px; font-weight:800; color:#7DD3FC;">
+                <h4 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:16.5px; font-weight:800; color:#0A0A0C;">
                   ✅ Orden Oficial Confirmado — 12 Expositores (Vie 18 Dic)
                 </h4>
                 <div style="display:flex; gap:6px; flex-wrap:wrap;">
-                  <a href="Orden_Oficial_Exposiciones_18Dic_Adecco_IA.docx" download style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:700; color:#6EE7B7; text-decoration:none; background:rgba(16,185,129,0.18); border:1px solid rgba(16,185,129,0.5); padding:5px 10px; border-radius:6px; display:inline-flex; align-items:center; gap:5px;">
+                  <a href="Orden_Oficial_Exposiciones_18Dic_Adecco_IA.docx" download style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:#FFFFFF; text-decoration:none; background:#0A0A0C; padding:5px 10px; border-radius:999px; display:inline-flex; align-items:center; gap:5px;">
                     📋 Orden (.docx)
                   </a>
-                  <a href="Formulario_Calificacion_Jurado_Adecco_IA.docx" download style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:700; color:#FCA5A5; text-decoration:none; background:rgba(218,41,28,0.22); border:1px solid rgba(218,41,28,0.5); padding:5px 10px; border-radius:6px; display:inline-flex; align-items:center; gap:5px;">
+                  <a href="Formulario_Calificacion_Jurado_Adecco_IA.docx" download style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:#FFFFFF; text-decoration:none; background:#EA003F; padding:5px 10px; border-radius:999px; display:inline-flex; align-items:center; gap:5px;">
                     📄 Ficha Word (.docx)
                   </a>
-                  <button type="button" onclick="randomizePortalOrderLive()" style="cursor:pointer; font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:#000; background:linear-gradient(135deg,#F59E0B,#FBBF24); border:1px solid #FDE68A; padding:5px 11px; border-radius:6px;">
-                    🎲 Sortear en Vivo
+                  <button type="button" onclick="randomizePortalOrderLive()" style="cursor:pointer; font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:#0A0A0C; background:#FFFFFF; border:1.5px solid #0A0A0C; padding:4px 10px; border-radius:999px;">
+                    🎲 Sortear
                   </button>
-                  <button type="button" onclick="copyPortalOrderLive()" style="cursor:pointer; font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:700; color:#7DD3FC; background:rgba(56,189,248,0.14); border:1px solid rgba(56,189,248,0.45); padding:5px 10px; border-radius:6px;">
+                  <button type="button" onclick="copyPortalOrderLive()" style="cursor:pointer; font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:#0A0A0C; background:#FFFFFF; border:1.5px solid #D4D4D8; padding:4px 10px; border-radius:999px;">
                     📋 Copiar
                   </button>
-                  <a href="sustentacion.html#orden-exposiciones" style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#FDE68A; text-decoration:none; background:rgba(245,158,11,0.15); border:1px solid rgba(245,158,11,0.4); padding:5px 10px; border-radius:6px;">
+                  <a href="sustentacion.html#orden-exposiciones" style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:#EA003F; text-decoration:none; background:#FFF1F4; border:1px solid #FDA4AF; padding:4px 10px; border-radius:999px;">
                     ⏱️ Cronómetro ➔
                   </a>
                 </div>
               </div>
-              <p id="portalOrderSubtitle" style="font-size:12.5px; color:var(--text-secondary); margin-bottom:12px;">
-                ✅ <strong style="color:#6EE7B7;">Orden oficial definitivo</strong> de los <strong>12 participantes</strong> (6 en Bloque I + Coffee Break + 6 en Bloque II · viernes 18 de diciembre desde las 10:30 AM en <strong>Sala Estocolmo</strong>):
+              <p id="portalOrderSubtitle" style="font-size:12.5px; color:#3F3F46; margin-bottom:12px;">
+                ✅ <strong style="color:#EA003F;">Orden oficial definitivo</strong> de los <strong>12 participantes</strong> (6 en Bloque I + Coffee Break + 6 en Bloque II · viernes 18 de diciembre desde las 10:30 AM en <strong>Sala Estocolmo</strong>):
               </p>
               <div id="portalOrderPreview" style="max-height:295px; overflow-y:auto; padding-right:4px;"></div>
             </div>
 
             <div style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap;">
-              <a href="sustentacion.html" class="btn-ghost accent" style="flex:1; justify-content:center; text-decoration:none; background:linear-gradient(135deg,#DA291C,#991B1B); color:#fff; font-weight:800;">
+              <a href="sustentacion.html" class="btn-adecco-red" style="flex:1;">
                 🚀 Abrir Panel Completo de Lineamientos, Guía y Cronómetro
               </a>
             </div>
@@ -2215,10 +2187,10 @@
     <!-- ================= CRONOGRAMA OFICIAL PROGRAMA BACK (CON TODAS LAS CLASES 01, 02, 03 Y 04) ================= -->
     <section id="cronograma" class="section">
       <div class="section-head">
-        <span class="eyebrow">Repositorio Completo de Clases &amp; Función Final</span>
-        <h2 class="section-title">Cronograma y Materiales Oficiales — PROGRAMA BACK</h2>
+        <span class="eyebrow">Repositorio Completo de Sesiones &amp; Entrega Final</span>
+        <h2 class="section-title">Cronograma y Materiales Oficiales — Adecco Sales &amp; Marketing</h2>
         <p class="section-desc">
-          Todas las sesiones realizadas (Clases 01, 02 y 03) con sus diapositivas, archivos Excel y Kahoots siguen disponibles junto a la Función Final Principal.
+          Todas las sesiones realizadas (Sesiones 01, 02 y 03) con sus diapositivas, archivos Excel y Kahoots siguen disponibles junto a la Función Final Principal.
         </p>
       </div>
 
@@ -2226,35 +2198,35 @@
       <div class="back-matrix-shell">
         <div class="back-matrix-header">
           <div class="back-matrix-title">
-            <span>⚡ MATRIZ OFICIAL PROGRAMA BACK · NOVIEMBRE – DICIEMBRE 2026</span>
+            <span>⚡ MATRIZ OFICIAL ADECCO · PROGRAMA DE INNOVACIÓN E IA 2026</span>
           </div>
           <span class="back-matrix-hint">Haz clic en una sesión para sincronizar el cronómetro</span>
         </div>
 
         <div class="back-matrix-grid">
           <div class="matrix-cell" id="mcell-0" onclick="selectSessionCountdown(0)">
-            <div class="m-session-tag"><span style="color:#10B981;">SESIÓN 01 · REALIZADA</span><span>LUNES</span></div>
+            <div class="m-session-tag"><span style="color:#18181B; font-weight:800;">SESIÓN 01 · REALIZADA</span><span>LUNES</span></div>
             <div class="m-date">09 / 11 / 2026</div>
             <div class="m-room">📍 SALA ESTOCOLMO</div>
             <div class="m-time">15:00 — 17:00 (3PM a 5PM)</div>
           </div>
 
           <div class="matrix-cell" id="mcell-1" onclick="selectSessionCountdown(1)">
-            <div class="m-session-tag"><span style="color:#10B981;">SESIÓN 02 · REALIZADA</span><span>MARTES</span></div>
+            <div class="m-session-tag"><span style="color:#18181B; font-weight:800;">SESIÓN 02 · REALIZADA</span><span>MARTES</span></div>
             <div class="m-date">17 / 11 / 2026</div>
             <div class="m-room">📍 SALA ESTOCOLMO</div>
             <div class="m-time">11:00 — 13:00 (11AM a 1PM)</div>
           </div>
 
           <div class="matrix-cell" id="mcell-2" onclick="selectSessionCountdown(2)">
-            <div class="m-session-tag"><span style="color:#10B981;">SESIÓN 03 · REALIZADA</span><span>MIÉRCOLES</span></div>
+            <div class="m-session-tag"><span style="color:#18181B; font-weight:800;">SESIÓN 03 · REALIZADA</span><span>MIÉRCOLES</span></div>
             <div class="m-date">18 / 11 / 2026</div>
             <div class="m-room">📍 OSLO - VIENA - DUBLÍN</div>
             <div class="m-time">11:00 — 13:00 (11AM a 1PM)</div>
           </div>
 
           <div class="matrix-cell selected" id="mcell-3" onclick="selectSessionCountdown(3)">
-            <div class="m-session-tag"><span style="color:#FDE68A;">SESIÓN 04 · FECHA DEFINITIVA</span><span>VIERNES</span></div>
+            <div class="m-session-tag"><span style="color:#EA003F; font-weight:800;">SESIÓN 04 · FECHA DEFINITIVA</span><span>VIERNES</span></div>
             <div class="m-date">18 / 12 / 2026</div>
             <div class="m-room">📍 SALA ESTOCOLMO</div>
             <div class="m-time">⏰ A PARTIR DE LAS 10:30 AM</div>
@@ -2269,16 +2241,16 @@
         <div class="spotlight-card session-bento-card">
           <div>
             <div class="sb-header">
-              <span class="sb-badge" style="background:rgba(16,185,129,0.18); border-color:#10B981; color:#6EE7B7;">Sesión 01 · 09 Nov (Completada)</span>
+              <span class="sb-badge">Sesión 01 · 09 Nov (Completada)</span>
               <div class="sb-Chips">
                 <span class="sb-chip room">Sala Estocolmo</span>
                 <span class="sb-chip">3:00 PM – 5:00 PM</span>
               </div>
             </div>
             <h3 class="sb-title">Automatización en Excel con IA</h3>
-            <div class="sb-stack">EXCEL + MICROSOFT COPILOT + MACROS VBA</div>
+            <div class="sb-stack">EXCEL + IA APLICADA + MACROS VBA</div>
             <ul class="sb-points">
-              <li>Base común ejecutiva: arquitectura, alcances y seguridad de Microsoft Copilot en Adecco.</li>
+              <li>Base común ejecutiva: arquitectura, alcances y seguridad de la IA corporativa en Adecco.</li>
               <li>Ingeniería de instrucciones (Prompts técnicos) para estructurar fórmulas y código VBA sin programar desde cero.</li>
               <li>Grabación, ejecución y depuración de macros para consolidar reportes operativos de Sales &amp; Marketing.</li>
               <li>Validación humana de resultados y control de calidad de datos.</li>
@@ -2289,9 +2261,9 @@
               <strong>Entregable de la sesión:</strong> Macro funcional que automatiza un reporte operativo de pendientes por responsable.
             </div>
             <div class="sb-actions" style="flex-wrap:wrap;">
-              <a class="btn-ghost" href="clase1.html" style="text-decoration:none;">📁 Diapositivas Clase 1 (Materiales)</a>
-              <a class="btn-ghost" href="Practica_Clase01_Operaciones_Adecco.xlsx" download style="text-decoration:none; border-color:#34D399; color:#6EE7B7;">📥 Excel Práctica S1</a>
-              <a class="btn-ghost" href="kahoot.html" style="text-decoration:none;">⚡ Repasar Kahoot S1</a>
+              <a class="btn-adecco-black" style="padding:8px 14px !important; font-size:11.5px;" href="clase1.html">📁 Diapositivas S1</a>
+              <a class="btn-adecco-outline" style="padding:8px 14px !important; font-size:11.5px;" href="Practica_Clase01_Operaciones_Adecco.xlsx" download>📥 Excel S1</a>
+              <a class="btn-adecco-outline" style="padding:8px 14px !important; font-size:11.5px;" href="kahoot.html">⚡ Kahoot S1</a>
             </div>
           </div>
         </div>
@@ -2300,30 +2272,30 @@
         <div class="spotlight-card session-bento-card">
           <div>
             <div class="sb-header">
-              <span class="sb-badge" style="background:rgba(16,185,129,0.18); border-color:#10B981; color:#6EE7B7;">Sesión 02 · Mar 17 Nov (Completada)</span>
+              <span class="sb-badge">Sesión 02 · Mar 17 Nov (Completada)</span>
               <div class="sb-Chips">
                 <span class="sb-chip room">Sala Estocolmo</span>
                 <span class="sb-chip">11:00 AM – 1:00 PM</span>
               </div>
             </div>
             <h3 class="sb-title">Automatización Word (VBA) &amp; Power BI (DAX)</h3>
-            <div class="sb-stack" style="color:var(--cyan-glow);">EXCEL VBA ➔ WORD + POWER BI (DAX) + COPILOT</div>
+            <div class="sb-stack">EXCEL VBA ➔ WORD + POWER BI (DAX) + IA</div>
             <ul class="sb-points">
               <li>Automatización de Cartas de Descargo, Memorándums y Actas de Equipos en Word desde cero mediante Macro en Excel.</li>
               <li>Carga limpia en Power BI Desktop + aplicación del Tema Corporativo Adecco (<code>.json</code>) en 1 clic.</li>
-              <li>Formulación de las 3 medidas DAX clave con Copilot: <code>% Cumplimiento</code>, <code>Brecha S/</code> y <code>Semáforo SWITCH 🔴🟡🟢</code>.</li>
+              <li>Formulación de las 3 medidas DAX clave asistidas con IA: <code>% Cumplimiento</code>, <code>Brecha S/</code> y <code>Semáforo SWITCH 🔴🟡🟢</code>.</li>
               <li>Transformación de la matriz de Power BI en un Informe Ejecutivo Mensual en Word exportado a PDF.</li>
             </ul>
           </div>
           <div>
-            <div class="sb-outcome" style="border-left-color:var(--cyan-glow);">
+            <div class="sb-outcome">
               <strong>Entregable práctico:</strong> Generador de Cartas Masivas Excel-Word + Tablero DAX en Power BI + Informe PDF.
             </div>
             <div class="sb-actions" style="flex-wrap:wrap;">
-              <a class="btn-ghost" href="clase2.html" style="text-decoration:none;">📊 Diapositivas Clase 2</a>
-              <a class="btn-ghost" href="Practica_Clase02_BI_Word_Adecco.xlsx" download style="text-decoration:none; border-color:#34D399; color:#6EE7B7;">📥 Excel Práctica S2</a>
-              <a class="btn-ghost" href="Tema_Corporativo_Adecco_PowerBI.json" download style="text-decoration:none; border-color:#F59E0B; color:#FDE68A;">🎨 Tema BI (.json)</a>
-              <a class="btn-ghost" href="kahoot.html" style="text-decoration:none;">⚡ Repasar Kahoot S2</a>
+              <a class="btn-adecco-black" style="padding:8px 14px !important; font-size:11.5px;" href="clase2.html">📊 Diapositivas S2</a>
+              <a class="btn-adecco-outline" style="padding:8px 14px !important; font-size:11.5px;" href="Practica_Clase02_BI_Word_Adecco.xlsx" download>📥 Excel S2</a>
+              <a class="btn-adecco-outline" style="padding:8px 14px !important; font-size:11.5px;" href="Tema_Corporativo_Adecco_PowerBI.json" download>🎨 Tema BI</a>
+              <a class="btn-adecco-outline" style="padding:8px 14px !important; font-size:11.5px;" href="kahoot.html">⚡ Kahoot S2</a>
             </div>
           </div>
         </div>
@@ -2332,45 +2304,45 @@
         <div class="spotlight-card session-bento-card">
           <div>
             <div class="sb-header">
-              <span class="sb-badge" style="background:rgba(16,185,129,0.18); border-color:#10B981; color:#6EE7B7;">Sesión 03 · Mié 18 Nov (Completada)</span>
+              <span class="sb-badge">Sesión 03 · Mié 18 Nov (Completada)</span>
               <div class="sb-Chips">
-                <span class="sb-chip room" style="border-color:#38BDF8; color:#38BDF8;">Oslo - Viena - Dublín</span>
+                <span class="sb-chip room">Oslo - Viena - Dublín</span>
                 <span class="sb-chip">11:00 AM – 1:00 PM</span>
               </div>
             </div>
             <h3 class="sb-title">Conectividad Inteligente: Power Automate, Outlook &amp; Teams</h3>
-            <div class="sb-stack" style="color:#7DD3FC;">POWER AUTOMATE + EXCEL + OUTLOOK + TEAMS + COPILOT</div>
+            <div class="sb-stack">POWER AUTOMATE + EXCEL + OUTLOOK + TEAMS</div>
             <ul class="sb-points">
               <li>Conexión de <code>Tabla_Incidencias</code> en Excel con flujos automáticos en Power Automate Cloud y filtros anti-spam (<code>PENDIENTE</code>).</li>
-              <li>Diseño de tarjetas HTML corporativas para correos de alerta en Outlook y notificaciones en Microsoft Teams con Copilot.</li>
+              <li>Diseño de tarjetas HTML corporativas para correos de alerta en Outlook y notificaciones en Microsoft Teams.</li>
               <li>Plan Todoterreno Local: Macro VBA que conecta Excel directo con Outlook Desktop (<code>CreateObject("Outlook.Application")</code>).</li>
               <li>Gobernanza, co-propiedad del flujo y preparación de la Ficha de Impacto para la Entrega Final (Viernes 18 Dic).</li>
             </ul>
           </div>
           <div>
-            <div class="sb-outcome" style="border-left-color:#38BDF8;">
+            <div class="sb-outcome">
               <strong>Entregable práctico:</strong> Flujo automático de alertas operativas por Outlook/Teams + Macro Excel-Outlook.
             </div>
             <div class="sb-actions" style="flex-wrap:wrap;">
-              <a class="btn-ghost" href="clase3.html" style="text-decoration:none;">⚡ Diapositivas Clase 3 (Slides + Prompts)</a>
-              <a class="btn-ghost" href="Practica_Clase03_PowerAutomate_Adecco.xlsx" download style="text-decoration:none; border-color:#34D399; color:#6EE7B7;">📥 Excel Práctica S3</a>
-              <a class="btn-ghost" href="kahoot.html" style="text-decoration:none;">⚡ Repasar Kahoot S3</a>
+              <a class="btn-adecco-black" style="padding:8px 14px !important; font-size:11.5px;" href="clase3.html">⚡ Diapositivas S3</a>
+              <a class="btn-adecco-outline" style="padding:8px 14px !important; font-size:11.5px;" href="Practica_Clase03_PowerAutomate_Adecco.xlsx" download>📥 Excel S3</a>
+              <a class="btn-adecco-outline" style="padding:8px 14px !important; font-size:11.5px;" href="kahoot.html">⚡ Kahoot S3</a>
             </div>
           </div>
         </div>
 
         <!-- S4 (FECHA DEFINITIVA · 18 DIC · DESTACADA) -->
-        <div class="spotlight-card session-bento-card highlight-card" style="border-color:rgba(245,158,11,0.65); background:radial-gradient(650px circle at 50% 0%, rgba(245,158,11,0.22), rgba(218,41,28,0.12) 55%, rgba(11,20,38,0.95) 100%); box-shadow:0 0 40px -10px rgba(245,158,11,0.4);">
+        <div class="spotlight-card session-bento-card highlight-card">
           <div>
             <div class="sb-header">
-              <span class="sb-badge" style="background:linear-gradient(135deg,#DA291C,#D97706); border-color:#FDE68A; color:#FFFFFF;">🏆 Sesión 04 · Vie 18 Dic · FECHA DEFINITIVA</span>
+              <span class="sb-badge" style="background:#EA003F !important; color:#FFFFFF !important; border-color:#EA003F !important;">🏆 Sesión 04 · Vie 18 Dic · FECHA DEFINITIVA</span>
               <div class="sb-Chips">
-                <span class="sb-chip room" style="border-color:#F59E0B; color:#FDE68A;">Sala Estocolmo</span>
+                <span class="sb-chip room">Sala Estocolmo</span>
                 <span class="sb-chip">Desde las 10:30 AM</span>
               </div>
             </div>
             <h3 class="sb-title">Entrega y Sustentación Final de Proyectos de IA</h3>
-            <div class="sb-stack" style="color:#FBBF24;">CUENTA AMÉRICA MÓVIL · 4 A 5 LÁMINAS · ROI (TIEMPO, DINERO, IMPACTO)</div>
+            <div class="sb-stack">CUENTA AMÉRICA MÓVIL · 4 A 5 LÁMINAS · ROI (TIEMPO, DINERO, IMPACTO)</div>
             <ul class="sb-points">
               <li><strong>Fecha, Hora y Sala Confirmadas:</strong> <strong>Viernes 18 de diciembre de 2026</strong>, <strong>a partir de las 10:30 AM en la Sala Estocolmo</strong>.</li>
               <li><strong>1. Formato Ejecutivo de Alto Impacto:</strong> Extensión estricta de <strong>4 a 5 láminas</strong> (PPT o PDF), directa, visual y enfocada en resultados.</li>
@@ -2380,13 +2352,13 @@
             </ul>
           </div>
           <div>
-            <div class="sb-outcome" style="border-left-color:#F59E0B;">
+            <div class="sb-outcome">
               <strong>Hito Cumbre:</strong> Sustentación ejecutiva alineada a Dirección y Gerencia, premiación de ganadores y certificación oficial.
             </div>
             <div class="sb-actions" style="flex-wrap:wrap;">
-              <a class="btn-ghost accent" href="sustentacion.html" style="text-decoration:none; background:linear-gradient(135deg,#DA291C,#B45309); border-color:#FDE68A; color:#fff; font-weight:800;">🏆 Ver Lineamientos y Guía Final (18 Dic)</a>
-              <a class="btn-ghost" href="proyeccion.html" style="text-decoration:none; border-color:#10B981; color:#6EE7B7;">🎬 Videos</a>
-              <a class="btn-ghost" href="correo_final.html" style="text-decoration:none; border-color:#38BDF8; color:#7DD3FC;">📧 Correo 18 Dic</a>
+              <a class="btn-adecco-red" style="padding:8px 16px !important; font-size:11.5px;" href="sustentacion.html">🏆 Ver Guía Final (18 Dic)</a>
+              <a class="btn-adecco-black" style="padding:8px 14px !important; font-size:11.5px;" href="proyeccion.html">🎬 Videos</a>
+              <a class="btn-adecco-outline" style="padding:8px 14px !important; font-size:11.5px;" href="correo_final.html">📧 Correo 18 Dic</a>
             </div>
           </div>
         </div>
@@ -2397,10 +2369,10 @@
     <!-- ================= ARQUITECTURA DE HERRAMIENTAS & RÚBRICA ================= -->
     <section id="ecosistema" class="section">
       <div class="section-head">
-        <span class="eyebrow">Arquitectura Orientada al Negocio</span>
-        <h2 class="section-title">Ecosistema Microsoft Copilot en S&amp;M</h2>
+        <span class="eyebrow">Arquitectura Orientada al Negocio · Adecco Perú</span>
+        <h2 class="section-title">Herramientas de Productividad e IA — Adecco Sales &amp; Marketing</h2>
         <p class="section-desc">
-          Partimos del problema real de cada cuenta para seleccionar la herramienta adecuada y potenciarla con Inteligencia Artificial.
+          Partimos del reto operativo real de cada equipo en Adecco para seleccionar la herramienta adecuada y potenciarla con Inteligencia Artificial.
         </p>
       </div>
 
@@ -2492,11 +2464,11 @@
         <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px;">
           <div>
             <span class="eyebrow" style="margin-bottom:6px; display:inline-block;">Criterios del Jurado · Viernes 18 de Diciembre</span>
-            <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:22px; font-weight:800; color:#fff;">
+            <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:22px; font-weight:800; color:#0A0A0C;">
               Matriz de Evaluación del Proyecto de Mejora
             </h3>
           </div>
-          <div style="font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--cyan-glow); background:rgba(56,189,248,0.1); padding:8px 14px; border-radius:10px; border:1px solid rgba(56,189,248,0.25);">
+          <div style="font-family:'JetBrains Mono',monospace; font-size:12px; color:#EA003F; background:#FFF1F4; padding:8px 14px; border-radius:999px; border:1px solid #FDA4AF; font-weight:800;">
             FLUJO: PROBLEMA → SOLUCIÓN → VALIDACIÓN → IMPACTO
           </div>
         </div>
@@ -2540,15 +2512,15 @@
         <div class="kahoot-nav">
           <div class="kahoot-status">
             <span class="k-live-pill">LIVE QUIZ ENGINE</span>
-            <span style="font-weight:700; font-size:14px; color:#E2E8F0;" id="active-pack-title">
+            <span style="font-weight:800; font-size:14px; color:#0A0A0C;" id="active-pack-title">
               Módulo: Sesión 02 — IA Aplicada: Excel, Word y Power BI
             </span>
           </div>
           <div class="k-toolbar">
-            <a class="btn-ghost" href="kahoot.html" style="background:#DA291C; border-color:#FCA5A5; color:#fff; text-decoration:none;">⚡ Abrir Arena Multijugador en Vivo (20+ Jugadores)</a>
-            <button class="btn-ghost" id="btn-sound" onclick="toggleAudio()">🔊 Audio: ON</button>
-            <button class="btn-ghost" onclick="toggleHostPanel()">👨‍🏫 Modo Expositor (+Pregunta)</button>
-            <button class="btn-ghost" onclick="returnToLobby()">🔄 Lobby</button>
+            <a class="btn-adecco-red" style="padding:8px 16px !important; font-size:11.5px;" href="kahoot.html">⚡ Abrir Arena Multijugador en Vivo</a>
+            <button class="btn-adecco-black" style="padding:8px 14px !important; font-size:11.5px;" id="btn-sound" onclick="toggleAudio()">🔊 Audio: ON</button>
+            <button class="btn-adecco-outline" style="padding:8px 14px !important; font-size:11.5px;" onclick="toggleHostPanel()">👨‍🏫 Modo Expositor</button>
+            <button class="btn-adecco-outline" style="padding:8px 14px !important; font-size:11.5px;" onclick="returnToLobby()">🔄 Lobby</button>
           </div>
         </div>
 
@@ -2610,7 +2582,7 @@
               <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:19px; font-weight:800;">
                 🏆 Leaderboard en Vivo
               </h3>
-              <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--cyan-glow); background:rgba(56,189,248,0.1); padding:4px 10px; border-radius:6px;">
+              <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; color:#EA003F; background:#FFF1F4; border:1px solid #FDA4AF; padding:4px 10px; border-radius:999px; font-weight:800;">
                 PIN: BACK-2026
               </span>
             </div>
@@ -2800,9 +2772,9 @@
     });
 
     // -----------------------------------------------------------------
-    // 2. BESPOKE CLICK SHOCKWAVE + QUANTUM SPARKS (Non-generic clicks!)
+    // 2. BESPOKE CLICK SHOCKWAVE + ADECCO SPARKS
     // -----------------------------------------------------------------
-    function spawnClickEffect(x, y, color = '#38BDF8') {
+    function spawnClickEffect(x, y, color = '#EA003F') {
       const wave = document.createElement('div');
       wave.className = 'click-shockwave';
       wave.style.left = `${x}px`;
@@ -2818,8 +2790,8 @@
         const dist = 32 + Math.random() * 34;
         p.style.left = `${x}px`;
         p.style.top = `${y}px`;
-        p.style.background = i % 2 === 0 ? '#DA291C' : '#38BDF8';
-        p.style.boxShadow = `0 0 8px ${i % 2 === 0 ? '#DA291C' : '#38BDF8'}`;
+        p.style.background = i % 2 === 0 ? '#EA003F' : '#0A0A0C';
+        p.style.boxShadow = `0 0 8px ${i % 2 === 0 ? '#EA003F' : '#52525B'}`;
         p.style.setProperty('--tx', `${Math.cos(angle) * dist}px`);
         p.style.setProperty('--ty', `${Math.sin(angle) * dist}px`);
         document.body.appendChild(p);
@@ -2905,19 +2877,19 @@
       let turn = 0;
       box.innerHTML = list.map(item => {
         if (item.isBreak) {
-          return `<div style="background:rgba(16,185,129,0.14); border:1px dashed #10B981; border-radius:8px; padding:7px 12px; margin:6px 0; font-size:12px; font-weight:800; color:#6EE7B7;">☕ COFFEE BREAK OFICIAL (10 MIN · SALA ESTOCOLMO)</div>`;
+          return `<div style="background:#FFF1F4; border:1px dashed #EA003F; border-radius:8px; padding:7px 12px; margin:6px 0; font-size:12px; font-weight:800; color:#EA003F;">☕ COFFEE BREAK OFICIAL (10 MIN · SALA ESTOCOLMO)</div>`;
         }
         turn++;
         return `
-          <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; background:rgba(12,21,40,0.75); border:1px solid rgba(255,255,255,0.08); border-radius:9px; padding:8px 12px; margin-bottom:6px; font-size:12.5px;">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; background:#FFFFFF; border:1px solid #E4E4E7; border-radius:9px; padding:8px 12px; margin-bottom:6px; font-size:12.5px;">
             <div style="display:flex; align-items:center; gap:9px;">
-              <span style="font-family:'JetBrains Mono',monospace; font-weight:800; color:#FCA5A5; background:rgba(218,41,28,0.18); padding:2px 7px; border-radius:5px;">#${String(turn).padStart(2,'0')}</span>
+              <span style="font-family:'JetBrains Mono',monospace; font-weight:800; color:#FFFFFF; background:#EA003F; padding:2px 7px; border-radius:5px;">#${String(turn).padStart(2,'0')}</span>
               <div>
-                <div style="font-weight:700; color:#fff;">${item.name}</div>
-                <div style="font-size:11.5px; color:var(--text-secondary);">${item.role}</div>
+                <div style="font-weight:800; color:#0A0A0C;">${item.name}</div>
+                <div style="font-size:11.5px; color:#52525B;">${item.role}</div>
               </div>
             </div>
-            <div style="text-align:right; font-family:'JetBrains Mono',monospace; font-size:11px; color:#FDE68A; white-space:nowrap;">
+            <div style="text-align:right; font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; color:#EA003F; white-space:nowrap;">
               ${item.block}
             </div>
           </div>
@@ -2931,7 +2903,7 @@
       const slotsB2 = ["Turno 07", "Turno 08", "Turno 09", "Turno 10", "Turno 11", "Turno 12"];
       const breakItem = { name: "☕ COFFEE BREAK OFICIAL (10 MINUTOS)", role: "Pausa programada en Sala Estocolmo", block: "PAUSA · 10 MIN", format: "REFRIGERIO", isBreak: true };
       const subEl = document.getElementById('portalOrderSubtitle');
-      if (subEl) subEl.innerHTML = `<strong style="color:#FDE68A;">🎲 Sorteando turnos de los 12 participantes en vivo...</strong>`;
+      if (subEl) subEl.innerHTML = `<strong style="color:#EA003F;">🎲 Sorteando turnos de los 12 participantes en vivo...</strong>`;
       let step = 0;
       const timer = setInterval(() => {
         const current = JSON.parse(localStorage.getItem(PORTAL_STORAGE_KEY_12) || 'null') || JSON.parse(JSON.stringify(PORTAL_DEFAULT_ORDER_12));
@@ -2949,7 +2921,7 @@
         step++;
         if (step >= 8) {
           clearInterval(timer);
-          if (subEl) subEl.innerHTML = `✅ <strong style="color:#6EE7B7;">¡Orden Oficial Sorteado y Sincronizado!</strong> (${parts.length} participantes · 6 en Bloque I y 6 en Bloque II):`;
+          if (subEl) subEl.innerHTML = `✅ <strong style="color:#EA003F;">¡Orden Oficial Sorteado y Sincronizado!</strong> (${parts.length} participantes · 6 en Bloque I y 6 en Bloque II):`;
         }
       }, 110);
     }
@@ -2957,7 +2929,7 @@
     function copyPortalOrderLive() {
       const list = JSON.parse(localStorage.getItem(PORTAL_STORAGE_KEY_12) || 'null') || PORTAL_DEFAULT_ORDER_12;
       let turn = 0;
-      const lines = ["📋 ORDEN OFICIAL DE EXPOSICIONES — ADECCO AI CO-PILOT LAB (VIERNES 18 DIC · DESDE 10:30 AM · SALA ESTOCOLMO)", ""];
+      const lines = ["📋 ORDEN OFICIAL DE EXPOSICIONES — ADECCO PERÚ · PROGRAMA DE INNOVACIÓN E IA (VIERNES 18 DIC · DESDE 10:30 AM · SALA ESTOCOLMO)", ""];
       list.forEach(item => {
         if (item.isBreak) {
           lines.push("", "☕ COFFEE BREAK OFICIAL (10 MINUTOS · SALA ESTOCOLMO)", "");
@@ -3460,11 +3432,11 @@
           <div style="display:flex; align-items:center; gap:10px;">
             <span class="lb-rank-badge">${idx + 1}</span>
             <div>
-              <div style="font-weight:700; font-size:13.5px; color:#fff;">${item.name}</div>
-              <div style="font-size:11px; color:var(--cyan-glow);">${item.account}</div>
+              <div style="font-weight:800; font-size:13.5px; color:#0A0A0C;">${item.name}</div>
+              <div style="font-size:11px; color:#52525B;">${item.account}</div>
             </div>
           </div>
-          <div style="font-family:'JetBrains Mono',monospace; font-weight:800; font-size:14px; color:#FDE68A;">
+          <div style="font-family:'JetBrains Mono',monospace; font-weight:800; font-size:14px; color:#EA003F;">
             ${item.score.toLocaleString()} pts
           </div>
         </li>
@@ -3690,7 +3662,7 @@
     // PROYECCIÓN EN SALA DE VIDEOS DE APERTURA Y CIERRE (PANTALLA COMPLETA)
     // -----------------------------------------------------------------
     function projectPortalVideoFull(videoId) {
-      ['portalVidRecorrido', 'portalVidApertura', 'portalVidCierre'].forEach(id => {
+      ['portalVidRecorridoOficial', 'portalVidRecorrido', 'portalVidApertura', 'portalVidCierre'].forEach(id => {
         if (id !== videoId) {
           const other = document.getElementById(id);
           if (other && !other.paused) other.pause();
@@ -3709,7 +3681,7 @@
     }
 
     function togglePortalVideoPlay(videoId) {
-      ['portalVidRecorrido', 'portalVidApertura', 'portalVidCierre'].forEach(id => {
+      ['portalVidRecorridoOficial', 'portalVidRecorrido', 'portalVidApertura', 'portalVidCierre'].forEach(id => {
         if (id !== videoId) {
           const other = document.getElementById(id);
           if (other && !other.paused) other.pause();

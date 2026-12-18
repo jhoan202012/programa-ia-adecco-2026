@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sala de Proyección Oficial (Recorrido del Programa, Apertura y Cierre) — Adecco AI Co-Pilot Lab</title>
+  <title>Sala de Proyección Oficial · Programa de Innovación e IA — Adecco Perú</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet">
@@ -444,27 +444,39 @@
       line-height: 1.55;
     }
   </style>
+  <link rel="stylesheet" href="adecco_brand_override.css" />
 </head>
 <body>
 
-  <!-- ================= NAVBAR ================= -->
-  <div class="navbar-wrapper dimmable">
-    <nav class="navbar">
-      <a href="index.html" class="nav-brand">
-        <span class="brand-tag-red">Adecco</span>
-        <span class="brand-tag-cyan">SALA DE PROYECCIÓN · PROYECTO FINAL</span>
+  <!-- ================= BARRA UTILITARIA Y HEADER OFICIAL ADECCO PERÚ ================= -->
+  <div class="adecco-utility-bar dimmable">
+    <div class="adecco-utility-inner">
+      <div>ADECCO PERÚ &nbsp;·&nbsp; CUENTA AMÉRICA MÓVIL (SALES &amp; MARKETING)</div>
+      <div style="display:flex; gap:18px; align-items:center; flex-wrap:wrap;">
+        <span>SALA ESTOCOLMO · PROYECTO FINAL</span>
+        <a href="proyeccion_v1_dark.html" style="color:#52525B; text-decoration:underline; font-weight:700;">Ver diseño anterior (Tema Oscuro)</a>
+      </div>
+    </div>
+  </div>
+  <header class="adecco-official-header dimmable">
+    <div class="adecco-header-inner">
+      <a href="index.html" class="adecco-logo-link">
+        <img src="logo_adecco_blanco.png" alt="Adecco" />
+        <span class="adecco-logo-divider"></span>
+        <span class="adecco-logo-sub">SALA DE PROYECCIÓN<br>PROGRAMA DE INNOVACIÓN E IA</span>
       </a>
 
-      <div class="nav-links">
-        <a href="index.html" class="nav-link">🏠 Portal Principal</a>
-        <a href="proyeccion.html" class="nav-link active">🎬 Proyección Videos (Apertura y Cierre)</a>
-        <a href="sustentacion.html" class="nav-link" style="color:#FDE68A;">🏆 Entrega Final &amp; Cronómetro (18 Dic)</a>
-        <a href="clase3.html" class="nav-link" style="color:#7DD3FC;">⚡ Clase 03</a>
-        <a href="clase2.html" class="nav-link" style="color:#93C5FD;">📊 Clase 02</a>
-        <a href="clase1.html" class="nav-link" style="color:#6EE7B7;">📁 Clase 01</a>
-      </div>
-    </nav>
-  </div>
+      <nav class="adecco-nav-menu">
+        <a href="index.html" class="adecco-nav-item">Portal Principal</a>
+        <a href="proyeccion.html" class="adecco-nav-item active">Proyección Videos</a>
+        <a href="sustentacion.html" class="adecco-nav-item">Sustentación Final</a>
+        <a href="clase1.html" class="adecco-nav-item">Sesión 01</a>
+        <a href="clase2.html" class="adecco-nav-item">Sesión 02</a>
+        <a href="clase3.html" class="adecco-nav-item">Sesión 03</a>
+        <a href="#cardRecorridoOficial" class="adecco-nav-cta">▶ Video Oficial</a>
+      </nav>
+    </div>
+  </header>
 
   <div class="container">
 
@@ -474,8 +486,8 @@
         <span class="security-pill">
           🔒 AVISO IMPORTANTE · CRITERIO PERMANENTE DE PROTECCIÓN DE LA INFORMACIÓN CORPORATIVA
         </span>
-        <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; color:#6EE7B7; font-weight:700;">
-          CUMPLIMIENTO DE SEGURIDAD Y PRIVACIDAD · ADECCO &amp; AMÉRICA MÓVIL
+        <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; color:#18181B; font-weight:800;">
+          CUMPLIMIENTO DE SEGURIDAD Y PRIVACIDAD · ADECCO PERÚ &amp; AMÉRICA MÓVIL
         </span>
       </div>
 
@@ -507,35 +519,86 @@
     <section class="stage-hero" id="consola-proyeccion">
       <div class="stage-header-bar">
         <div>
-          <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; color:#7DD3FC; text-transform:uppercase; letter-spacing:0.08em;">
-            🎬 APARTADO GENERAL DEL PROYECTO FINAL · VIERNES 18 DE DICIEMBRE (10:30 AM · SALA ESTOCOLMO)
+          <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:800; color:#EA003F; text-transform:uppercase; letter-spacing:0.08em;">
+            🎬 ADECCO PERÚ · PROYECTO FINAL · VIERNES 18 DE DICIEMBRE (10:30 AM · SALA ESTOCOLMO)
           </span>
-          <h1 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:clamp(24px, 3vw, 36px); font-weight:900; color:#fff; margin-top:4px;">
+          <h1 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:clamp(24px, 3vw, 36px); font-weight:900; margin-top:4px;">
             Consola Oficial de Proyección — Recorrido del Programa, Apertura y Cierre (Full HD 1080p)
           </h1>
           <p style="font-size:14px; color:var(--text-secondary); margin-top:4px;">
-            Utiliza los botones de <strong>Proyectar en Pantalla Completa</strong> o <strong>Modo Cine</strong> para lanzar cada video directamente en el proyector de la Sala Estocolmo con audio normalizado.
+            Lanza la <strong>nueva versión con Branding Oficial Adecco</strong> o cualquiera de los videos anteriores (todos conservados) directamente en pantalla completa para la Sala Estocolmo.
           </p>
         </div>
 
         <div style="display:flex; gap:10px; flex-wrap:wrap;">
-          <button class="btn-action emerald" onclick="projectVideoFullscreen('playerRecorrido')">
-            🌟 Proyectar Recorrido del Programa (02:02 · Pantalla Completa)
+          <button class="btn-adecco-red" onclick="projectVideoFullscreen('playerRecorridoOficial')">
+            ★ Proyectar Recorrido Oficial Adecco (02:04)
           </button>
-          <button class="btn-action cyan" onclick="projectVideoFullscreen('playerApertura')">
-            🚀 Proyectar Apertura (Pantalla Completa)
+          <button class="btn-adecco-black" onclick="projectVideoFullscreen('playerApertura')">
+            🚀 Proyectar Apertura
           </button>
-          <button class="btn-action red" onclick="projectVideoFullscreen('playerCierre')">
-            🏆 Proyectar Cierre (Pantalla Completa)
+          <button class="btn-adecco-black" onclick="projectVideoFullscreen('playerCierre')">
+            🏆 Proyectar Cierre
           </button>
-          <button class="btn-action amber" onclick="toggleCinemaMode()" id="btnCinemaToggle">
-            💡 Modo Teatro Oscuro (Apagar Luces)
+          <button class="btn-adecco-outline" onclick="toggleCinemaMode()" id="btnCinemaToggle">
+            💡 Modo Teatro Oscuro
           </button>
         </div>
       </div>
 
-      <!-- VIDEO PRINCIPAL DESTACADO: RECORRIDO COMPLETO DEL PROGRAMA -->
-      <div class="video-card recorrido" id="cardRecorrido">
+      <!-- VIDEO DESTACADO #1: NUEVA VERSIÓN CON BRANDING OFICIAL ADECCO -->
+      <div class="video-card recorrido-oficial" id="cardRecorridoOficial" style="margin-bottom:24px;">
+        <div class="recorrido-split">
+          <div class="player-frame" style="margin-bottom:0;">
+            <video id="playerRecorridoOficial" controls preload="metadata" poster="Poster_Recorrido_Adecco_Oficial.jpg">
+              <source src="Video_Recorrido_Adecco_Oficial_Branding_1080p.mp4" type="video/mp4" />
+              Tu navegador no soporta reproducción de video HTML5.
+            </video>
+          </div>
+
+          <div style="display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
+            <div>
+              <div class="vid-meta-top">
+                <span class="vid-badge" style="background:#EA003F; border:1px solid #EA003F; color:#FFFFFF;">
+                  ★ NUEVA VERSIÓN · BRANDING OFICIAL ADECCO
+                </span>
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; color:#52525B; font-weight:800;">
+                  1080p · 02:04 · Audio 48 kHz
+                </span>
+              </div>
+
+              <h3 class="vid-title" style="font-size:24px;">
+                Recorrido del Programa de Innovación e IA — Adecco Perú · Cuenta América Móvil
+              </h3>
+              <p class="vid-sub" style="margin-bottom:12px;">
+                Edición rediseñada con la <strong>identidad visual oficial de Adecco</strong> (Rojo Carmesí <code>#EA003F</code>, Blanco, Gris Perla y Negro Editorial, logo oficial Adecco destacado y cierre institucional). Recorre las herramientas del programa (IA aplicada con método R-C-T-F, Excel + VBA, Word + PDF, Power BI DAX y Power Automate + Outlook + Teams), la guía de referencia de sustentación y los <strong>12 proyectos reales en Sala Estocolmo</strong>.
+              </p>
+            </div>
+
+            <div>
+              <div class="vid-controls-bar">
+                <button class="btn-adecco-red" style="flex:1;" onclick="projectVideoFullscreen('playerRecorridoOficial')">
+                  🖥️ Pantalla Completa (00:00)
+                </button>
+                <button class="btn-adecco-black" onclick="playOrPauseVideo('playerRecorridoOficial')">
+                  ⏯️ Play / Pausa
+                </button>
+                <a class="btn-adecco-outline" href="Video_Recorrido_Adecco_Oficial_Branding_1080p.mp4" download>
+                  📥 Descargar MP4
+                </a>
+              </div>
+
+              <div class="script-accordion">
+                <strong>🧭 Etapas del Recorrido Oficial Adecco (02:04):</strong><br>
+                <span>01. Apertura Oficial Adecco Perú (Sales &amp; Marketing) · 02. Marco Seguro de IA (R-C-T-F + Confidencialidad) · 03. Sesión 01: Excel + Macros VBA · 04. Sesión 02: Word/PDF + Power BI DAX · 05. Sesión 03: Power Automate + Outlook + Teams · 06. Guía de Referencia (5 min y 3 Pilares ROI) · 07. Gran Cierre Institucional Adecco (12 Proyectos · Sala Estocolmo).</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIDEO CONSERVADO: VERSIÓN ANTERIOR DEL RECORRIDO (TEMA OSCURO) -->
+      <div class="video-card recorrido" id="cardRecorrido" style="margin-bottom:24px;">
         <div class="recorrido-split">
           <div class="player-frame" style="margin-bottom:0;">
             <video id="playerRecorrido" controls preload="metadata" poster="Poster_Recorrido_Adecco.jpg">
@@ -547,62 +610,62 @@
           <div style="display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
             <div>
               <div class="vid-meta-top">
-                <span class="vid-badge" style="background:rgba(16,185,129,0.22); border:1px solid #10B981; color:#6EE7B7;">
-                  🌟 VIDEO PRINCIPAL · RECORRIDO COMPLETO DEL PROGRAMA
+                <span class="vid-badge" style="background:#F0EEEF; border:1px solid #D4D4D8; color:#18181B;">
+                  📦 VERSIÓN ANTERIOR CONSERVADA · TEMA OSCURO
                 </span>
-                <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; color:#FDE68A; font-weight:700;">
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; color:#52525B; font-weight:700;">
                   1080p · 02:02 · Audio 48 kHz
                 </span>
               </div>
 
-              <h3 class="vid-title" style="font-size:23px;">
-                El Recorrido de Nuestra Transformación: Ecosistema Microsoft Copilot &amp; 12 Proyectos Reales
+              <h3 class="vid-title" style="font-size:21px;">
+                Recorrido del Programa (Edición Anterior · Estilo Dark Tech)
               </h3>
               <p class="vid-sub" style="margin-bottom:12px;">
-                Presentación ejecutiva de las etapas y herramientas dominadas en el programa (<strong>Microsoft Copilot R-C-T-F, Excel + VBA, Word + PDF, Power BI DAX y Power Automate + Outlook + Teams</strong>), la guía de referencia de sustentación (3 pilares de ROI) y la llegada a los <strong>12 proyectos reales en Sala Estocolmo</strong>.
+                Conservada íntegramente como respaldo y referencia histórica del programa, lista para reproducirse o descargarse en cualquier momento.
               </p>
             </div>
 
             <div>
               <div class="vid-controls-bar">
-                <button class="btn-action emerald" style="flex:1;" onclick="projectVideoFullscreen('playerRecorrido')">
-                  🖥️ Proyectar en Pantalla Completa (Desde 00:00)
+                <button class="btn-adecco-black" style="flex:1;" onclick="projectVideoFullscreen('playerRecorrido')">
+                  🖥️ Pantalla Completa (Anterior)
                 </button>
-                <button class="btn-action" onclick="playOrPauseVideo('playerRecorrido')">
-                  ⏯️ Reproducir / Pausar
+                <button class="btn-adecco-outline" onclick="playOrPauseVideo('playerRecorrido')">
+                  ⏯️ Play / Pausa
                 </button>
-                <a class="btn-action" href="Video_Recorrido_Programa_Adecco_1080p.mp4" download>
+                <a class="btn-adecco-outline" href="Video_Recorrido_Programa_Adecco_1080p.mp4" download>
                   📥 Descargar MP4
                 </a>
               </div>
 
               <div class="script-accordion">
-                <strong style="color:#6EE7B7;">🧭 Etapas del Recorrido (02:02):</strong><br>
-                <span>01. Visión y Mapa de Sesiones · 02. Motor Central Copilot (R-C-T-F + Confidencialidad) · 03. Sesión 01: Excel + Macros VBA · 04. Sesión 02: Word/PDF + Power BI DAX · 05. Sesión 03: Power Automate + Outlook + Teams · 06. Guía de Referencia (5 min y 3 Pilares ROI) · 07. Gran Conclusión 3D (12 Proyectos · Sala Estocolmo).</span>
+                <strong>🧭 Etapas (02:02):</strong><br>
+                <span>01. Visión y Mapa de Sesiones · 02. Motor Central (R-C-T-F + Confidencialidad) · 03. Sesión 01: Excel + Macros VBA · 04. Sesión 02: Word/PDF + Power BI DAX · 05. Sesión 03: Power Automate + Outlook + Teams · 06. Guía de Referencia · 07. Cierre 3D.</span>
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- GRID DE LOS 2 VIDEOS OFICIALES -->
+      <!-- GRID DE LOS 2 VIDEOS OFICIALES (APERTURA Y CIERRE) -->
       <div class="videos-grid" id="videosGridContainer">
 
         <!-- VIDEO 1: APERTURA DE LAS EXPOSICIONES -->
         <div class="video-card apertura" id="cardApertura">
           <div>
             <div class="vid-meta-top">
-              <span class="vid-badge" style="background:rgba(56,189,248,0.18); border:1px solid #38BDF8; color:#7DD3FC;">
-                ▶️ VIDEO 01 · APERTURA DE EXPOSICIONES
+              <span class="vid-badge" style="background:#0A0A0C; border:1px solid #0A0A0C; color:#FFFFFF;">
+                ▶️ VIDEO APERTURA · EXPOSICIONES
               </span>
-              <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; color:#6EE7B7; font-weight:700;">
-                1080p · 31.1s · Audio -14 LUFS · Sin Subtítulos
+              <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; color:#52525B; font-weight:700;">
+                1080p · 31.1s · Audio -14 LUFS
               </span>
             </div>
 
             <h3 class="vid-title">Apertura del Proyecto Final: "¡Ahora te toca a ti!"</h3>
             <p class="vid-sub">
-              Se proyecta justo antes de iniciar el <strong>Bloque I de Exposiciones</strong>. Nuestro Co-Piloto IA abre el portal neuronal, transforma la tormenta de datos en soluciones 3D y lanza la esfera de energía a los participantes dándoles el escenario.
+              Se proyecta justo antes de iniciar el <strong>Bloque I de Exposiciones</strong>. Marca el arranque de la jornada de sustentaciones dando el protagonismo a los 12 participantes.
             </p>
 
             <div class="player-frame">
@@ -615,19 +678,19 @@
 
           <div>
             <div class="vid-controls-bar">
-              <button class="btn-action cyan" style="flex:1;" onclick="projectVideoFullscreen('playerApertura')">
-                🖥️ Proyectar en Pantalla Completa (Desde 00:00)
+              <button class="btn-adecco-black" style="flex:1;" onclick="projectVideoFullscreen('playerApertura')">
+                🖥️ Pantalla Completa (00:00)
               </button>
-              <button class="btn-action" onclick="playOrPauseVideo('playerApertura')">
-                ⏯️ Reproducir / Pausar
+              <button class="btn-adecco-outline" onclick="playOrPauseVideo('playerApertura')">
+                ⏯️ Play / Pausa
               </button>
-              <a class="btn-action" href="Video_Apertura_Exposiciones_Adecco_1080p.mp4" download>
+              <a class="btn-adecco-outline" href="Video_Apertura_Exposiciones_Adecco_1080p.mp4" download>
                 📥 Descargar MP4
               </a>
             </div>
 
             <div class="script-accordion">
-              <strong style="color:#7DD3FC;">🎙️ Guion de Apertura ("¡Ahora te toca a ti!"):</strong><br>
+              <strong>🎙️ Guion de Apertura ("¡Ahora te toca a ti!"):</strong><br>
               <em>"Todo gran cambio comienza cuando cruzamos la puerta y entramos al corazón de la inteligencia artificial. Aquí transformamos miles de datos e ideas en soluciones reales que impulsan nuestro trabajo diario. Hoy te paso toda esta energía para que sorprendas al equipo. ¡Ahora te toca a ti! El escenario es tuyo: inspira con tu proyecto. Adecco: hacemos que el futuro del trabajo funcione para todos."</em>
             </div>
           </div>
@@ -637,17 +700,17 @@
         <div class="video-card cierre" id="cardCierre">
           <div>
             <div class="vid-meta-top">
-              <span class="vid-badge" style="background:rgba(238,46,36,0.22); border:1px solid #EE2E24; color:#FCA5A5;">
-                🏆 VIDEO 02 · CLAUSURA Y CIERRE DEL PROGRAMA
+              <span class="vid-badge" style="background:#FFF1F4; border:1px solid #FDA4AF; color:#EA003F;">
+                🏆 VIDEO CLAUSURA · CIERRE DEL PROGRAMA
               </span>
-              <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; color:#6EE7B7; font-weight:700;">
-                1080p · 29.8s · Audio -14 LUFS · Sin Subtítulos
+              <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; color:#52525B; font-weight:700;">
+                1080p · 29.8s · Audio -14 LUFS
               </span>
             </div>
 
             <h3 class="vid-title">Cierre Oficial: "Misión Cumplida — Equipo América Móvil"</h3>
             <p class="vid-sub">
-              Se proyecta en el bloque de <strong>Clausura y Premiación</strong> tras finalizar todas las sustentaciones. Reconoce el esfuerzo de todo el equipo de América Móvil por asumir el reto y liderar la evolución tecnológica con Adecco.
+              Se proyecta en el bloque de <strong>Clausura y Premiación</strong> tras finalizar todas las sustentaciones. Reconoce el esfuerzo de todo el equipo de América Móvil por liderar la evolución tecnológica con Adecco.
             </p>
 
             <div class="player-frame">
@@ -660,19 +723,19 @@
 
           <div>
             <div class="vid-controls-bar">
-              <button class="btn-action red" style="flex:1;" onclick="projectVideoFullscreen('playerCierre')">
-                🖥️ Proyectar en Pantalla Completa (Desde 00:00)
+              <button class="btn-adecco-red" style="flex:1;" onclick="projectVideoFullscreen('playerCierre')">
+                🖥️ Pantalla Completa (00:00)
               </button>
-              <button class="btn-action" onclick="playOrPauseVideo('playerCierre')">
-                ⏯️ Reproducir / Pausar
+              <button class="btn-adecco-outline" onclick="playOrPauseVideo('playerCierre')">
+                ⏯️ Play / Pausa
               </button>
-              <a class="btn-action" href="Video_Cierre_Final_Adecco_1080p.mp4" download>
+              <a class="btn-adecco-outline" href="Video_Cierre_Final_Adecco_1080p.mp4" download>
                 📥 Descargar MP4
               </a>
             </div>
 
             <div class="script-accordion">
-              <strong style="color:#FCA5A5;">🎙️ Guion de Cierre ("Misión Cumplida"):</strong><br>
+              <strong>🎙️ Guion de Cierre ("Misión Cumplida"):</strong><br>
               <em>"Hola equipo. Hoy dimos un gran paso juntos: la inteligencia artificial ya trabaja a nuestro lado. Automatizamos reportes, creamos tableros claros y conectamos procesos para ganar horas de valor cada día. Gracias a todo el equipo de América Móvil por asumir el reto y liderar el cambio. Misión cumplida. Nuestra mayor fuerza siempre eres tú. Adecco: hacemos que el futuro del trabajo funcione para todos."</em>
             </div>
           </div>
@@ -685,7 +748,7 @@
 
   <script>
     function pauseAllOtherVideos(exceptId) {
-      ['playerRecorrido', 'playerApertura', 'playerCierre'].forEach(id => {
+      ['playerRecorridoOficial', 'playerRecorrido', 'playerApertura', 'playerCierre'].forEach(id => {
         if (id !== exceptId) {
           const v = document.getElementById(id);
           if (v && !v.paused) v.pause();

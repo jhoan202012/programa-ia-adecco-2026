@@ -1,0 +1,1045 @@
+/* ============================================================================
+ * IDENTIDAD VISUAL OFICIAL ADECCO PERÚ (adecco.pe)
+ * Paleta oficial: Rojo Adecco #EA003F · Blanco #FFFFFF · Gris Perla #F0EEEF · Negro #0A0A0C
+ * Cero azul corporativo / cero cian Copilot en el branding principal.
+ * ==========================================================================*/
+:root {
+  --adecco-official-red: #EA003F;
+  --adecco-official-red-dark: #C20034;
+  --adecco-official-black: #0A0A0C;
+  --adecco-official-charcoal: #18181B;
+  --adecco-official-pearl: #F0EEEF;
+  --adecco-official-white: #FFFFFF;
+  --adecco-official-gray: #52525B;
+  --adecco-official-border: #E4E4E7;
+
+  /* Override legacy variables across all pages */
+  --bg-obsidian: #F4F3F4 !important;
+  --bg-surface: #FFFFFF !important;
+  --bg-card: #FFFFFF !important;
+  --bg-glass: #FFFFFF !important;
+  --bg-glass-elevated: #FFFFFF !important;
+  --adecco-red: #EA003F !important;
+  --adecco-crimson: #EA003F !important;
+  --adecco-orange: #EA003F !important;
+  --sapphire: #0A0A0C !important;
+  --cyan-glow: #EA003F !important;
+  --amber-glow: #0A0A0C !important;
+  --emerald-glow: #EA003F !important;
+  --purple-glow: #0A0A0C !important;
+  --text-primary: #0A0A0C !important;
+  --text-secondary: #3F3F46 !important;
+  --text-muted: #52525B !important;
+  --text-subtle: #52525B !important;
+  --border-hairline: #E4E4E7 !important;
+  --border-glass: #E4E4E7 !important;
+  --border-highlight: rgba(234, 0, 63, 0.45) !important;
+}
+
+html, body {
+  background: #F4F3F4 !important;
+  background-image: none !important;
+  color: #0A0A0C !important;
+}
+
+/* Remove blue neural canvas and blue aurora */
+#neural-canvas,
+.ambient-aurora,
+.noise-overlay {
+  display: none !important;
+}
+
+/* Click effect in official Adecco Red */
+.click-shockwave {
+  border-color: #EA003F !important;
+  box-shadow: 0 0 18px rgba(234, 0, 63, 0.45) !important;
+}
+
+/* Official Adecco Perú Top Utility Strip + Full-Width #EA003F Header Bar */
+.adecco-utility-bar {
+  background: #F0EEEF;
+  border-bottom: 1px solid #E4E4E7;
+  padding: 7px 24px;
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #18181B;
+  text-transform: uppercase;
+}
+
+.adecco-utility-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.adecco-official-header {
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+  background: #EA003F;
+  box-shadow: 0 6px 24px rgba(234, 0, 63, 0.25);
+  width: 100%;
+}
+
+.adecco-header-inner {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media (min-width: 1120px) {
+  .adecco-header-inner {
+    flex-wrap: nowrap;
+  }
+}
+
+.adecco-logo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #FFFFFF;
+  flex-shrink: 0;
+}
+
+.adecco-logo-link img {
+  height: 36px;
+  width: auto;
+  display: block;
+}
+
+.adecco-logo-divider {
+  width: 2px;
+  height: 28px;
+  background: rgba(255, 255, 255, 0.38);
+}
+
+.adecco-logo-sub {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.adecco-nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.adecco-nav-item {
+  color: #FFFFFF !important;
+  text-decoration: none;
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 7px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+
+.adecco-nav-item:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-1px);
+}
+
+.adecco-nav-item.active {
+  background: #FFFFFF !important;
+  color: #EA003F !important;
+}
+
+.adecco-nav-cta {
+  background: #0A0A0C !important;
+  color: #FFFFFF !important;
+  text-decoration: none;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 8px 15px;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.adecco-nav-cta:hover {
+  background: #27272A !important;
+  transform: translateY(-1px);
+}
+
+/* Official Adecco Pill Buttons (matching adecco.pe "BUSCAR" / "ENCUENTRA TALENTO") */
+.btn-adecco-black {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: #0A0A0C !important;
+  color: #FFFFFF !important;
+  border: 2px solid #0A0A0C !important;
+  border-radius: 999px !important;
+  padding: 10px 18px !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12.2px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-adecco-black:hover {
+  background: #27272A !important;
+  transform: translateY(-2px);
+}
+
+.btn-adecco-red {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: #EA003F !important;
+  color: #FFFFFF !important;
+  border: 2px solid #EA003F !important;
+  border-radius: 999px !important;
+  padding: 10px 18px !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12.2px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(234, 0, 63, 0.28);
+  transition: all 0.2s ease;
+}
+
+.btn-adecco-red:hover {
+  background: #C20034 !important;
+  transform: translateY(-2px);
+}
+
+.btn-adecco-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: #FFFFFF !important;
+  color: #0A0A0C !important;
+  border: 1.5px solid #0A0A0C !important;
+  border-radius: 999px !important;
+  padding: 9px 16px !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-adecco-outline:hover {
+  background: #F0EEEF !important;
+}
+
+/* Official Adecco Brand Hero Card (replaces old blue cyborg hologram) */
+.adecco-brand-hero-card {
+  background: #FFFFFF !important;
+  border: 1.5px solid #E4E4E7 !important;
+  border-top: 6px solid #EA003F !important;
+  border-radius: 22px !important;
+  padding: 28px 26px !important;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.08) !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+}
+
+.adecco-brand-hero-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #E4E4E7;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 800;
+  color: #52525B;
+}
+
+.adecco-brand-tile-wrap {
+  width: 190px;
+  height: 190px;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 16px 36px rgba(234, 0, 63, 0.28);
+  border: 4px solid #FFFFFF;
+}
+
+.adecco-brand-tile-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.adecco-brand-stats {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.adecco-stat-pill {
+  background: #F4F3F4;
+  border: 1px solid #E4E4E7;
+  border-radius: 12px;
+  padding: 10px 6px;
+}
+
+.adecco-stat-pill strong {
+  display: block;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+  color: #EA003F;
+  line-height: 1.1;
+}
+
+.adecco-stat-pill span {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #52525B;
+  text-transform: uppercase;
+}
+
+/* Clean Editorial Light Cards Override for All Legacy Containers */
+.spotlight-card,
+.hero-final,
+.pitch-master-box,
+.stage-hero,
+.security-shield-banner,
+.bento-card,
+.timeline-card,
+.module-card,
+.eco-card,
+.rubric-card,
+.arena-shell,
+.rule-card,
+.back-matrix-shell,
+.agenda-shell,
+.order-board-card,
+.stage-timer-card,
+.kahoot-shell,
+.prompt-card {
+  background: #FFFFFF !important;
+  border: 1.5px solid #E4E4E7 !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06) !important;
+  color: #0A0A0C !important;
+}
+
+.spotlight-card::before,
+.spotlight-card::after {
+  display: none !important;
+}
+
+.hero-final::before,
+.security-shield-banner::before {
+  background: #EA003F !important;
+}
+
+.spotlight-card:hover {
+  border-color: rgba(234, 0, 63, 0.45) !important;
+  box-shadow: 0 16px 38px rgba(234, 0, 63, 0.1) !important;
+}
+
+/* Headings & Typography in Light Editorial Mode */
+.hero-title,
+.section-title,
+.security-title,
+.sb-title,
+.m-date,
+.eco-node h4,
+.rubric-item h5,
+.block-card h3,
+.q-title,
+h1, h2, h3, h4, h5 {
+  color: #0A0A0C !important;
+}
+
+.hero-lead strong,
+.hero-sub strong,
+.security-desc strong,
+.section-desc strong,
+.sb-points strong,
+.block-list strong {
+  color: #0A0A0C !important;
+  font-weight: 700;
+}
+
+.gradient-cyber {
+  background: none !important;
+  -webkit-text-fill-color: #0A0A0C !important;
+  color: #0A0A0C !important;
+}
+
+.gradient-red {
+  background: none !important;
+  -webkit-text-fill-color: #EA003F !important;
+  color: #EA003F !important;
+}
+
+.status-bar,
+.eyebrow,
+.security-pill,
+.pill-live,
+.pill-gold {
+  background: #FFF1F4 !important;
+  border: 1px solid #FDA4AF !important;
+  color: #EA003F !important;
+}
+
+.security-pill {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px !important;
+  border-radius: 999px !important;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.status-pill-tag,
+.k-live-pill {
+  background: #EA003F !important;
+  color: #FFFFFF !important;
+}
+
+.status-text,
+.hero-lead,
+.hero-sub,
+.section-desc,
+.security-desc,
+.sec-pillar p,
+.vid-sub,
+.rule-card p,
+.sb-points li,
+.eco-node p,
+.rubric-item p,
+.block-list li {
+  color: #3F3F46 !important;
+}
+
+.sec-pillar {
+  background: #F4F3F4 !important;
+  border: 1px solid #E4E4E7 !important;
+  border-left: 4px solid #EA003F !important;
+}
+
+.sec-pillar h4 {
+  color: #0A0A0C !important;
+}
+
+/* Telemetry Countdown Cells on White Surface */
+.telemetry-box {
+  border-left: 5px solid #EA003F !important;
+}
+
+.digit-cell {
+  background: #F4F3F4 !important;
+  border: 1px solid #E4E4E7 !important;
+  box-shadow: none !important;
+}
+
+.digit-cell::after {
+  background: #EA003F !important;
+}
+
+.digit-val {
+  color: #EA003F !important;
+}
+
+.digit-label {
+  color: #52525B !important;
+}
+
+.telemetry-indicator,
+.telemetry-badge {
+  color: #0A0A0C !important;
+  background: #F0EEEF !important;
+  border-color: #E4E4E7 !important;
+}
+
+.live-beacon {
+  background: #EA003F !important;
+  box-shadow: 0 0 10px rgba(234, 0, 63, 0.5) !important;
+}
+
+/* PROGRAMA BACK Interactive Schedule Matrix */
+.back-matrix-header {
+  background: #EA003F !important;
+  border-bottom: none !important;
+}
+
+.back-matrix-title {
+  color: #FFFFFF !important;
+}
+
+.back-matrix-hint {
+  background: rgba(0, 0, 0, 0.22) !important;
+  color: #FFFFFF !important;
+}
+
+.matrix-cell {
+  background: #FFFFFF !important;
+  border-right: 1px solid #E4E4E7 !important;
+}
+
+.matrix-cell::after {
+  background: #EA003F !important;
+}
+
+.matrix-cell:hover,
+.matrix-cell.selected {
+  background: #FFF1F4 !important;
+}
+
+.m-session-tag {
+  color: #52525B !important;
+}
+
+.m-room {
+  color: #EA003F !important;
+}
+
+.m-time {
+  color: #18181B !important;
+}
+
+/* Bento Session Cards */
+.session-bento-card.highlight-card {
+  border: 2px solid #EA003F !important;
+  border-top: 6px solid #EA003F !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 16px 36px rgba(234, 0, 63, 0.12) !important;
+}
+
+.sb-badge {
+  background: #FFF1F4 !important;
+  border: 1px solid #FDA4AF !important;
+  color: #EA003F !important;
+}
+
+.sb-chip {
+  background: #F0EEEF !important;
+  border: 1px solid #D4D4D8 !important;
+  color: #18181B !important;
+}
+
+.sb-chip.room {
+  background: #0A0A0C !important;
+  border-color: #0A0A0C !important;
+  color: #FFFFFF !important;
+}
+
+.sb-stack {
+  color: #EA003F !important;
+}
+
+.sb-outcome {
+  background: #F4F3F4 !important;
+  border: 1px solid #E4E4E7 !important;
+  border-left: 4px solid #EA003F !important;
+  color: #18181B !important;
+}
+
+.sb-outcome strong {
+  color: #EA003F !important;
+}
+
+/* Ecosystem & Rubric Bento */
+.eco-node.motor {
+  background: #FFF1F4 !important;
+  border: 1.5px solid #FDA4AF !important;
+}
+
+.eco-badge {
+  background: #FFFFFF !important;
+  border: 1px solid #E4E4E7 !important;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08) !important;
+}
+
+.rubric-item {
+  background: #F4F3F4 !important;
+  border: 1px solid #E4E4E7 !important;
+  border-top: 4px solid #EA003F !important;
+}
+
+.rubric-weight {
+  color: #EA003F !important;
+}
+
+/* Kahoot Interactive Arena in Clean Adecco Editorial Light */
+.glass-panel {
+  background: #F4F3F4 !important;
+  border: 1px solid #E4E4E7 !important;
+}
+
+.pack-tile {
+  background: #FFFFFF !important;
+  border: 1.5px solid #E4E4E7 !important;
+  color: #0A0A0C !important;
+}
+
+.pack-tile:hover {
+  border-color: #EA003F !important;
+}
+
+.pack-tile.active {
+  background: #FFF1F4 !important;
+  border-color: #EA003F !important;
+  box-shadow: 0 6px 18px rgba(234, 0, 63, 0.14) !important;
+}
+
+.pack-tile .pt-title {
+  color: #0A0A0C !important;
+}
+
+.pack-tile .pt-sub {
+  color: #52525B !important;
+}
+
+.ux-input,
+.input-inline {
+  background: #FFFFFF !important;
+  border: 1.5px solid #D4D4D8 !important;
+  color: #0A0A0C !important;
+}
+
+.ux-input:focus,
+.input-inline:focus {
+  border-color: #EA003F !important;
+  box-shadow: 0 0 0 3px rgba(234, 0, 63, 0.15) !important;
+}
+
+.lb-item {
+  background: #FFFFFF !important;
+  border: 1px solid #E4E4E7 !important;
+  color: #0A0A0C !important;
+}
+
+.lb-item:nth-child(1) {
+  background: #FFF1F4 !important;
+  border-color: #FDA4AF !important;
+}
+
+.lb-rank-badge {
+  background: #0A0A0C !important;
+  color: #FFFFFF !important;
+}
+
+.lb-item:nth-child(1) .lb-rank-badge {
+  background: #EA003F !important;
+  color: #FFFFFF !important;
+}
+
+.hud-chip {
+  background: #F4F3F4 !important;
+  border: 1px solid #E4E4E7 !important;
+  color: #0A0A0C !important;
+}
+
+.timer-num {
+  color: #EA003F !important;
+}
+
+.question-stage-box {
+  background: #F4F3F4 !important;
+  border: 1.5px solid #E4E4E7 !important;
+}
+
+.q-eyebrow {
+  color: #EA003F !important;
+}
+
+.answer-pad {
+  background: #FFFFFF !important;
+  border: 1.5px solid #E4E4E7 !important;
+  color: #0A0A0C !important;
+}
+
+.answer-pad:hover:not(:disabled) {
+  background: #FFF1F4 !important;
+  border-color: #EA003F !important;
+}
+
+.answer-pad.pad-0 { border-left: 5px solid #EA003F !important; }
+.answer-pad.pad-1 { border-left: 5px solid #0A0A0C !important; }
+.answer-pad.pad-2 { border-left: 5px solid #52525B !important; }
+.answer-pad.pad-3 { border-left: 5px solid #A1A1AA !important; }
+
+.pad-glyph {
+  background: #F0EEEF !important;
+  color: #0A0A0C !important;
+  border: 1px solid #D4D4D8 !important;
+}
+
+.ai-insight-toast {
+  background: #F4F3F4 !important;
+  border: 1.5px solid #EA003F !important;
+  color: #0A0A0C !important;
+}
+
+/* Sustentación Blocks, Timeline & Room Timer */
+.rule-card.red,
+.rule-card.cyan,
+.rule-card.amber,
+.rule-card.emerald {
+  border-left: 5px solid #EA003F !important;
+}
+
+.rule-time {
+  color: #EA003F !important;
+}
+
+.time-bar-visual {
+  background: #F4F3F4 !important;
+  border: 1px solid #E4E4E7 !important;
+}
+
+.t-seg.b1,
+.t-seg.b3 {
+  background: #FFFFFF !important;
+  border: 1.5px solid #0A0A0C !important;
+  color: #0A0A0C !important;
+}
+
+.t-seg.b2 {
+  background: #EA003F !important;
+  border: 1.5px solid #EA003F !important;
+  color: #FFFFFF !important;
+}
+
+.t-seg.bq {
+  background: #F0EEEF !important;
+  border: 1.5px dashed #EA003F !important;
+  color: #0A0A0C !important;
+}
+
+.block-card {
+  background: #F9F9FA !important;
+  border: 1px solid #E4E4E7 !important;
+  border-top: 5px solid #0A0A0C !important;
+}
+
+.block-card.b2 {
+  border-top-color: #EA003F !important;
+}
+
+.b1 .block-num,
+.b3 .block-num {
+  background: #0A0A0C !important;
+  color: #FFFFFF !important;
+}
+
+.b2 .block-num {
+  background: #EA003F !important;
+  color: #FFFFFF !important;
+}
+
+.block-time-badge {
+  background: #FFFFFF !important;
+  border: 1px solid #D4D4D8 !important;
+  color: #0A0A0C !important;
+}
+
+.block-list li::before {
+  color: #EA003F !important;
+}
+
+.example-speech {
+  background: #FFFFFF !important;
+  border: 1px solid #E4E4E7 !important;
+  border-left: 4px solid #EA003F !important;
+  color: #18181B !important;
+}
+
+.example-speech strong {
+  color: #EA003F !important;
+}
+
+.math-callout {
+  background: #FFF1F4 !important;
+  border: 1.5px solid #FDA4AF !important;
+}
+
+.math-box {
+  background: #FFFFFF !important;
+  border: 1px solid #E4E4E7 !important;
+}
+
+.math-val {
+  color: #EA003F !important;
+}
+
+.math-lbl {
+  color: #52525B !important;
+}
+
+.prompt-pre {
+  background: #141418 !important;
+  border: 1px solid #27272A !important;
+  color: #F4F4F5 !important;
+}
+
+.agenda-top-bar {
+  background: #EA003F !important;
+  color: #FFFFFF !important;
+  border-bottom: none !important;
+}
+
+.agenda-top-bar * {
+  color: #FFFFFF !important;
+}
+
+.agenda-top-bar .pill-gold {
+  background: #0A0A0C !important;
+  border-color: #0A0A0C !important;
+  color: #FFFFFF !important;
+}
+
+.agenda-table th {
+  background: #0A0A0C !important;
+  color: #FFFFFF !important;
+}
+
+.agenda-table td {
+  color: #18181B !important;
+  border-bottom: 1px solid #E4E4E7 !important;
+}
+
+.agenda-table td strong {
+  color: #0A0A0C !important;
+}
+
+.agenda-table tr:hover {
+  background: #F4F3F4 !important;
+}
+
+.agenda-table tr.row-highlight-red {
+  background: #FFF1F4 !important;
+}
+
+.agenda-table tr.row-highlight-gold,
+.agenda-table tr.row-highlight-coffee {
+  background: #F4F3F4 !important;
+}
+
+.time-pill {
+  background: #0A0A0C !important;
+  border: 1px solid #0A0A0C !important;
+  color: #FFFFFF !important;
+}
+
+.phase-tag {
+  background: #FFF1F4 !important;
+  color: #EA003F !important;
+  border: 1px solid #FDA4AF !important;
+}
+
+.timer-speaker-banner {
+  background: #F4F3F4 !important;
+  border: 1px solid #E4E4E7 !important;
+}
+
+.timer-digits-box {
+  background: #0A0A0C !important;
+  border: 3px solid #EA003F !important;
+}
+
+.timer-digits {
+  color: #FFFFFF !important;
+}
+
+.order-item {
+  background: #F9F9FA !important;
+  border: 1px solid #E4E4E7 !important;
+  color: #0A0A0C !important;
+}
+
+.order-item.active-speaker {
+  background: #FFF1F4 !important;
+  border: 2px solid #EA003F !important;
+  box-shadow: 0 8px 22px rgba(234, 0, 63, 0.14) !important;
+}
+
+.order-num {
+  background: #EA003F !important;
+  border-color: #EA003F !important;
+  color: #FFFFFF !important;
+}
+
+/* Buttons Restyled to Pure Adecco Black & Crimson Pills */
+.btn-kinetic,
+.btn-ui.primary-red,
+.btn-ui.primary-emerald,
+.btn-action.red,
+.btn-action.emerald {
+  background: #EA003F !important;
+  color: #FFFFFF !important;
+  border: 1.5px solid #EA003F !important;
+  border-radius: 999px !important;
+  box-shadow: 0 6px 18px rgba(234, 0, 63, 0.25) !important;
+}
+
+.btn-kinetic.secondary,
+.btn-ui,
+.btn-ui.primary-cyan,
+.btn-ui.primary-amber,
+.btn-action,
+.btn-action.cyan,
+.btn-action.amber,
+.btn-ghost {
+  background: #0A0A0C !important;
+  color: #FFFFFF !important;
+  border: 1.5px solid #0A0A0C !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+}
+
+.btn-ghost.accent {
+  background: #EA003F !important;
+  border-color: #EA003F !important;
+  color: #FFFFFF !important;
+}
+
+.btn-kinetic:hover,
+.btn-ui:hover,
+.btn-action:hover,
+.btn-ghost:hover {
+  filter: brightness(1.12);
+  transform: translateY(-1px);
+}
+
+/* Projection Video Cards in Clean Adecco Editorial White + Crimson/Black Contrast */
+.video-card {
+  background: #FFFFFF !important;
+  border: 1.5px solid #E4E4E7 !important;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.08) !important;
+}
+
+.video-card.recorrido-oficial {
+  border-top: 6px solid #EA003F !important;
+  border-color: #FDA4AF !important;
+}
+
+.video-card.apertura,
+.video-card.cierre,
+.video-card.recorrido {
+  border-top: 5px solid #0A0A0C !important;
+}
+
+.vid-title {
+  color: #0A0A0C !important;
+}
+
+.script-accordion {
+  background: #F4F3F4 !important;
+  border: 1px solid #E4E4E7 !important;
+  color: #3F3F46 !important;
+}
+
+.script-accordion strong {
+  color: #EA003F !important;
+}
+
+/* Cinema Dark Mode in proyeccion.html stays clean obsidian + crimson */
+body.cinema-dark-mode {
+  background: #0A0A0C !important;
+  color: #FFFFFF !important;
+}
+body.cinema-dark-mode .stage-hero,
+body.cinema-dark-mode .video-card {
+  background: #141418 !important;
+  border-color: #27272A !important;
+  color: #FFFFFF !important;
+}
+body.cinema-dark-mode h1,
+body.cinema-dark-mode h2,
+body.cinema-dark-mode h3,
+body.cinema-dark-mode .vid-title {
+  color: #FFFFFF !important;
+}
+body.cinema-dark-mode .vid-sub,
+body.cinema-dark-mode .script-accordion {
+  color: #D4D4D8 !important;
+  background: #1C1C21 !important;
+  border-color: #27272A !important;
+}
+body.cinema-dark-mode .btn-adecco-outline {
+  background: #27272A !important;
+  color: #FFFFFF !important;
+  border-color: #52525B !important;
+}
+
+/* Clean Tables in Light Mode */
+table th {
+  background: #0A0A0C !important;
+  color: #FFFFFF !important;
+}
+
+table td {
+  color: #18181B !important;
+  border-color: #E4E4E7 !important;
+}
+
+/* Utility classes for light surfaces */
+.adecco-light-surface {
+  background: #FFFFFF !important;
+  border: 1.5px solid #E4E4E7 !important;
+  color: #0A0A0C !important;
+}
+
+.adecco-pearl-surface {
+  background: #F4F3F4 !important;
+  border: 1px solid #E4E4E7 !important;
+  color: #18181B !important;
+}
+
+/* Footer */
+footer, .footer {
+  background: #0A0A0C !important;
+  color: #D4D4D8 !important;
+  border-top: 5px solid #EA003F !important;
+}
+footer *, .footer * {
+  color: #D4D4D8 !important;
+}
