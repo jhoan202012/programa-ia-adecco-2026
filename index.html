@@ -1676,7 +1676,7 @@
           <!-- BOTONES DE ACCESO DIRECTO A LA FUNCIÓN FINAL PRINCIPAL -->
           <div style="margin-top:14px; display:grid; grid-template-columns:1fr 1fr; gap:8px;">
             <a href="#proyecto-final-videos" style="grid-column:span 2; display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%; padding:11px 16px; border-radius:10px; background:linear-gradient(135deg, #059669, #0284C7); color:#FFF; font-weight:800; font-size:13px; text-decoration:none; box-shadow:0 8px 22px rgba(16,185,129,0.4); border:1px solid #6EE7B7; transition:all 0.2s ease;">
-              🎬 PROYECTO FINAL: PROYECTAR VIDEOS (APERTURA Y CIERRE) + AVISO DE CONFIDENCIALIDAD ➔
+              🎬 PROYECTAR VIDEOS OFICIALES: RECORRIDO DEL PROGRAMA, APERTURA Y CIERRE ➔
             </a>
             <a href="sustentacion.html" style="grid-column:span 2; display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%; padding:12px 18px; border-radius:10px; background:linear-gradient(135deg, #DA291C, #B45309); color:#FFF; font-weight:800; font-size:13.5px; text-decoration:none; box-shadow:0 8px 24px rgba(218,41,28,0.45); border:1px solid #FDE68A; transition:all 0.2s ease;">
               🏆 VER LINEAMIENTOS OBLIGATORIOS (4–5 LÁMINAS &amp; ROI) Y GUÍA FINAL (18 DIC) ➔
@@ -1849,22 +1849,68 @@
               🎬 APARTADO GENERAL DEL PROYECTO FINAL · CONSOLA DE PROYECCIÓN EN SALA (FULL HD 1080p)
             </span>
             <h2 class="section-title" style="text-align:left; font-size:clamp(23px, 2.7vw, 33px);">
-              Proyección Oficial del Proyecto Final: Videos de Apertura y Cierre
+              Proyección Oficial en Sala: Recorrido del Programa, Apertura y Cierre
             </h2>
             <p style="font-size:14px; color:var(--text-secondary); margin-top:4px;">
-              Proyecta directamente desde aquí en pantalla completa con audio normalizado tanto el <strong>Video de Apertura de las Exposiciones ("¡Ahora te toca a ti!")</strong> como el <strong>Video Oficial de Cierre ("Misión Cumplida")</strong>.
+              Proyecta directamente desde aquí en pantalla completa con audio normalizado el <strong>Video del Recorrido Completo del Programa</strong>, el <strong>Video de Apertura ("¡Ahora te toca a ti!")</strong> y el <strong>Video Oficial de Cierre ("Misión Cumplida")</strong>.
             </p>
           </div>
           <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button type="button" class="btn-kinetic" style="background:linear-gradient(135deg,#059669,#047857); border-color:#6EE7B7;" onclick="projectPortalVideoFull('portalVidRecorrido')">
+              <span>🌟 Proyectar Recorrido del Programa (02:02)</span>
+            </button>
             <button type="button" class="btn-kinetic" style="background:linear-gradient(135deg,#0284C7,#1D4ED8); border-color:#7DD3FC;" onclick="projectPortalVideoFull('portalVidApertura')">
-              <span>🚀 Proyectar Apertura en Pantalla Completa</span>
+              <span>🚀 Proyectar Apertura</span>
             </button>
             <button type="button" class="btn-kinetic" style="background:linear-gradient(135deg,#EE2E24,#991B1B); border-color:#FCA5A5;" onclick="projectPortalVideoFull('portalVidCierre')">
-              <span>🏆 Proyectar Cierre en Pantalla Completa</span>
+              <span>🏆 Proyectar Cierre</span>
             </button>
-            <a href="proyeccion.html" class="btn-kinetic secondary" style="border-color:#10B981; color:#6EE7B7;">
+            <a href="proyeccion.html" class="btn-kinetic secondary" style="border-color:#F59E0B; color:#FDE68A;">
               <span>🖥️ Abrir Sala de Cine Dedicada</span>
             </a>
+          </div>
+        </div>
+
+        <!-- TARJETA PRINCIPAL DESTACADA: RECORRIDO COMPLETO DEL PROGRAMA -->
+        <div style="background:rgba(4,9,20,0.94); border:1px solid rgba(16,185,129,0.5); border-top:5px solid #10B981; border-radius:18px; padding:22px; margin-bottom:22px; display:grid; grid-template-columns:repeat(auto-fit, minmax(380px, 1fr)); gap:22px; align-items:center; box-shadow:0 20px 50px -12px rgba(0,0,0,0.85);">
+          <div style="position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:13px; overflow:hidden; border:1px solid rgba(255,255,255,0.16);">
+            <video id="portalVidRecorrido" controls preload="metadata" poster="Poster_Recorrido_Adecco.jpg" style="width:100%; height:100%; object-fit:contain; display:block; background:#000;">
+              <source src="Video_Recorrido_Programa_Adecco_1080p.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div style="display:flex; flex-direction:column; justify-content:space-between; gap:12px;">
+            <div>
+              <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; background:rgba(16,185,129,0.22); border:1px solid #10B981; color:#6EE7B7; padding:4px 11px; border-radius:999px;">
+                  🌟 VIDEO PRINCIPAL · RECORRIDO COMPLETO DEL PROGRAMA
+                </span>
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#FDE68A; font-weight:700;">
+                  1080p · 02:02 · Audio 48 kHz
+                </span>
+              </div>
+              <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:21px; font-weight:800; color:#fff; margin-bottom:8px;">
+                El Recorrido de Nuestra Transformación: Ecosistema Microsoft Copilot &amp; 12 Proyectos Reales
+              </h3>
+              <p style="font-size:13.3px; color:var(--text-secondary); line-height:1.55; margin-bottom:10px;">
+                Presentación integral paso a paso de cada herramienta dominada en el programa (<strong>Microsoft Copilot R-C-T-F, Excel + VBA, Word + PDF, Power BI DAX y Power Automate + Outlook + Teams</strong>), la guía de referencia de sustentación (ROI) y la llegada a los <strong>12 proyectos reales en Sala Estocolmo</strong>.
+              </p>
+            </div>
+            <div>
+              <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+                <button type="button" class="btn-ghost accent" style="flex:1; justify-content:center; background:linear-gradient(135deg,#059669,#047857); border-color:#6EE7B7; color:#fff; font-weight:800;" onclick="projectPortalVideoFull('portalVidRecorrido')">
+                  🖥️ Proyectar en Pantalla Completa (Con Audio)
+                </button>
+                <button type="button" class="btn-ghost" onclick="togglePortalVideoPlay('portalVidRecorrido')">
+                  ⏯️ Play / Pausa
+                </button>
+                <a class="btn-ghost" href="Video_Recorrido_Programa_Adecco_1080p.mp4" download style="text-decoration:none;">
+                  📥 Descargar
+                </a>
+              </div>
+              <div style="background:rgba(12,21,40,0.78); border:1px solid rgba(255,255,255,0.08); border-radius:10px; padding:10px 13px; font-size:12.2px; color:var(--text-secondary); line-height:1.5;">
+                <strong style="color:#6EE7B7;">🧭 Etapas del Video:</strong> <em>Visión del Programa → Motor Central Copilot (R-C-T-F) → Sesión 01 (Excel + VBA) → Sesión 02 (Word/PDF + Power BI DAX) → Sesión 03 (Power Automate + Outlook + Teams) → Guía de Referencia ROI → Gran Conclusión 3D (Sala Estocolmo).</em>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -3644,7 +3690,7 @@
     // PROYECCIÓN EN SALA DE VIDEOS DE APERTURA Y CIERRE (PANTALLA COMPLETA)
     // -----------------------------------------------------------------
     function projectPortalVideoFull(videoId) {
-      ['portalVidApertura', 'portalVidCierre'].forEach(id => {
+      ['portalVidRecorrido', 'portalVidApertura', 'portalVidCierre'].forEach(id => {
         if (id !== videoId) {
           const other = document.getElementById(id);
           if (other && !other.paused) other.pause();
@@ -3663,7 +3709,7 @@
     }
 
     function togglePortalVideoPlay(videoId) {
-      ['portalVidApertura', 'portalVidCierre'].forEach(id => {
+      ['portalVidRecorrido', 'portalVidApertura', 'portalVidCierre'].forEach(id => {
         if (id !== videoId) {
           const other = document.getElementById(id);
           if (other && !other.paused) other.pause();

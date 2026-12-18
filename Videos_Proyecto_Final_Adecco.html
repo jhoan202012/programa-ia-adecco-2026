@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Proyecto Final & Sala de Proyección Oficial (Apertura y Cierre) — Adecco AI Co-Pilot Lab</title>
+  <title>Sala de Proyección Oficial (Recorrido del Programa, Apertura y Cierre) — Adecco AI Co-Pilot Lab</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet">
@@ -307,6 +307,31 @@
       border-color: #FDE68A;
     }
 
+    .btn-action.emerald {
+      background: linear-gradient(135deg, #059669, #047857);
+      border-color: #6EE7B7;
+      box-shadow: 0 8px 25px -6px rgba(16, 185, 129, 0.55);
+    }
+
+    .video-card.recorrido {
+      border-top: 5px solid #10B981;
+      border-color: rgba(16, 185, 129, 0.45);
+      margin-bottom: 24px;
+    }
+
+    .recorrido-split {
+      display: grid;
+      grid-template-columns: 1.28fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (max-width: 1024px) {
+      .recorrido-split {
+        grid-template-columns: 1fr;
+      }
+    }
+
     /* ================= DUAL VIDEO CINEMA GRID ================= */
     .videos-grid {
       display: grid;
@@ -486,23 +511,77 @@
             🎬 APARTADO GENERAL DEL PROYECTO FINAL · VIERNES 18 DE DICIEMBRE (10:30 AM · SALA ESTOCOLMO)
           </span>
           <h1 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:clamp(24px, 3vw, 36px); font-weight:900; color:#fff; margin-top:4px;">
-            Consola Oficial de Proyección — Videos de Apertura y Cierre (Full HD 1080p)
+            Consola Oficial de Proyección — Recorrido del Programa, Apertura y Cierre (Full HD 1080p)
           </h1>
           <p style="font-size:14px; color:var(--text-secondary); margin-top:4px;">
-            Utiliza los botones de <strong>Proyectar en Pantalla Completa</strong> o <strong>Modo Cine</strong> para lanzar cada video directamente en el proyector de la sala con audio normalizado.
+            Utiliza los botones de <strong>Proyectar en Pantalla Completa</strong> o <strong>Modo Cine</strong> para lanzar cada video directamente en el proyector de la Sala Estocolmo con audio normalizado.
           </p>
         </div>
 
         <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button class="btn-action emerald" onclick="projectVideoFullscreen('playerRecorrido')">
+            🌟 Proyectar Recorrido del Programa (02:02 · Pantalla Completa)
+          </button>
           <button class="btn-action cyan" onclick="projectVideoFullscreen('playerApertura')">
-            🚀 Proyectar Video 1: Apertura (Pantalla Completa)
+            🚀 Proyectar Apertura (Pantalla Completa)
           </button>
           <button class="btn-action red" onclick="projectVideoFullscreen('playerCierre')">
-            🏆 Proyectar Video 2: Cierre (Pantalla Completa)
+            🏆 Proyectar Cierre (Pantalla Completa)
           </button>
           <button class="btn-action amber" onclick="toggleCinemaMode()" id="btnCinemaToggle">
             💡 Modo Teatro Oscuro (Apagar Luces)
           </button>
+        </div>
+      </div>
+
+      <!-- VIDEO PRINCIPAL DESTACADO: RECORRIDO COMPLETO DEL PROGRAMA -->
+      <div class="video-card recorrido" id="cardRecorrido">
+        <div class="recorrido-split">
+          <div class="player-frame" style="margin-bottom:0;">
+            <video id="playerRecorrido" controls preload="metadata" poster="Poster_Recorrido_Adecco.jpg">
+              <source src="Video_Recorrido_Programa_Adecco_1080p.mp4" type="video/mp4" />
+              Tu navegador no soporta reproducción de video HTML5.
+            </video>
+          </div>
+
+          <div style="display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
+            <div>
+              <div class="vid-meta-top">
+                <span class="vid-badge" style="background:rgba(16,185,129,0.22); border:1px solid #10B981; color:#6EE7B7;">
+                  🌟 VIDEO PRINCIPAL · RECORRIDO COMPLETO DEL PROGRAMA
+                </span>
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11.5px; color:#FDE68A; font-weight:700;">
+                  1080p · 02:02 · Audio 48 kHz
+                </span>
+              </div>
+
+              <h3 class="vid-title" style="font-size:23px;">
+                El Recorrido de Nuestra Transformación: Ecosistema Microsoft Copilot &amp; 12 Proyectos Reales
+              </h3>
+              <p class="vid-sub" style="margin-bottom:12px;">
+                Presentación ejecutiva de las etapas y herramientas dominadas en el programa (<strong>Microsoft Copilot R-C-T-F, Excel + VBA, Word + PDF, Power BI DAX y Power Automate + Outlook + Teams</strong>), la guía de referencia de sustentación (3 pilares de ROI) y la llegada a los <strong>12 proyectos reales en Sala Estocolmo</strong>.
+              </p>
+            </div>
+
+            <div>
+              <div class="vid-controls-bar">
+                <button class="btn-action emerald" style="flex:1;" onclick="projectVideoFullscreen('playerRecorrido')">
+                  🖥️ Proyectar en Pantalla Completa (Desde 00:00)
+                </button>
+                <button class="btn-action" onclick="playOrPauseVideo('playerRecorrido')">
+                  ⏯️ Reproducir / Pausar
+                </button>
+                <a class="btn-action" href="Video_Recorrido_Programa_Adecco_1080p.mp4" download>
+                  📥 Descargar MP4
+                </a>
+              </div>
+
+              <div class="script-accordion">
+                <strong style="color:#6EE7B7;">🧭 Etapas del Recorrido (02:02):</strong><br>
+                <span>01. Visión y Mapa de Sesiones · 02. Motor Central Copilot (R-C-T-F + Confidencialidad) · 03. Sesión 01: Excel + Macros VBA · 04. Sesión 02: Word/PDF + Power BI DAX · 05. Sesión 03: Power Automate + Outlook + Teams · 06. Guía de Referencia (5 min y 3 Pilares ROI) · 07. Gran Conclusión 3D (12 Proyectos · Sala Estocolmo).</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -606,7 +685,7 @@
 
   <script>
     function pauseAllOtherVideos(exceptId) {
-      ['playerApertura', 'playerCierre'].forEach(id => {
+      ['playerRecorrido', 'playerApertura', 'playerCierre'].forEach(id => {
         if (id !== exceptId) {
           const v = document.getElementById(id);
           if (v && !v.paused) v.pause();

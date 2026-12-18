@@ -1020,21 +1020,62 @@
         <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; margin-bottom:22px;">
           <div>
             <span class="eyebrow">🎬 Apartado General del Proyecto Final · Consola de Proyección en Sala (1080p)</span>
-            <h2 class="section-title">Proyección Oficial del Proyecto Final: Videos de Apertura y Cierre</h2>
+            <h2 class="section-title">Proyección Oficial del Proyecto Final: Recorrido del Programa, Apertura y Cierre</h2>
             <p style="font-size:13.8px; color:var(--text-secondary); margin-top:4px;">
-              Lanza en 1 clic a pantalla completa tanto el <strong>Video de Apertura de las Exposiciones</strong> como el <strong>Video Oficial de Cierre</strong>.
+              Lanza en 1 clic a pantalla completa el <strong>Video del Recorrido Completo del Programa</strong>, el <strong>Video de Apertura</strong> y el <strong>Video Oficial de Cierre</strong>.
             </p>
           </div>
           <div class="btn-row">
+            <button type="button" class="btn-ui primary-emerald" onclick="projectSustVideoFull('sustVidRecorrido')">
+              🌟 Proyectar Recorrido del Programa (02:02)
+            </button>
             <button type="button" class="btn-ui primary-cyan" onclick="projectSustVideoFull('sustVidApertura')">
-              🚀 Proyectar Apertura (Pantalla Completa)
+              🚀 Proyectar Apertura
             </button>
             <button type="button" class="btn-ui primary-red" onclick="projectSustVideoFull('sustVidCierre')">
-              🏆 Proyectar Cierre (Pantalla Completa)
+              🏆 Proyectar Cierre
             </button>
-            <a href="proyeccion.html" class="btn-ui primary-emerald">
+            <a href="proyeccion.html" class="btn-ui primary-amber">
               🖥️ Abrir Sala de Cine Dedicada
             </a>
+          </div>
+        </div>
+
+        <!-- VIDEO PRINCIPAL DESTACADO: RECORRIDO COMPLETO DEL PROGRAMA -->
+        <div style="background:rgba(4,9,20,0.94); border:1px solid rgba(16,185,129,0.5); border-top:5px solid #10B981; border-radius:18px; padding:22px; margin-bottom:22px; display:grid; grid-template-columns:repeat(auto-fit, minmax(380px, 1fr)); gap:22px; align-items:center;">
+          <div style="position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:13px; overflow:hidden; border:1px solid rgba(255,255,255,0.16);">
+            <video id="sustVidRecorrido" controls preload="metadata" poster="Poster_Recorrido_Adecco.jpg" style="width:100%; height:100%; object-fit:contain; display:block; background:#000;">
+              <source src="Video_Recorrido_Programa_Adecco_1080p.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div style="display:flex; flex-direction:column; justify-content:space-between; gap:12px;">
+            <div>
+              <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:800; background:rgba(16,185,129,0.22); border:1px solid #10B981; color:#6EE7B7; padding:4px 11px; border-radius:999px;">
+                  🌟 VIDEO PRINCIPAL · RECORRIDO COMPLETO DEL PROGRAMA
+                </span>
+                <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#FDE68A; font-weight:700;">
+                  1080p · 02:02 · Audio 48 kHz
+                </span>
+              </div>
+              <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:21px; font-weight:800; color:#fff; margin-bottom:8px;">
+                El Recorrido de Nuestra Transformación: Ecosistema Microsoft Copilot &amp; 12 Proyectos Reales
+              </h3>
+              <p style="font-size:13.3px; color:var(--text-secondary); line-height:1.55; margin-bottom:10px;">
+                Síntesis audiovisual de cada herramienta trabajada en el programa (<strong>Microsoft Copilot R-C-T-F, Excel + VBA, Word + PDF, Power BI DAX y Power Automate + Outlook + Teams</strong>), la guía de referencia de sustentación (ROI) y la llegada a los <strong>12 proyectos reales en Sala Estocolmo</strong>.
+              </p>
+            </div>
+            <div class="btn-row">
+              <button type="button" class="btn-ui primary-emerald" style="flex:1;" onclick="projectSustVideoFull('sustVidRecorrido')">
+                🖥️ Proyectar en Pantalla Completa (Con Audio)
+              </button>
+              <button type="button" class="btn-ui" onclick="toggleSustVideoPlay('sustVidRecorrido')">
+                ⏯️ Play / Pausa
+              </button>
+              <a class="btn-ui" href="Video_Recorrido_Programa_Adecco_1080p.mp4" download>
+                📥 Descargar
+              </a>
+            </div>
           </div>
         </div>
 
@@ -1849,7 +1890,7 @@ Por favor, estructúrame el contenido exacto para 4 a 5 diapositivas ejecutivas 
     }
 
     function projectSustVideoFull(videoId) {
-      ['sustVidApertura', 'sustVidCierre'].forEach(id => {
+      ['sustVidRecorrido', 'sustVidApertura', 'sustVidCierre'].forEach(id => {
         if (id !== videoId) {
           const other = document.getElementById(id);
           if (other && !other.paused) other.pause();
@@ -1868,7 +1909,7 @@ Por favor, estructúrame el contenido exacto para 4 a 5 diapositivas ejecutivas 
     }
 
     function toggleSustVideoPlay(videoId) {
-      ['sustVidApertura', 'sustVidCierre'].forEach(id => {
+      ['sustVidRecorrido', 'sustVidApertura', 'sustVidCierre'].forEach(id => {
         if (id !== videoId) {
           const other = document.getElementById(id);
           if (other && !other.paused) other.pause();
